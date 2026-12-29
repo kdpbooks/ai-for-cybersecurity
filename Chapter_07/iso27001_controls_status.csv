@@ -4,9 +4,9 @@ A.5.15,Access control,yes,Policy 3.2
 A.5.18,Access rights,partial,Critical systems only
 A.5.19,Information security in supplier relationships,partial,Review before contract; no follow-up
 A.5.23,Information security for use of cloud services,yes,Configuration standard
-A.5.24,Incident management planning and preparation,partial,"Plan 2024, not tested"
+A.5.24,Information security incident management planning and preparation,partial,"Plan 2024, not tested"
 A.5.30,ICT readiness for business continuity,no,
-A.6.3,"Awareness, education and training",yes,94% completed
+A.6.3,"Information security awareness, education and training",yes,94% completed
 A.6.7,Remote working,partial,"Practice exists, no rule"
 A.7.2,Physical entry,,Office with badge; no data center
 A.7.4,Physical security monitoring,,No data center

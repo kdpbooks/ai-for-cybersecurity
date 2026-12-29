@@ -24,6 +24,7 @@
      "action": [
       "storage:*",
       "iam:PassRole",
+      "iam:List*",
       "compute:*"
      ],
      "resource": "*"

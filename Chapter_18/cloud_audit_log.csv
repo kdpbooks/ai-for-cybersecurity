@@ -380,7 +380,7 @@ time_utc,identity,action,resource,source_ip,result
 2026-12-18T01:15:00Z,ci-runner,secrets:GetSecretValue,prod/db-main,192.0.2.77,denied
 2026-12-18T01:18:00Z,ci-runner,iam:PassRole,role/platform-admin,192.0.2.77,success
 2026-12-18T01:19:00Z,ci-runner,compute:RunInstance,i-0c9,192.0.2.77,success
-2026-12-18T01:31:00Z,ci-runner,iam:CreateAccessKey,user/svc-report,192.0.2.77,success
+2026-12-18T01:31:00Z,role/platform-admin,iam:CreateAccessKey,user/svc-report,192.0.2.77,success
 2026-12-18T01:36:00Z,ci-runner,storage:PutBucketPolicy,qs-support-uploads (public read),192.0.2.77,success
 2026-12-18T01:41:16Z,role/backup,storage:PutObject,qs-prod,203.0.113.151,success
 2026-12-18T01:43:00Z,ci-runner,logging:StopLogging,audit-main,192.0.2.77,denied

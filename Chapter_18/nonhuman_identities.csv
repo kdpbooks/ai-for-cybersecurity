@@ -1,8 +1,8 @@
 identity,type,owner,rights,secret_created,last_used,used_from
-ci-runner,access key,Platform,"storage:*, compute:*, iam:PassRole",2023-04-11,2026-12-21,203.0.113.150; 192.0.2.77
+ci-runner,access key,Platform,"storage:*, compute:*, iam:PassRole, iam:List*",2023-04-11,2026-12-21,203.0.113.150; 192.0.2.77
 svc-report,access key,(former employee),storage:GetObject (all),2022-01-19,2026-12-18,192.0.2.77
 svc-report,access key 2,(none),storage:GetObject (all),2026-12-18,2026-12-18,192.0.2.77
 backup,role,Platform,storage:PutObject,rotating,2026-12-21,internal
-support-agent-ai,"AI agent, token",Support,"tickets:write, db:Query, mail:send",2026-09-30,2026-12-21,198.51.100.120
+support-agent-ai,"AI agent, token",Support,"tickets:read, db:Query, mail:send",2026-09-30,2026-12-21,198.51.100.120
 status-page,access key,Platform,metrics:Get,2024-06-02,2026-12-21,198.51.100.13
 mobile-test,access key,(none),storage:*,2021-10-05,never,-
