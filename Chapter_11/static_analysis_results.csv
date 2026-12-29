@@ -1,0 +1,97 @@
+id,rule,tool_severity,file,line,shipped_to_production
+S001,Path traversal,high,src/console/file11.py,77,yes
+S002,Weak hash function,medium,src/api/file09.py,100,yes
+S003,Hard-coded secret,high,tests/file11.py,354,no
+S004,Hard-coded secret,high,src/api/file10.py,95,yes
+S005,Log injection,low,vendor/file06.py,250,yes
+S006,Weak hash function,medium,vendor/file04.py,69,yes
+S007,Log injection,low,tests/file08.py,186,no
+S008,Log injection,low,src/api/file10.py,75,yes
+S009,SQL injection,high,src/console/file13.py,74,yes
+S010,Log injection,low,src/worker/file01.py,349,yes
+S011,SQL injection,high,src/api/file10.py,367,yes
+S012,Path traversal,high,src/console/file06.py,88,yes
+S013,Weak hash function,medium,tests/file09.py,292,no
+S014,Unvalidated redirect,medium,tests/file11.py,347,no
+S015,Log injection,low,src/api/file08.py,239,yes
+S016,Unvalidated redirect,medium,tests/file04.py,141,no
+S017,Hard-coded secret,high,src/console/file04.py,69,yes
+S018,Path traversal,high,vendor/file13.py,392,yes
+S019,Unvalidated redirect,medium,src/console/file14.py,82,yes
+S020,Path traversal,high,src/api/file03.py,330,yes
+S021,Debug enabled,medium,tests/file06.py,309,no
+S022,Insecure random,medium,src/worker/file02.py,222,yes
+S023,Log injection,low,src/api/file06.py,264,yes
+S024,Insecure random,medium,vendor/file02.py,26,yes
+S025,Hard-coded secret,high,src/worker/file03.py,128,yes
+S026,Path traversal,high,tests/file12.py,107,no
+S027,Debug enabled,medium,tests/file01.py,126,no
+S028,Debug enabled,medium,vendor/file10.py,167,yes
+S029,Weak hash function,medium,scripts/migration/file04.py,127,no
+S030,SQL injection,high,src/console/file11.py,148,yes
+S031,Hard-coded secret,high,vendor/file05.py,105,yes
+S032,Weak hash function,medium,tests/file06.py,38,no
+S033,Insecure random,medium,src/console/file06.py,319,yes
+S034,Debug enabled,medium,src/api/file10.py,276,yes
+S035,Path traversal,high,tests/file09.py,171,no
+S036,Log injection,low,scripts/migration/file02.py,143,no
+S037,Log injection,low,src/api/file07.py,192,yes
+S038,Debug enabled,medium,scripts/migration/file10.py,55,no
+S039,Path traversal,high,vendor/file10.py,10,yes
+S040,Debug enabled,medium,src/api/file11.py,356,yes
+S041,Hard-coded secret,high,tests/file08.py,395,no
+S042,Weak hash function,medium,src/console/file02.py,400,yes
+S043,Log injection,low,vendor/file14.py,14,yes
+S044,Debug enabled,medium,tests/file09.py,223,no
+S045,Unvalidated redirect,medium,tests/file07.py,294,no
+S046,Log injection,low,tests/file12.py,338,no
+S047,Debug enabled,medium,tests/file03.py,109,no
+S048,Path traversal,high,tests/file01.py,247,no
+S049,Log injection,low,tests/file01.py,289,no
+S050,SQL injection,high,scripts/migration/file13.py,352,no
+S051,SQL injection,high,src/api/file03.py,59,yes
+S052,Log injection,low,tests/file04.py,151,no
+S053,Insecure random,medium,src/worker/file05.py,128,yes
+S054,Insecure random,medium,tests/file12.py,45,no
+S055,Insecure random,medium,scripts/migration/file05.py,134,no
+S056,Debug enabled,medium,src/console/file13.py,207,yes
+S057,Debug enabled,medium,src/api/file11.py,47,yes
+S058,Hard-coded secret,high,tests/file06.py,132,no
+S059,Log injection,low,scripts/migration/file11.py,306,no
+S060,Insecure random,medium,tests/file06.py,186,no
+S061,Log injection,low,tests/file05.py,180,no
+S062,Log injection,low,src/api/file07.py,92,yes
+S063,Log injection,low,tests/file01.py,278,no
+S064,Path traversal,high,vendor/file09.py,218,yes
+S065,Debug enabled,medium,src/worker/file03.py,206,yes
+S066,Weak hash function,medium,scripts/migration/file03.py,30,no
+S067,Weak hash function,medium,vendor/file04.py,95,yes
+S068,Insecure random,medium,src/api/file01.py,358,yes
+S069,Log injection,low,vendor/file11.py,294,yes
+S070,Insecure random,medium,tests/file09.py,145,no
+S071,Weak hash function,medium,src/worker/file03.py,85,yes
+S072,Missing authorization,high,src/api/file04.py,369,yes
+S073,Hard-coded secret,high,tests/file11.py,86,no
+S074,Insecure random,medium,vendor/file14.py,66,yes
+S075,Log injection,low,tests/file12.py,120,no
+S076,Insecure random,medium,vendor/file12.py,144,yes
+S077,Unvalidated redirect,medium,vendor/file07.py,221,yes
+S078,Path traversal,high,src/worker/file01.py,11,yes
+S079,Unvalidated redirect,medium,tests/file06.py,226,no
+S080,Hard-coded secret,high,tests/file10.py,235,no
+S081,Hard-coded secret,high,src/api/file12.py,128,yes
+S082,Log injection,low,tests/file04.py,74,no
+S083,Debug enabled,medium,src/worker/file06.py,8,yes
+S084,Insecure random,medium,tests/file06.py,333,no
+S085,Log injection,low,vendor/file11.py,284,yes
+S086,Weak hash function,medium,src/api/file02.py,107,yes
+S087,Log injection,low,src/worker/file14.py,102,yes
+S088,Debug enabled,medium,src/api/file14.py,276,yes
+S089,Unvalidated redirect,medium,src/worker/file08.py,367,yes
+S090,Log injection,low,src/api/file14.py,334,yes
+S091,Hard-coded secret,high,tests/file09.py,338,no
+S092,Insecure random,medium,tests/file02.py,348,no
+S093,Log injection,low,src/api/file04.py,265,yes
+S094,Insecure random,medium,src/api/file10.py,73,yes
+S095,Weak hash function,medium,vendor/file13.py,336,yes
+S096,Weak hash function,medium,vendor/file13.py,388,yes

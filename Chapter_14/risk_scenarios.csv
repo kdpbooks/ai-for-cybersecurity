@@ -1,0 +1,6 @@
+id,scenario,first_signs
+S1,Ransomware through a stolen remote access account,Unusual VPN session; remote desktop between machines; backups deleted; agent disabled
+S2,Supplier bank details changed for fraud,Mailbox rule created; bank details changed in the ERP
+S3,Theft of engineering drawings,Large download; external sharing link; upload to a file site
+S4,Contractor access misused in a plant,Session outside hours; new flow to an operator panel
+S5,Administrator account taken over,New member of a privileged group; sign-in from a new place

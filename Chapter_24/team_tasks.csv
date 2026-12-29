@@ -1,0 +1,10 @@
+task,hours_per_week,data_sensitivity,reversible_if_wrong,done_by
+Sorting phishing reports,9,medium,yes,2 analysts
+Writing tickets for flaws,5,high,yes,1 analyst
+Monthly report,3,high,yes,Lead
+Alert enrichment,14,medium,yes,4 analysts
+Blocking accounts,1,medium,partly,On-call analyst
+Customer questionnaires,4,medium,"no, once sent",Lead
+Rule writing,6,low,yes,1 engineer
+Log searches,11,high,yes,All
+Vendor reviews,3,medium,yes,Lead

@@ -1,0 +1,11 @@
+setting,current_value
+Legacy authentication protocols,Allowed
+Second factor for administrators,Required
+Second factor for users,Encouraged
+Automatic forwarding to external addresses,Allowed
+User consent to third-party applications,Allowed for all
+Anonymous sharing links,"Allowed, no expiry"
+Audit log,"Enabled, 90 days"
+Number of global administrators,7
+External sender banner,Disabled
+Guest accounts reviewed,Never

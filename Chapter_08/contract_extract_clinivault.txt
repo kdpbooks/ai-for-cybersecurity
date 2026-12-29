@@ -1,0 +1,9 @@
+CLINIVAULT - MASTER SERVICE AGREEMENT (FICTITIOUS EXTRACT)
+12.1 Provider shall implement commercially reasonable security measures.
+12.2 Provider shall notify Customer of a confirmed Security Incident within five (5) business days after confirmation.
+12.3 Customer may request Provider's most recent independent audit report once per year. On-site audits are excluded.
+12.4 Provider may engage subcontractors at its discretion and shall remain responsible for their performance.
+12.5 Upon termination, Provider shall make Customer Data available for download for fifteen (15) days, then delete it. Backups are deleted according to Provider's standard schedule.
+12.6 Provider may use aggregated or de-identified Customer Data to develop and improve its products, including machine learning features.
+15.2 Provider's total liability is limited to the fees paid during the twelve (12) months before the event. This limit applies to all claims, including breach of confidentiality.
+18.4 Customer Data is stored in the United States.

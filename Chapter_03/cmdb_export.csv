@@ -1,0 +1,238 @@
+ci_id,name,role,owner,os,site
+CI10173,TOL-HMI-03.velmor.example,operator panel (production),IT Ops,Windows 10,TOL
+CI10222,MTY-PC-037,workstation,,Windows 11,MTY
+CI10004,lyo-srv-05,backup,,Ubuntu 20.04,LYO
+CI10057,LYO-HMI-03,operator panel (production),HR,Windows 7,LYO
+CI10205,mty-pc-020,workstation,Sales,Windows 11,MTY
+CI10124,tol-srv-09,domain controller,IT Ops,Windows Server 2012 R2,TOL
+CI10200,MTY-PC-015.velmor.example,workstation,Sales,Windows 11,MTY
+CI10066,GDN-SRV-09,historian (production),Sales,Ubuntu 20.04,GDN
+CI10225,MTY-PC-040,workstation,HR,Windows 10,MTY
+CI10177,MTY-SRV-04,MES (production),Production,Windows Server 2016,MTY
+CI10041,LYO-PC-030.velmor.example,workstation,HR,Windows 11,LYO
+CI10214,mty-pc-029,workstation,HR,Windows 11,MTY
+CI10134,TOL-PC-007.velmor.example,workstation,IT Ops,Windows 10,TOL
+CI10156,TOL-PC-029,workstation,IT Ops,Windows 11,TOL
+CI10159,TOL-PC-032,workstation,IT Ops,Windows 11,TOL
+CI10182,MTY-SRV-09.velmor.example,MES (production),Production,Windows Server 2019,MTY
+CI10194,MTY-PC-009.velmor.example,workstation,HR,Windows 11,MTY
+CI10235,vlm-db-01,database,Production,Ubuntu 20.04,CLOUD
+CI10081,GDN-PC-012,workstation,Finance,Windows 10,GDN
+CI10121,tol-srv-06,print server,Sales,Windows Server 2022,TOL
+CI10170,TOL-PC-043.velmor.example,workstation,Sales,Windows 11,TOL
+CI10207,MTY-PC-022,workstation,Production,Windows 11,MTY
+CI20008,TOL-PC-908,workstation,IT Ops,Windows 10,MTY
+CI10047,LYO-PC-036.velmor.example,workstation,,Windows 11,LYO
+CI10142,tol-pc-015,workstation,HR,Windows 11,TOL
+CI10230,MTY-HMI-02.velmor.example,operator panel (production),Production,Windows 10,MTY
+CI10231,MTY-HMI-03,operator panel (production),HR,Windows 7,MTY
+CI10143,TOL-PC-016.velmor.example,workstation,Finance,Windows 11,TOL
+CI10042,LYO-PC-031,workstation,Sales,Windows 11,LYO
+CI10104,GDN-PC-035.velmor.example,workstation,Production,Windows 11,GDN
+CI10044,LYO-PC-033.velmor.example,workstation,Sales,Windows 11,LYO
+CI10089,GDN-PC-020.velmor.example,workstation,HR,Windows 11,GDN
+CI10148,tol-pc-021,workstation,IT Ops,Windows 11,TOL
+CI10092,GDN-PC-023.velmor.example,workstation,,Windows 10,GDN
+CI10080,GDN-PC-011.velmor.example,workstation,HR,Windows 11,GDN
+CI10018,LYO-PC-007,workstation,Finance,Windows 11,LYO
+CI10202,mty-pc-017,workstation,,Windows 11,MTY
+CI10146,TOL-PC-019.velmor.example,workstation,Sales,Windows 10,TOL
+CI10095,GDN-PC-026.velmor.example,workstation,IT Ops,Windows 10,GDN
+CI10139,tol-pc-012,workstation,Finance,Windows 10,TOL
+CI10052,lyo-pc-041,workstation,Finance,Windows 11,LYO
+CI10210,MTY-PC-025,workstation,Sales,Windows 11,MTY
+CI10072,GDN-PC-003,workstation,Production,Windows 11,GDN
+CI10206,MTY-PC-021.velmor.example,workstation,Finance,Windows 11,MTY
+CI10176,MTY-SRV-03.velmor.example,ERP application,Finance,Windows Server 2022,MTY
+CI10119,TOL-SRV-04.velmor.example,file server,HR,CentOS 7,TOL
+CI10175,mty-srv-02,file server,Production,Windows Server 2016,MTY
+CI10084,GDN-PC-015,workstation,IT Ops,Windows 11,GDN
+CI10038,LYO-PC-027.velmor.example,workstation,,Windows 11,LYO
+CI10025,lyo-pc-014,workstation,Sales,Windows 11,LYO
+CI10151,tol-pc-024,workstation,Production,Windows 11,TOL
+CI10166,tol-pc-039,workstation,Production,Windows 11,TOL
+CI10027,LYO-PC-016,workstation,Sales,Windows 11,LYO
+CI10233,vlm-web-02.velmor.example,web server,IT Ops,Ubuntu 22.04,CLOUD
+CI10087,GDN-PC-018,workstation,Production,Windows 11,GDN
+CI10059,GDN-SRV-02.velmor.example,HR application,HR,Windows Server 2022,GDN
+CI10158,TOL-PC-031.velmor.example,workstation,Sales,Windows 11,TOL
+CI10118,tol-srv-03,backup,HR,Windows Server 2019,TOL
+CI10054,LYO-PC-043,workstation,IT Ops,Windows 11,LYO
+CI10098,GDN-PC-029.velmor.example,workstation,Finance,Windows 10,GDN
+CI10114,GDN-HMI-02,operator panel (production),Production,Windows 10,GDN
+CI10117,TOL-SRV-02,web server,Sales,CentOS 7,TOL
+CI10160,tol-pc-033,workstation,Finance,Windows 11,TOL
+CI10048,LYO-PC-037,workstation,Production,Windows 11,LYO
+CI10090,GDN-PC-021,workstation,Production,Windows 11,GDN
+CI10103,gdn-pc-034,workstation,Finance,Windows 11,GDN
+CI10138,TOL-PC-011,workstation,Sales,Windows 11,TOL
+CI10110,GDN-PC-041.velmor.example,workstation,,Windows 11,GDN
+CI10024,LYO-PC-013,workstation,Sales,Windows 11,LYO
+CI10186,MTY-PC-001,workstation,IT Ops,Windows 11,MTY
+CI10102,GDN-PC-033,workstation,HR,Windows 11,GDN
+CI10161,TOL-PC-034.velmor.example,workstation,Sales,Windows 10,TOL
+CI10012,LYO-PC-001,workstation,Production,Windows 11,LYO
+CI10163,tol-pc-036,workstation,Finance,Windows 11,TOL
+CI10067,gdn-srv-10,HR application,Finance,Windows Server 2019,GDN
+CI10016,lyo-pc-005,workstation,IT Ops,Windows 11,LYO
+CI10168,TOL-PC-041,workstation,Finance,Windows 10,TOL
+CI10228,MTY-PC-043,workstation,,Windows 11,MTY
+CI10085,gdn-pc-016,workstation,Production,Windows 10,GDN
+CI10065,GDN-SRV-08.velmor.example,file server,HR,Windows Server 2012 R2,GDN
+CI10002,LYO-SRV-03.velmor.example,HR application,IT Ops,CentOS 7,LYO
+CI10141,TOL-PC-014,workstation,HR,Windows 11,TOL
+CI10029,LYO-PC-018.velmor.example,workstation,,Windows 11,LYO
+CI10201,MTY-PC-016,workstation,HR,Windows 11,MTY
+CI10178,mty-srv-05,ERP application,Sales,Windows Server 2019,MTY
+CI10046,lyo-pc-035,workstation,Finance,Windows 11,LYO
+CI10128,TOL-PC-001.velmor.example,workstation,Sales,Windows 11,TOL
+CI10003,LYO-SRV-04,HR application,Production,Windows Server 2019,LYO
+CI10137,TOL-PC-010.velmor.example,workstation,,Windows 11,TOL
+CI20010,LYO-PC-910,workstation,IT Ops,Windows 10,MTY
+CI10131,TOL-PC-004.velmor.example,workstation,IT Ops,Windows 11,TOL
+CI10135,TOL-PC-008,workstation,Finance,Windows 11,TOL
+CI10000,LYO-SRV-01,domain controller,Production,Windows Server 2022,LYO
+CI10226,mty-pc-041,workstation,Production,Windows 11,MTY
+CI10030,LYO-PC-019,workstation,IT Ops,Windows 11,LYO
+CI10023,LYO-PC-012.velmor.example,workstation,Finance,Windows 11,LYO
+CI20000,LYO-PC-900,workstation,IT Ops,Windows 10,MTY
+CI10203,MTY-PC-018.velmor.example,workstation,IT Ops,Windows 10,MTY
+CI10088,gdn-pc-019,workstation,,Windows 11,GDN
+CI10056,LYO-HMI-02.velmor.example,operator panel (production),Production,Windows 7,LYO
+CI10062,GDN-SRV-05.velmor.example,ERP application,Production,Windows Server 2022,GDN
+CI10191,MTY-PC-006.velmor.example,workstation,Finance,Windows 11,MTY
+CI10112,gdn-pc-043,workstation,IT Ops,Windows 11,GDN
+CI10076,gdn-pc-007,workstation,IT Ops,Windows 11,GDN
+CI10144,TOL-PC-017,workstation,Sales,Windows 11,TOL
+CI10189,MTY-PC-004,workstation,,Windows 11,MTY
+CI10174,MTY-SRV-01,backup,IT Ops,CentOS 7,MTY
+CI10147,TOL-PC-020,workstation,Production,Windows 11,TOL
+CI10229,mty-hmi-01,operator panel (production),,Windows 7,MTY
+CI10184,mty-srv-11,HR application,IT Ops,Windows Server 2022,MTY
+CI10070,gdn-pc-001,workstation,Production,Windows 10,GDN
+CI10188,MTY-PC-003.velmor.example,workstation,,Windows 11,MTY
+CI10132,TOL-PC-005,workstation,IT Ops,Windows 10,TOL
+CI10213,MTY-PC-028,workstation,Finance,Windows 11,MTY
+CI10154,tol-pc-027,workstation,IT Ops,Windows 11,TOL
+CI10058,gdn-srv-01,domain controller,IT Ops,Windows Server 2019,GDN
+CI10140,TOL-PC-013.velmor.example,workstation,IT Ops,Windows 11,TOL
+CI10116,TOL-SRV-01.velmor.example,database,IT Ops,Ubuntu 20.04,TOL
+CI20007,LYO-PC-907,workstation,IT Ops,Windows 10,GDN
+CI10193,mty-pc-008,workstation,Sales,Windows 11,MTY
+CI10149,TOL-PC-022.velmor.example,workstation,Production,Windows 10,TOL
+CI10071,GDN-PC-002.velmor.example,workstation,,Windows 11,GDN
+CI10181,mty-srv-08,print server,,Ubuntu 20.04,MTY
+CI10192,MTY-PC-007,workstation,,Windows 11,MTY
+CI10179,MTY-SRV-06.velmor.example,backup,Sales,Windows Server 2012 R2,MTY
+CI10212,MTY-PC-027.velmor.example,workstation,,Windows 11,MTY
+CI10183,MTY-SRV-10,web server,Finance,Ubuntu 20.04,MTY
+CI10010,lyo-srv-11,backup,IT Ops,Windows Server 2022,LYO
+CI10218,MTY-PC-033.velmor.example,workstation,,Windows 11,MTY
+CI10022,lyo-pc-011,workstation,Production,Windows 11,LYO
+CI10064,gdn-srv-07,database,Production,Ubuntu 20.04,GDN
+CI10215,MTY-PC-030.velmor.example,workstation,Production,Windows 11,MTY
+CI20006,LYO-PC-906,workstation,IT Ops,Windows 10,MTY
+CI10145,tol-pc-018,workstation,Finance,Windows 11,TOL
+CI10033,LYO-PC-022,workstation,Finance,Windows 11,LYO
+CI10053,LYO-PC-042.velmor.example,workstation,Finance,Windows 11,LYO
+CI10220,mty-pc-035,workstation,HR,Windows 11,MTY
+CI10040,lyo-pc-029,workstation,IT Ops,Windows 11,LYO
+CI10036,LYO-PC-025,workstation,Sales,Windows 10,LYO
+CI10125,TOL-SRV-10.velmor.example,print server,Finance,Windows Server 2022,TOL
+CI10172,tol-hmi-02,operator panel (production),Finance,Windows 10,TOL
+CI10094,gdn-pc-025,workstation,Production,Windows 11,GDN
+CI10099,GDN-PC-030,workstation,Production,Windows 11,GDN
+CI10091,gdn-pc-022,workstation,Sales,Windows 11,GDN
+CI10152,TOL-PC-025.velmor.example,workstation,Production,Windows 11,TOL
+CI10198,MTY-PC-013,workstation,HR,Windows 11,MTY
+CI10077,GDN-PC-008.velmor.example,workstation,HR,Windows 10,GDN
+CI10209,MTY-PC-024.velmor.example,workstation,IT Ops,Windows 11,MTY
+CI10049,lyo-pc-038,workstation,Finance,Windows 11,LYO
+CI10113,GDN-HMI-01.velmor.example,operator panel (production),,Windows 10,GDN
+CI10031,lyo-pc-020,workstation,Production,Windows 11,LYO
+CI20002,LYO-PC-902,workstation,IT Ops,Windows 10,LYO
+CI10240,vlm-bi-01,reporting,Production,Windows Server 2019,CLOUD
+CI10107,GDN-PC-038.velmor.example,workstation,,Windows 11,GDN
+CI10115,gdn-hmi-03,operator panel (production),HR,Windows 10,GDN
+CI10035,LYO-PC-024.velmor.example,workstation,HR,Windows 11,LYO
+CI10017,LYO-PC-006.velmor.example,workstation,Production,Windows 11,LYO
+CI10157,tol-pc-030,workstation,HR,Windows 11,TOL
+CI10001,lyo-srv-02,ERP application,Production,Windows Server 2019,LYO
+CI10120,TOL-SRV-05,file server,HR,Windows Server 2019,TOL
+CI10133,tol-pc-006,workstation,,Windows 11,TOL
+CI10223,mty-pc-038,workstation,HR,Windows 11,MTY
+CI10075,GDN-PC-006,workstation,IT Ops,Windows 11,GDN
+CI10100,gdn-pc-031,workstation,IT Ops,Windows 11,GDN
+CI10217,mty-pc-032,workstation,Finance,Windows 10,MTY
+CI10061,gdn-srv-04,historian (production),Sales,Windows Server 2019,GDN
+CI10063,GDN-SRV-06,domain controller,,Windows Server 2019,GDN
+CI10169,tol-pc-042,workstation,Sales,Windows 11,TOL
+CI10106,gdn-pc-037,workstation,Sales,Windows 11,GDN
+CI10028,lyo-pc-017,workstation,IT Ops,Windows 10,LYO
+CI10221,MTY-PC-036.velmor.example,workstation,Sales,Windows 11,MTY
+CI20001,MTY-PC-901,workstation,IT Ops,Windows 10,GDN
+CI10101,GDN-PC-032.velmor.example,workstation,Finance,Windows 11,GDN
+CI10011,LYO-SRV-12.velmor.example,MES (production),HR,Windows Server 2019,LYO
+CI10208,mty-pc-023,workstation,HR,Windows 11,MTY
+CI10227,MTY-PC-042.velmor.example,workstation,,Windows 11,MTY
+CI10211,mty-pc-026,workstation,Finance,Windows 11,MTY
+CI20009,GDN-PC-909,workstation,IT Ops,Windows 10,MTY
+CI10196,mty-pc-011,workstation,,Windows 11,MTY
+CI10019,lyo-pc-008,workstation,IT Ops,Windows 11,LYO
+CI10126,TOL-SRV-11,print server,,Windows Server 2019,TOL
+CI10155,TOL-PC-028.velmor.example,workstation,Sales,Windows 11,TOL
+CI10078,GDN-PC-009,workstation,Finance,Windows 11,GDN
+CI10050,LYO-PC-039.velmor.example,workstation,Sales,Windows 11,LYO
+CI10153,TOL-PC-026,workstation,HR,Windows 11,TOL
+CI10014,LYO-PC-003.velmor.example,workstation,Finance,Windows 11,LYO
+CI10055,lyo-hmi-01,operator panel (production),Finance,Windows 10,LYO
+CI10086,GDN-PC-017.velmor.example,workstation,Production,Windows 11,GDN
+CI10190,mty-pc-005,workstation,Production,Windows 11,MTY
+CI10034,lyo-pc-023,workstation,Finance,Windows 11,LYO
+CI10082,gdn-pc-013,workstation,Finance,Windows 11,GDN
+CI10069,GDN-SRV-12,ERP application,Finance,Windows Server 2022,GDN
+CI10073,gdn-pc-004,workstation,Finance,Windows 11,GDN
+CI10032,LYO-PC-021.velmor.example,workstation,IT Ops,Windows 11,LYO
+CI10006,LYO-SRV-07,HR application,HR,Ubuntu 22.04,LYO
+CI10232,vlm-web-01,web server,IT Ops,Ubuntu 22.04,CLOUD
+CI10167,TOL-PC-040.velmor.example,workstation,,Windows 11,TOL
+CI10109,gdn-pc-040,workstation,,Windows 11,GDN
+CI10195,MTY-PC-010,workstation,,Windows 11,MTY
+CI10093,GDN-PC-024,workstation,Finance,Windows 11,GDN
+CI10197,MTY-PC-012.velmor.example,workstation,Sales,Windows 11,MTY
+CI10238,vlm-vpn-gw,remote access,,Ubuntu 22.04,CLOUD
+CI10165,TOL-PC-038,workstation,,Windows 11,TOL
+CI10083,GDN-PC-014.velmor.example,workstation,Finance,Windows 11,GDN
+CI10199,mty-pc-014,workstation,Finance,Windows 11,MTY
+CI20005,TOL-PC-905,workstation,IT Ops,Windows 10,LYO
+CI10013,lyo-pc-002,workstation,Production,Windows 11,LYO
+CI10060,GDN-SRV-03,file server,Finance,Ubuntu 20.04,GDN
+CI10162,TOL-PC-035,workstation,Production,Windows 11,TOL
+CI10043,lyo-pc-032,workstation,IT Ops,Windows 10,LYO
+CI10051,LYO-PC-040,workstation,Production,Windows 11,LYO
+CI10005,LYO-SRV-06.velmor.example,backup,IT Ops,Windows Server 2019,LYO
+CI10216,MTY-PC-031,workstation,HR,Windows 11,MTY
+CI10129,TOL-PC-002,workstation,Production,Windows 11,TOL
+CI10007,lyo-srv-08,print server,IT Ops,Windows Server 2022,LYO
+CI10123,TOL-SRV-08,backup,Finance,Windows Server 2022,TOL
+CI10136,tol-pc-009,workstation,IT Ops,Windows 11,TOL
+CI20003,LYO-PC-903,workstation,IT Ops,Windows 10,MTY
+CI10122,TOL-SRV-07.velmor.example,HR application,Production,Windows Server 2016,TOL
+CI10108,GDN-PC-039,workstation,IT Ops,Windows 11,GDN
+CI10045,LYO-PC-034,workstation,Finance,Windows 11,LYO
+CI10074,GDN-PC-005.velmor.example,workstation,HR,Windows 10,GDN
+CI10097,gdn-pc-028,workstation,Finance,Windows 10,GDN
+CI10204,MTY-PC-019,workstation,Sales,Windows 11,MTY
+CI20004,GDN-PC-904,workstation,IT Ops,Windows 10,LYO
+CI10008,LYO-SRV-09.velmor.example,historian (production),,Ubuntu 20.04,LYO
+CI10096,GDN-PC-027,workstation,Finance,Windows 10,GDN
+CI10020,LYO-PC-009.velmor.example,workstation,,Windows 11,LYO
+CI10127,tol-srv-12,database,HR,Ubuntu 20.04,TOL
+CI10015,LYO-PC-004,workstation,Sales,Windows 11,LYO
+CI10105,GDN-PC-036,workstation,Production,Windows 11,GDN
+CI10037,lyo-pc-026,workstation,IT Ops,Windows 11,LYO
+CI10130,tol-pc-003,workstation,IT Ops,Windows 11,TOL
+CI10234,vlm-api-01,customer portal API,Production,Ubuntu 22.04,CLOUD
+CI10171,TOL-HMI-01,operator panel (production),Production,Windows 7,TOL
+CI10026,LYO-PC-015.velmor.example,workstation,Finance,Windows 10,LYO
+CI10009,LYO-SRV-10,HR application,,Windows Server 2022,LYO

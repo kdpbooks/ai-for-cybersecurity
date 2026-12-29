@@ -1,0 +1,24 @@
+source,event_type,gb_per_day,collected,retention_days
+Identity provider,Sign-ins,1.2,yes,30
+Identity provider,Administration changes,0.1,yes,30
+Directory servers,Security events,9.5,yes,90
+Directory servers,Debug,14.0,yes,90
+Workstations,Process creation,18.0,no,0
+Workstations,Endpoint agent alerts,0.2,yes,180
+Firewall,Allowed connections,61.0,yes,365
+Firewall,Blocked connections,38.0,yes,365
+Firewall,Configuration changes,0.01,no,0
+VPN,Sessions,0.6,yes,90
+Web proxy,Requests,27.0,yes,180
+Mail,Message trace,2.1,no,0
+Mail,Mailbox rules and access,0.4,no,0
+Office suite,File sharing,1.5,no,0
+ERP,User activity,0.8,no,0
+ERP,Supplier bank detail changes,0.01,no,0
+Backup server,Job results,0.05,yes,30
+Backup server,Administration,0.02,no,0
+Production network,Passive sensor,4.0,no,0
+Print servers,Print jobs,3.2,yes,365
+Web servers,Access logs,12.5,yes,365
+Cloud platform,Audit log,2.4,yes,30
+Load balancer,Health checks,22.0,yes,90

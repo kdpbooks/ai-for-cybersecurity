@@ -1,0 +1,7 @@
+application,publisher_verified,permissions,granted_by,users,last_used
+Calendar Sync Pro,yes,Calendars.Read,user,41,2026-12-20
+MailMerge Helper,no,Mail.ReadWrite; Mail.Send; offline_access,user,1,2026-12-19
+Notely,yes,User.Read,user,17,2026-12-18
+PDF Magic,no,Files.ReadWrite.All; offline_access,administrator,250,2025-08-02
+Approved AI Assistant,yes,Files.Read; Mail.Read,administrator,168,2026-12-21
+Old CRM connector,yes,Mail.Read; Contacts.Read; offline_access,administrator,250,2024-11-15

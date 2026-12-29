@@ -1,0 +1,25 @@
+vendor,service,data,stops_care_if_down,access_to_network_or_premises,yearly_spend_usd
+Clinivault,Electronic health record hosting,patient,yes,permanent,1840000
+RadiantPACS,Medical imaging archive,patient,yes,permanent,620000
+CareLink Labs,Laboratory interface,patient,yes,permanent,210000
+MedServe Remote,Remote maintenance of scanners,patient,yes,permanent,95000
+PaySecure One,Payment terminals,payment,no,none,48000
+StaffPlan Pro,Staff schedules,staff,no,none,72000
+Dictanote AI,Transcription of medical notes with AI,patient,no,permanent,36000
+CleanCorp,Cleaning services,none,no,physical,890000
+GreenKitchen,Catering,none,no,physical,1250000
+SecureShred,Destruction of paper files,patient,no,physical,9000
+BlueWave Telecom,Internet and telephony,none,yes,none,310000
+NorthPower HVAC,"Heating and ventilation control, remote access",none,yes,permanent,140000
+Insight Survey,Patient satisfaction surveys,patient,no,none,12000
+Lumen Print,Printing of appointment letters,patient,no,none,58000
+OfficeBox,Office supplies,none,no,none,165000
+CloudMailer,Email delivery,staff,no,none,7000
+Helpdesk Heroes,"IT support, evenings and weekends",staff,no,permanent,134000
+LegalWise,Law firm,patient,no,none,220000
+BackupBay,Offsite backups,patient,yes,permanent,88000
+ParkEasy,Parking management,none,no,none,41000
+UniformPlus,Laundry of uniforms,none,no,physical,175000
+RecruitNow,Recruitment platform,staff,no,none,26000
+PharmaTrack,Pharmacy stock management,patient,yes,none,150000
+ArtInWalls,Paintings rental,none,no,none,15000

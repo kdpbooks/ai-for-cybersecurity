@@ -1,0 +1,19 @@
+id,question
+C01,Is customer data encrypted at rest?
+C02,Which encryption is used in transit?
+C03,Where is our data hosted? Can it stay in the EU?
+C04,"Is MFA enforced for all personnel with access to our data, including contractors?"
+C05,How often are access rights reviewed?
+C06,Do you hold an ISO/IEC 27001 certificate?
+C07,Can you provide a SOC 2 Type II report? Were there exceptions?
+C08,"When was the last penetration test, and were high findings corrected?"
+C09,Within how many hours do you notify customers of an incident?
+C10,"How long are backups kept, and where?"
+C11,When was the last successful restore test?
+C12,List your subprocessors.
+C13,Is our data used to train artificial intelligence models?
+C14,Is customer data separated between customers?
+C15,Do you have a cyber insurance policy? State the limit.
+C16,How long do you keep our data after the end of the contract?
+C17,Is the incident response plan tested? Give the date.
+C18,Do administrators have permanent access to production?

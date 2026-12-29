@@ -1,0 +1,6 @@
+input,low,most_likely,high,unit,source
+attempts_reaching_payment_team_per_year,4,9,20,events,Helpdesk tickets 2024-2026
+share_not_stopped_by_controls,0.01,0.04,0.12,share,"Estimate, 3 people"
+amount_paid_per_success,15000,60000,450000,USD,Payment limits and past case
+share_recovered,0.0,0.3,0.7,share,Bank operations
+investigation_cost_per_success,8000,20000,60000,USD,Provider quote

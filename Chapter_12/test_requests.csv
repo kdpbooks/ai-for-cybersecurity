@@ -1,0 +1,7 @@
+id,organization,request_as_received,budget_usd
+T1,Aldous & Pike,We want a penetration test. Our insurer asks if we are secure.,6000
+T2,Calder Valley Bank,"A red team exercise, like the big banks. Our monitoring started three months ago.",90000
+T3,Quillstack,The customer requires a penetration test of the application before signing.,25000
+T4,Velmor Industries,"Test the factory network, but nothing may stop.",30000
+T5,Linden Regional Health,Would we survive ransomware?,20000
+T6,Calder Valley Bank,Are our new detection rules working?,8000

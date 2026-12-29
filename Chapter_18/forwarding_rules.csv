@@ -1,0 +1,6 @@
+mailbox,rule_name,destination,created
+f.adeyemi,to assistant,internal: l.park,2026-02-03
+billing@quillstack.example,archive,external: billing-archive@accounting-partner.example,2024-05-14
+g.moretti,.,external: gm.backup2291@freemail.example,2026-12-17
+support@quillstack.example,copy,external: old-ticket-tool@helpvendor.example,2023-09-01
+c.nolan,vacation,internal: team-sales,2026-12-18

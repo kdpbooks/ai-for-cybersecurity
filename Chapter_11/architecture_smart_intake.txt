@@ -1,0 +1,9 @@
+SMART INTAKE - NEW FEATURE - ARCHITECTURE NOTE, DECEMBER 2026
+1. A customer's client uploads a document (PDF, image, Word) through a public web form, without an account. The form address contains a customer identifier.
+2. The file goes to the bucket qs-support-uploads.
+3. A worker converts it to text with the docparser package, then calls an external AI service with the text and the instruction "extract name, address, amount, bank account".
+4. The result is written in the main database, in the customer's workspace.
+5. If the amount is under 1,000 dollars, the request is approved automatically and an event is sent to the customer's accounting system through a webhook address that the customer configures.
+6. Support staff can open any uploaded file through the internal console.
+7. The worker uses the ci-runner account's key, stored in an environment variable.
+8. Uploaded files are kept "for now".

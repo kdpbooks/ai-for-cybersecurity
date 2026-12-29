@@ -1,0 +1,304 @@
+finding_id,scanner,host,cve,title,cvss,first_seen,fix
+F0224,A,lrh-pc-018,CVE-2021-40444,MSHTML remote code execution,8.8,2026-07-16,Windows cumulative update
+F0174,A,lrh-srv-18,CVE-2024-38063,Windows TCP/IP remote code execution,9.8,2026-10-28,Windows cumulative update
+F0212,B,LRH-PC-013.LINDENHEALTH.EXAMPLE,CVE-2024-30078,Wi-Fi driver remote code execution,8.8,2026-02-18,Windows cumulative update
+F0204,A,lrh-pc-009,CVE-2022-30190,MSDT remote code execution,7.8,2026-08-05,Windows cumulative update
+F0055,A,lrh-log-01,CVE-2023-38408,OpenSSH ssh-agent remote code execution,9.8,2026-02-27,Update OpenSSH
+F0209,A,lrh-pc-010,CVE-2021-40444,MSHTML remote code execution,8.8,2026-06-28,Windows cumulative update
+F0101,A,lrh-srv-08,CVE-2023-48795,SSH prefix truncation (Terrapin),5.9,2026-07-27,Update OpenSSH
+F0152,A,lrh-srv-13,CVE-2022-37434,zlib buffer overflow,9.8,2026-04-13,Update zlib
+F0067,A,lrh-srv-01,CVE-2024-38063,Windows TCP/IP remote code execution,9.8,2026-10-02,Windows cumulative update
+F0203,A,lrh-pc-008,CVE-2024-21412,Internet Shortcut Files bypass,8.1,2026-05-26,Windows cumulative update
+F0004,A,lrh-web-01,CVE-2023-48795,SSH prefix truncation (Terrapin),5.9,2026-12-14,Update OpenSSH
+F0011,A,lrh-web-01,CVE-2023-28531,OpenSSH ssh-add constraint omission,9.8,2026-02-26,Update OpenSSH
+F0002,B,LRH-GW-01.LINDENHEALTH.EXAMPLE,CVE-2023-4966,NetScaler Gateway information disclosure (Citrix Bleed),7.5,2026-02-11,Update NetScaler and end all sessions
+F0175,A,lrh-med-01,CVE-2019-0708,Remote Desktop Services remote code execution (BlueKeep),9.8,2026-03-15,Vendor patch or isolation
+F0062,B,LRH-LOG-01.LINDENHEALTH.EXAMPLE,CVE-2024-0727,OpenSSL PKCS12 crash,5.5,2026-04-01,Update OpenSSL
+F0259,A,lrh-pc-035,CVE-2022-30190,MSDT remote code execution,7.8,2026-05-08,Windows cumulative update
+F0184,B,LRH-MED-03.LINDENHEALTH.EXAMPLE,CVE-2017-0144,SMBv1 remote code execution (EternalBlue),8.8,2026-04-28,Vendor patch or isolation
+F0074,A,lrh-srv-02,CVE-2023-28531,OpenSSH ssh-add constraint omission,9.8,2026-03-02,Update OpenSSH
+F0229,A,lrh-pc-020,CVE-2023-23397,Outlook elevation of privilege,9.8,2026-08-30,Office update
+F0218,A,lrh-pc-015,CVE-2023-23397,Outlook elevation of privilege,9.8,2026-03-03,Office update
+F0119,A,lrh-srv-09,CVE-2023-2650,OpenSSL slow ASN.1,6.5,2026-03-28,Update OpenSSL
+F0194,B,LRH-PC-002.LINDENHEALTH.EXAMPLE,CVE-2021-40444,MSHTML remote code execution,8.8,2026-10-07,Windows cumulative update
+F0080,A,lrh-srv-02,CVE-2022-2068,OpenSSL c_rehash command injection,7.3,2026-06-28,Update OpenSSL
+F0291,A,lrh-pc-055,CVE-2024-21412,Internet Shortcut Files bypass,8.1,2026-11-25,Windows cumulative update
+F0270,A,lrh-pc-044,CVE-2024-21412,Internet Shortcut Files bypass,8.1,2026-02-09,Windows cumulative update
+F0079,A,lrh-srv-02,CVE-2022-37434,zlib buffer overflow,9.8,2026-07-02,Update zlib
+F0035,B,LRH-WEB-03.LINDENHEALTH.EXAMPLE,CVE-2024-0727,OpenSSL PKCS12 crash,5.5,2026-11-10,Update OpenSSL
+F0219,A,lrh-pc-015,CVE-2022-30190,MSDT remote code execution,7.8,2026-08-07,Windows cumulative update
+F0014,A,lrh-web-01,CVE-2019-11358,jQuery prototype pollution,6.1,2026-10-05,Update jQuery
+F0141,A,lrh-srv-13,CVE-2021-41617,OpenSSH privilege escalation,7.0,2026-09-29,Update OpenSSH
+F0070,A,lrh-srv-02,CVE-2023-2650,OpenSSL slow ASN.1,6.5,2026-09-26,Update OpenSSL
+F0112,A,lrh-srv-09,CVE-2022-0778,OpenSSL denial of service,7.5,2026-03-07,Update OpenSSL
+F0033,A,lrh-web-03,CVE-2023-38408,OpenSSH ssh-agent remote code execution,9.8,2026-08-03,Update OpenSSH
+F0076,A,lrh-srv-02,CVE-2024-6387,OpenSSH server race condition (regreSSHion),8.1,2026-05-19,Update OpenSSH
+F0075,B,LRH-SRV-02.LINDENHEALTH.EXAMPLE,CVE-2023-28531,OpenSSH ssh-add constraint omission,9.8,2026-02-19,Update OpenSSH
+F0038,A,lrh-web-03,CVE-2023-5678,OpenSSL slow DH check,5.3,2026-08-03,Update OpenSSL
+F0265,A,lrh-pc-036,CVE-2023-38831,WinRAR code execution,7.8,2026-06-23,Update WinRAR
+F0176,B,LRH-MED-01.LINDENHEALTH.EXAMPLE,CVE-2019-0708,Remote Desktop Services remote code execution (BlueKeep),9.8,2026-02-10,Vendor patch or isolation
+F0151,B,LRH-SRV-13.LINDENHEALTH.EXAMPLE,CVE-2023-2650,OpenSSL slow ASN.1,6.5,2026-12-22,Update OpenSSL
+F0276,A,lrh-pc-046,CVE-2021-40444,MSHTML remote code execution,8.8,2026-07-12,Windows cumulative update
+F0222,A,lrh-pc-017,CVE-2021-40444,MSHTML remote code execution,8.8,2026-03-27,Windows cumulative update
+F0246,A,lrh-pc-027,CVE-2023-38831,WinRAR code execution,7.8,2026-08-11,Update WinRAR
+F0069,A,lrh-srv-01,CVE-2023-36884,Windows Search remote code execution,7.5,2026-09-01,Windows cumulative update
+F0235,A,lrh-pc-023,CVE-2024-21412,Internet Shortcut Files bypass,8.1,2026-09-01,Windows cumulative update
+F0072,A,lrh-srv-02,CVE-2023-0286,OpenSSL type confusion,7.4,2026-07-07,Update OpenSSL
+F0143,A,lrh-srv-13,CVE-2018-15473,OpenSSH user enumeration,5.3,2026-09-02,Update OpenSSH
+F0039,A,lrh-web-03,CVE-2024-6387,OpenSSH server race condition (regreSSHion),8.1,2026-07-05,Update OpenSSH
+F0233,A,lrh-pc-023,CVE-2021-40444,MSHTML remote code execution,8.8,2026-07-28,Windows cumulative update
+F0026,A,lrh-web-02,CVE-2023-0286,OpenSSL type confusion,7.4,2026-10-14,Update OpenSSL
+F0292,A,lrh-pc-055,CVE-2023-23397,Outlook elevation of privilege,9.8,2026-04-08,Office update
+F0130,A,lrh-srv-11,CVE-2024-0727,OpenSSL PKCS12 crash,5.5,2026-05-16,Update OpenSSL
+F0156,B,LRH-SRV-14.LINDENHEALTH.EXAMPLE,CVE-2016-2183,TLS: 64-bit block ciphers (SWEET32),7.5,2026-04-20,Disable weak TLS ciphers
+F0047,A,lrh-web-03,CVE-2020-11022,jQuery cross-site scripting,6.1,2026-10-02,Update jQuery
+F0113,A,lrh-srv-09,CVE-2024-0727,OpenSSL PKCS12 crash,5.5,2026-05-07,Update OpenSSL
+F0099,A,lrh-srv-08,CVE-2022-37434,zlib buffer overflow,9.8,2026-07-31,Update zlib
+F0017,B,LRH-WEB-01.LINDENHEALTH.EXAMPLE,CVE-2023-25690,Apache mod_proxy request smuggling,9.8,2026-03-31,Update Apache HTTP Server
+F0168,A,lrh-srv-17,CVE-2016-2183,TLS: 64-bit block ciphers (SWEET32),7.5,2026-12-05,Disable weak TLS ciphers
+F0216,A,lrh-pc-015,CVE-2024-30078,Wi-Fi driver remote code execution,8.8,2026-09-23,Windows cumulative update
+F0238,A,lrh-pc-024,CVE-2024-21412,Internet Shortcut Files bypass,8.1,2026-10-30,Windows cumulative update
+F0286,B,LRH-PC-049.LINDENHEALTH.EXAMPLE,CVE-2023-38831,WinRAR code execution,7.8,2026-02-22,Update WinRAR
+F0201,A,lrh-pc-008,CVE-2022-30190,MSDT remote code execution,7.8,2026-12-14,Windows cumulative update
+F0050,B,LRH-WEB-03.LINDENHEALTH.EXAMPLE,CVE-2024-4577,PHP-CGI argument injection,9.8,2026-03-17,Update PHP
+F0213,A,lrh-pc-013,CVE-2021-40444,MSHTML remote code execution,8.8,2026-09-30,Windows cumulative update
+F0170,A,lrh-srv-17,CVE-2024-38063,Windows TCP/IP remote code execution,9.8,2026-04-07,Windows cumulative update
+F0227,A,lrh-pc-019,CVE-2024-21412,Internet Shortcut Files bypass,8.1,2026-02-17,Windows cumulative update
+F0114,A,lrh-srv-09,CVE-2023-38408,OpenSSH ssh-agent remote code execution,9.8,2026-09-06,Update OpenSSH
+F0054,A,lrh-log-01,CVE-2021-44228,Log4j remote code execution (Log4Shell),10.0,2026-03-26,Update Log4j
+F0202,B,LRH-PC-008.LINDENHEALTH.EXAMPLE,CVE-2022-30190,MSDT remote code execution,7.8,2026-06-15,Windows cumulative update
+F0275,A,lrh-pc-046,CVE-2023-38831,WinRAR code execution,7.8,2026-06-25,Update WinRAR
+F0044,A,lrh-web-03,CVE-2021-41617,OpenSSH privilege escalation,7.0,2026-05-28,Update OpenSSH
+F0045,B,LRH-WEB-03.LINDENHEALTH.EXAMPLE,CVE-2021-41617,OpenSSH privilege escalation,7.0,2026-03-18,Update OpenSSH
+F0030,A,lrh-web-02,CVE-2020-11022,jQuery cross-site scripting,6.1,2026-04-20,Update jQuery
+F0211,A,lrh-pc-013,CVE-2024-30078,Wi-Fi driver remote code execution,8.8,2026-02-22,Windows cumulative update
+F0258,A,lrh-pc-035,CVE-2024-38112,MSHTML platform spoofing,7.5,2026-06-16,Windows cumulative update
+F0148,A,lrh-srv-13,CVE-2022-0778,OpenSSL denial of service,7.5,2026-03-07,Update OpenSSL
+F0267,A,lrh-pc-042,CVE-2021-40444,MSHTML remote code execution,8.8,2026-08-10,Windows cumulative update
+F0182,A,lrh-med-03,CVE-2019-0708,Remote Desktop Services remote code execution (BlueKeep),9.8,2026-07-09,Vendor patch or isolation
+F0094,A,lrh-srv-06,CVE-2023-36884,Windows Search remote code execution,7.5,2026-10-24,Windows cumulative update
+F0232,A,lrh-pc-022,CVE-2023-38831,WinRAR code execution,7.8,2026-07-21,Update WinRAR
+F0257,A,lrh-pc-034,CVE-2024-21412,Internet Shortcut Files bypass,8.1,2026-08-19,Windows cumulative update
+F0243,A,lrh-pc-025,CVE-2023-23397,Outlook elevation of privilege,9.8,2026-05-06,Office update
+F0299,B,LRH-PC-058.LINDENHEALTH.EXAMPLE,CVE-2023-23397,Outlook elevation of privilege,9.8,2026-05-31,Office update
+F0066,B,LRH-SRV-01.LINDENHEALTH.EXAMPLE,CVE-2016-2183,TLS: 64-bit block ciphers (SWEET32),7.5,2026-05-14,Disable weak TLS ciphers
+F0106,A,lrh-srv-08,CVE-2021-3711,OpenSSL SM2 buffer overflow,9.8,2026-11-06,Update OpenSSL
+F0019,A,lrh-web-02,CVE-2022-37434,zlib buffer overflow,9.8,2026-09-01,Update zlib
+F0107,A,lrh-srv-08,CVE-2023-5678,OpenSSL slow DH check,5.3,2026-12-08,Update OpenSSL
+F0020,B,LRH-WEB-02.LINDENHEALTH.EXAMPLE,CVE-2022-37434,zlib buffer overflow,9.8,2026-08-04,Update zlib
+F0185,A,lrh-med-04,CVE-2019-0708,Remote Desktop Services remote code execution (BlueKeep),9.8,2026-03-31,Vendor patch or isolation
+F0081,B,LRH-SRV-02.LINDENHEALTH.EXAMPLE,CVE-2022-2068,OpenSSL c_rehash command injection,7.3,2026-02-02,Update OpenSSL
+F0284,A,lrh-pc-049,CVE-2022-30190,MSDT remote code execution,7.8,2026-06-06,Windows cumulative update
+F0142,A,lrh-srv-13,CVE-2022-2068,OpenSSL c_rehash command injection,7.3,2026-05-28,Update OpenSSL
+F0180,A,lrh-med-02,CVE-2017-0144,SMBv1 remote code execution (EternalBlue),8.8,2026-03-27,Vendor patch or isolation
+F0165,A,lrh-srv-16,CVE-2020-0796,SMBv3 remote code execution,10.0,2026-09-04,Windows cumulative update
+F0297,A,lrh-pc-058,CVE-2022-30190,MSDT remote code execution,7.8,2026-08-14,Windows cumulative update
+F0210,A,lrh-pc-013,CVE-2022-30190,MSDT remote code execution,7.8,2026-08-10,Windows cumulative update
+F0096,A,lrh-srv-07,CVE-2020-1472,Netlogon elevation of privilege,5.5,2026-10-08,Windows cumulative update
+F0249,A,lrh-pc-029,CVE-2023-23397,Outlook elevation of privilege,9.8,2026-11-12,Office update
+F0012,A,lrh-web-01,CVE-2021-3711,OpenSSL SM2 buffer overflow,9.8,2026-07-08,Update OpenSSL
+F0190,B,LRH-PC-001.LINDENHEALTH.EXAMPLE,CVE-2022-30190,MSDT remote code execution,7.8,2026-10-07,Windows cumulative update
+F0102,A,lrh-srv-08,CVE-2023-28531,OpenSSH ssh-add constraint omission,9.8,2026-06-19,Update OpenSSH
+F0260,B,LRH-PC-035.LINDENHEALTH.EXAMPLE,CVE-2022-30190,MSDT remote code execution,7.8,2026-07-04,Windows cumulative update
+F0248,B,LRH-PC-028.LINDENHEALTH.EXAMPLE,CVE-2024-38112,MSHTML platform spoofing,7.5,2026-03-19,Windows cumulative update
+F0147,A,lrh-srv-13,CVE-2021-3711,OpenSSL SM2 buffer overflow,9.8,2026-06-09,Update OpenSSL
+F0144,A,lrh-srv-13,CVE-2023-48795,SSH prefix truncation (Terrapin),5.9,2026-07-17,Update OpenSSH
+F0036,A,lrh-web-03,CVE-2018-15473,OpenSSH user enumeration,5.3,2026-08-11,Update OpenSSH
+F0162,A,lrh-srv-15,CVE-2023-36884,Windows Search remote code execution,7.5,2026-07-14,Windows cumulative update
+F0111,B,LRH-SRV-09.LINDENHEALTH.EXAMPLE,CVE-2021-3711,OpenSSL SM2 buffer overflow,9.8,2026-05-15,Update OpenSSL
+F0277,A,lrh-pc-046,CVE-2024-38112,MSHTML platform spoofing,7.5,2026-12-18,Windows cumulative update
+F0100,B,LRH-SRV-08.LINDENHEALTH.EXAMPLE,CVE-2022-37434,zlib buffer overflow,9.8,2026-09-25,Update zlib
+F0268,A,lrh-pc-042,CVE-2023-38831,WinRAR code execution,7.8,2026-09-30,Update WinRAR
+F0135,A,lrh-srv-11,CVE-2023-0286,OpenSSL type confusion,7.4,2026-11-02,Update OpenSSL
+F0005,B,LRH-WEB-01.LINDENHEALTH.EXAMPLE,CVE-2023-48795,SSH prefix truncation (Terrapin),5.9,2026-07-27,Update OpenSSH
+F0073,A,lrh-srv-02,CVE-2023-5678,OpenSSL slow DH check,5.3,2026-11-12,Update OpenSSL
+F0223,A,lrh-pc-017,CVE-2024-38112,MSHTML platform spoofing,7.5,2026-08-03,Windows cumulative update
+F0266,B,LRH-PC-036.LINDENHEALTH.EXAMPLE,CVE-2023-38831,WinRAR code execution,7.8,2026-07-16,Update WinRAR
+F0115,B,LRH-SRV-09.LINDENHEALTH.EXAMPLE,CVE-2023-38408,OpenSSH ssh-agent remote code execution,9.8,2026-05-23,Update OpenSSH
+F0078,A,lrh-srv-02,CVE-2021-41617,OpenSSH privilege escalation,7.0,2026-04-20,Update OpenSSH
+F0231,A,lrh-pc-022,CVE-2024-30078,Wi-Fi driver remote code execution,8.8,2026-10-19,Windows cumulative update
+F0146,B,LRH-SRV-13.LINDENHEALTH.EXAMPLE,CVE-2024-0727,OpenSSL PKCS12 crash,5.5,2026-07-05,Update OpenSSL
+F0271,A,lrh-pc-044,CVE-2022-30190,MSDT remote code execution,7.8,2026-02-02,Windows cumulative update
+F0228,B,LRH-PC-019.LINDENHEALTH.EXAMPLE,CVE-2024-21412,Internet Shortcut Files bypass,8.1,2026-11-07,Windows cumulative update
+F0065,A,lrh-srv-01,CVE-2016-2183,TLS: 64-bit block ciphers (SWEET32),7.5,2026-04-10,Disable weak TLS ciphers
+F0126,A,lrh-srv-11,CVE-2023-38408,OpenSSH ssh-agent remote code execution,9.8,2026-03-19,Update OpenSSH
+F0251,A,lrh-pc-029,CVE-2023-38831,WinRAR code execution,7.8,2026-05-01,Update WinRAR
+F0159,A,lrh-srv-15,CVE-2016-2183,TLS: 64-bit block ciphers (SWEET32),7.5,2026-06-16,Disable weak TLS ciphers
+F0082,A,lrh-srv-03,CVE-2023-36884,Windows Search remote code execution,7.5,2026-10-23,Windows cumulative update
+F0172,A,lrh-srv-18,CVE-2020-1472,Netlogon elevation of privilege,5.5,2026-02-21,Windows cumulative update
+F0118,A,lrh-srv-09,CVE-2023-48795,SSH prefix truncation (Terrapin),5.9,2026-02-11,Update OpenSSH
+F0133,A,lrh-srv-11,CVE-2024-6387,OpenSSH server race condition (regreSSHion),8.1,2026-09-14,Update OpenSSH
+F0199,A,lrh-pc-006,CVE-2024-21412,Internet Shortcut Files bypass,8.1,2026-06-25,Windows cumulative update
+F0057,B,LRH-LOG-01.LINDENHEALTH.EXAMPLE,CVE-2023-48795,SSH prefix truncation (Terrapin),5.9,2026-04-22,Update OpenSSH
+F0253,A,lrh-pc-032,CVE-2023-23397,Outlook elevation of privilege,9.8,2026-06-07,Office update
+F0262,A,lrh-pc-036,CVE-2024-38112,MSHTML platform spoofing,7.5,2026-11-14,Windows cumulative update
+F0123,A,lrh-srv-10,CVE-2023-36884,Windows Search remote code execution,7.5,2026-04-23,Windows cumulative update
+F0084,B,LRH-SRV-03.LINDENHEALTH.EXAMPLE,CVE-2020-1472,Netlogon elevation of privilege,5.5,2026-05-27,Windows cumulative update
+F0281,A,lrh-pc-048,CVE-2024-38112,MSHTML platform spoofing,7.5,2026-12-04,Windows cumulative update
+F0255,A,lrh-pc-032,CVE-2022-30190,MSDT remote code execution,7.8,2026-07-17,Windows cumulative update
+F0048,A,lrh-web-03,CVE-2023-25690,Apache mod_proxy request smuggling,9.8,2026-04-30,Update Apache HTTP Server
+F0009,A,lrh-web-01,CVE-2022-2068,OpenSSL c_rehash command injection,7.3,2026-08-17,Update OpenSSL
+F0236,B,LRH-PC-023.LINDENHEALTH.EXAMPLE,CVE-2024-21412,Internet Shortcut Files bypass,8.1,2026-05-05,Windows cumulative update
+F0301,A,lrh-pc-060,CVE-2024-38112,MSHTML platform spoofing,7.5,2026-02-15,Windows cumulative update
+F0154,A,lrh-srv-14,CVE-2021-34527,Windows Print Spooler remote code execution,8.8,2026-08-17,Windows cumulative update
+F0197,A,lrh-pc-003,CVE-2023-38831,WinRAR code execution,7.8,2026-04-02,Update WinRAR
+F0016,A,lrh-web-01,CVE-2023-25690,Apache mod_proxy request smuggling,9.8,2026-11-22,Update Apache HTTP Server
+F0288,A,lrh-pc-052,CVE-2021-40444,MSHTML remote code execution,8.8,2026-02-18,Windows cumulative update
+F0040,A,lrh-web-03,CVE-2023-0286,OpenSSL type confusion,7.4,2026-04-14,Update OpenSSL
+F0296,B,LRH-PC-058.LINDENHEALTH.EXAMPLE,CVE-2024-21412,Internet Shortcut Files bypass,8.1,2026-09-24,Windows cumulative update
+F0250,A,lrh-pc-029,CVE-2024-38112,MSHTML platform spoofing,7.5,2026-04-24,Windows cumulative update
+F0187,A,lrh-med-05,CVE-2017-0144,SMBv1 remote code execution (EternalBlue),8.8,2026-12-10,Vendor patch or isolation
+F0138,A,lrh-srv-12,CVE-2023-36884,Windows Search remote code execution,7.5,2026-12-14,Windows cumulative update
+F0239,A,lrh-pc-024,CVE-2022-30190,MSDT remote code execution,7.8,2026-08-18,Windows cumulative update
+F0024,A,lrh-web-02,CVE-2023-2650,OpenSSL slow ASN.1,6.5,2026-05-14,Update OpenSSL
+F0105,B,LRH-SRV-08.LINDENHEALTH.EXAMPLE,CVE-2023-0286,OpenSSL type confusion,7.4,2026-05-20,Update OpenSSL
+F0087,A,lrh-srv-04,CVE-2020-1472,Netlogon elevation of privilege,5.5,2026-04-29,Windows cumulative update
+F0063,A,lrh-log-01,CVE-2023-28531,OpenSSH ssh-add constraint omission,9.8,2026-08-09,Update OpenSSH
+F0157,A,lrh-srv-14,CVE-2023-36884,Windows Search remote code execution,7.5,2026-03-07,Windows cumulative update
+F0068,B,LRH-SRV-01.LINDENHEALTH.EXAMPLE,CVE-2024-38063,Windows TCP/IP remote code execution,9.8,2026-06-07,Windows cumulative update
+F0163,A,lrh-srv-16,CVE-2023-36884,Windows Search remote code execution,7.5,2026-08-15,Windows cumulative update
+F0129,B,LRH-SRV-11.LINDENHEALTH.EXAMPLE,CVE-2021-3711,OpenSSL SM2 buffer overflow,9.8,2026-07-23,Update OpenSSL
+F0287,A,lrh-pc-052,CVE-2024-21412,Internet Shortcut Files bypass,8.1,2026-05-20,Windows cumulative update
+F0090,A,lrh-srv-05,CVE-2016-2183,TLS: 64-bit block ciphers (SWEET32),7.5,2026-09-10,Disable weak TLS ciphers
+F0254,A,lrh-pc-032,CVE-2024-30078,Wi-Fi driver remote code execution,8.8,2026-08-07,Windows cumulative update
+F0013,B,LRH-WEB-01.LINDENHEALTH.EXAMPLE,CVE-2021-3711,OpenSSL SM2 buffer overflow,9.8,2026-02-03,Update OpenSSL
+F0077,A,lrh-srv-02,CVE-2023-38408,OpenSSH ssh-agent remote code execution,9.8,2026-02-08,Update OpenSSH
+F0071,B,LRH-SRV-02.LINDENHEALTH.EXAMPLE,CVE-2023-2650,OpenSSL slow ASN.1,6.5,2026-02-26,Update OpenSSL
+F0059,B,LRH-LOG-01.LINDENHEALTH.EXAMPLE,CVE-2021-3711,OpenSSL SM2 buffer overflow,9.8,2026-12-15,Update OpenSSL
+F0131,A,lrh-srv-11,CVE-2023-2650,OpenSSL slow ASN.1,6.5,2026-10-03,Update OpenSSL
+F0158,A,lrh-srv-15,CVE-2020-0796,SMBv3 remote code execution,10.0,2026-05-05,Windows cumulative update
+F0205,B,LRH-PC-009.LINDENHEALTH.EXAMPLE,CVE-2022-30190,MSDT remote code execution,7.8,2026-05-17,Windows cumulative update
+F0108,A,lrh-srv-08,CVE-2023-38408,OpenSSH ssh-agent remote code execution,9.8,2026-10-18,Update OpenSSH
+F0083,A,lrh-srv-03,CVE-2020-1472,Netlogon elevation of privilege,5.5,2026-08-10,Windows cumulative update
+F0140,B,LRH-SRV-13.LINDENHEALTH.EXAMPLE,CVE-2023-28531,OpenSSH ssh-add constraint omission,9.8,2026-02-08,Update OpenSSH
+F0091,A,lrh-srv-05,CVE-2020-0796,SMBv3 remote code execution,10.0,2026-05-25,Windows cumulative update
+F0220,A,lrh-pc-016,CVE-2024-38112,MSHTML platform spoofing,7.5,2026-10-12,Windows cumulative update
+F0117,A,lrh-srv-09,CVE-2021-41617,OpenSSH privilege escalation,7.0,2026-10-28,Update OpenSSH
+F0263,A,lrh-pc-036,CVE-2024-21412,Internet Shortcut Files bypass,8.1,2026-05-18,Windows cumulative update
+F0015,A,lrh-web-01,CVE-2020-11022,jQuery cross-site scripting,6.1,2026-03-15,Update jQuery
+F0208,B,LRH-PC-010.LINDENHEALTH.EXAMPLE,CVE-2023-38831,WinRAR code execution,7.8,2026-07-16,Update WinRAR
+F0230,A,lrh-pc-021,CVE-2021-40444,MSHTML remote code execution,8.8,2026-09-06,Windows cumulative update
+F0104,A,lrh-srv-08,CVE-2023-0286,OpenSSL type confusion,7.4,2026-04-12,Update OpenSSL
+F0160,A,lrh-srv-15,CVE-2021-34527,Windows Print Spooler remote code execution,8.8,2026-12-14,Windows cumulative update
+F0137,A,lrh-srv-12,CVE-2016-2183,TLS: 64-bit block ciphers (SWEET32),7.5,2026-04-22,Disable weak TLS ciphers
+F0282,A,lrh-pc-049,CVE-2024-38112,MSHTML platform spoofing,7.5,2026-02-17,Windows cumulative update
+F0289,B,LRH-PC-052.LINDENHEALTH.EXAMPLE,CVE-2021-40444,MSHTML remote code execution,8.8,2026-07-31,Windows cumulative update
+F0252,A,lrh-pc-030,CVE-2024-30078,Wi-Fi driver remote code execution,8.8,2026-07-04,Windows cumulative update
+F0269,B,LRH-PC-042.LINDENHEALTH.EXAMPLE,CVE-2023-38831,WinRAR code execution,7.8,2026-09-16,Update WinRAR
+F0061,A,lrh-log-01,CVE-2024-0727,OpenSSL PKCS12 crash,5.5,2026-05-11,Update OpenSSL
+F0056,A,lrh-log-01,CVE-2023-48795,SSH prefix truncation (Terrapin),5.9,2026-10-25,Update OpenSSH
+F0256,A,lrh-pc-033,CVE-2021-40444,MSHTML remote code execution,8.8,2026-06-16,Windows cumulative update
+F0192,B,LRH-PC-002.LINDENHEALTH.EXAMPLE,CVE-2024-38112,MSHTML platform spoofing,7.5,2026-11-27,Windows cumulative update
+F0089,A,lrh-srv-04,CVE-2024-38063,Windows TCP/IP remote code execution,9.8,2026-07-22,Windows cumulative update
+F0006,A,lrh-web-01,CVE-2024-0727,OpenSSL PKCS12 crash,5.5,2026-06-04,Update OpenSSL
+F0225,A,lrh-pc-019,CVE-2023-38831,WinRAR code execution,7.8,2026-05-17,Update WinRAR
+F0188,A,lrh-med-06,CVE-2019-0708,Remote Desktop Services remote code execution (BlueKeep),9.8,2026-05-24,Vendor patch or isolation
+F0241,A,lrh-pc-024,CVE-2024-30078,Wi-Fi driver remote code execution,8.8,2026-07-11,Windows cumulative update
+F0234,B,LRH-PC-023.LINDENHEALTH.EXAMPLE,CVE-2021-40444,MSHTML remote code execution,8.8,2026-09-22,Windows cumulative update
+F0001,A,lrh-gw-01,CVE-2023-4966,NetScaler Gateway information disclosure (Citrix Bleed),7.5,2026-09-11,Update NetScaler and end all sessions
+F0028,A,lrh-web-02,CVE-2024-6387,OpenSSH server race condition (regreSSHion),8.1,2026-11-16,Update OpenSSH
+F0217,B,LRH-PC-015.LINDENHEALTH.EXAMPLE,CVE-2024-30078,Wi-Fi driver remote code execution,8.8,2026-10-16,Windows cumulative update
+F0290,A,lrh-pc-054,CVE-2021-40444,MSHTML remote code execution,8.8,2026-11-17,Windows cumulative update
+F0245,B,LRH-PC-027.LINDENHEALTH.EXAMPLE,CVE-2023-23397,Outlook elevation of privilege,9.8,2026-11-19,Office update
+F0021,A,lrh-web-02,CVE-2018-15473,OpenSSH user enumeration,5.3,2026-11-20,Update OpenSSH
+F0237,A,lrh-pc-023,CVE-2023-23397,Outlook elevation of privilege,9.8,2026-12-12,Office update
+F0010,A,lrh-web-01,CVE-2018-15473,OpenSSH user enumeration,5.3,2026-12-11,Update OpenSSH
+F0041,B,LRH-WEB-03.LINDENHEALTH.EXAMPLE,CVE-2023-0286,OpenSSL type confusion,7.4,2026-07-28,Update OpenSSL
+F0167,A,lrh-srv-16,CVE-2024-38063,Windows TCP/IP remote code execution,9.8,2026-05-19,Windows cumulative update
+F0124,B,LRH-SRV-10.LINDENHEALTH.EXAMPLE,CVE-2023-36884,Windows Search remote code execution,7.5,2026-05-27,Windows cumulative update
+F0023,A,lrh-web-02,CVE-2023-28531,OpenSSH ssh-add constraint omission,9.8,2026-10-28,Update OpenSSH
+F0095,B,LRH-SRV-06.LINDENHEALTH.EXAMPLE,CVE-2023-36884,Windows Search remote code execution,7.5,2026-03-30,Windows cumulative update
+F0127,A,lrh-srv-11,CVE-2023-28531,OpenSSH ssh-add constraint omission,9.8,2026-10-25,Update OpenSSH
+F0298,A,lrh-pc-058,CVE-2023-23397,Outlook elevation of privilege,9.8,2026-08-15,Office update
+F0145,A,lrh-srv-13,CVE-2024-0727,OpenSSL PKCS12 crash,5.5,2026-10-31,Update OpenSSL
+F0037,B,LRH-WEB-03.LINDENHEALTH.EXAMPLE,CVE-2018-15473,OpenSSH user enumeration,5.3,2026-08-06,Update OpenSSH
+F0193,A,lrh-pc-002,CVE-2021-40444,MSHTML remote code execution,8.8,2026-11-08,Windows cumulative update
+F0109,A,lrh-srv-09,CVE-2023-5678,OpenSSL slow DH check,5.3,2026-03-03,Update OpenSSL
+F0034,A,lrh-web-03,CVE-2024-0727,OpenSSL PKCS12 crash,5.5,2026-09-10,Update OpenSSL
+F0198,A,lrh-pc-004,CVE-2022-30190,MSDT remote code execution,7.8,2026-12-19,Windows cumulative update
+F0186,A,lrh-med-05,CVE-2019-0708,Remote Desktop Services remote code execution (BlueKeep),9.8,2026-05-15,Vendor patch or isolation
+F0293,A,lrh-pc-057,CVE-2021-40444,MSHTML remote code execution,8.8,2026-06-15,Windows cumulative update
+F0200,A,lrh-pc-007,CVE-2021-40444,MSHTML remote code execution,8.8,2026-10-13,Windows cumulative update
+F0029,A,lrh-web-02,CVE-2019-11358,jQuery prototype pollution,6.1,2026-07-25,Update jQuery
+F0121,A,lrh-srv-10,CVE-2016-2183,TLS: 64-bit block ciphers (SWEET32),7.5,2026-05-31,Disable weak TLS ciphers
+F0166,B,LRH-SRV-16.LINDENHEALTH.EXAMPLE,CVE-2020-0796,SMBv3 remote code execution,10.0,2026-08-05,Windows cumulative update
+F0122,A,lrh-srv-10,CVE-2020-1472,Netlogon elevation of privilege,5.5,2026-05-13,Windows cumulative update
+F0097,B,LRH-SRV-07.LINDENHEALTH.EXAMPLE,CVE-2020-1472,Netlogon elevation of privilege,5.5,2026-08-29,Windows cumulative update
+F0042,A,lrh-web-03,CVE-2021-3711,OpenSSL SM2 buffer overflow,9.8,2026-02-13,Update OpenSSL
+F0110,A,lrh-srv-09,CVE-2021-3711,OpenSSL SM2 buffer overflow,9.8,2026-12-15,Update OpenSSL
+F0053,A,lrh-dc-02,CVE-2020-1472,Netlogon elevation of privilege,5.5,2026-04-19,Windows cumulative update
+F0007,B,LRH-WEB-01.LINDENHEALTH.EXAMPLE,CVE-2024-0727,OpenSSL PKCS12 crash,5.5,2026-08-09,Update OpenSSL
+F0272,B,LRH-PC-044.LINDENHEALTH.EXAMPLE,CVE-2022-30190,MSDT remote code execution,7.8,2026-05-12,Windows cumulative update
+F0128,A,lrh-srv-11,CVE-2021-3711,OpenSSL SM2 buffer overflow,9.8,2026-03-21,Update OpenSSL
+F0273,A,lrh-pc-044,CVE-2024-38112,MSHTML platform spoofing,7.5,2026-05-18,Windows cumulative update
+F0098,A,lrh-srv-07,CVE-2021-34527,Windows Print Spooler remote code execution,8.8,2026-07-06,Windows cumulative update
+F0052,A,lrh-dc-02,CVE-2016-2183,TLS: 64-bit block ciphers (SWEET32),7.5,2026-02-25,Disable weak TLS ciphers
+F0125,A,lrh-srv-11,CVE-2023-5678,OpenSSL slow DH check,5.3,2026-06-14,Update OpenSSL
+F0171,B,LRH-SRV-17.LINDENHEALTH.EXAMPLE,CVE-2024-38063,Windows TCP/IP remote code execution,9.8,2026-12-02,Windows cumulative update
+F0214,A,lrh-pc-014,CVE-2024-38112,MSHTML platform spoofing,7.5,2026-03-30,Windows cumulative update
+F0049,A,lrh-web-03,CVE-2024-4577,PHP-CGI argument injection,9.8,2026-12-12,Update PHP
+F0132,B,LRH-SRV-11.LINDENHEALTH.EXAMPLE,CVE-2023-2650,OpenSSL slow ASN.1,6.5,2026-08-18,Update OpenSSL
+F0179,A,lrh-med-02,CVE-2019-0708,Remote Desktop Services remote code execution (BlueKeep),9.8,2026-10-17,Vendor patch or isolation
+F0051,A,lrh-dc-01,CVE-2016-2183,TLS: 64-bit block ciphers (SWEET32),7.5,2026-05-22,Disable weak TLS ciphers
+F0150,A,lrh-srv-13,CVE-2023-2650,OpenSSL slow ASN.1,6.5,2026-08-25,Update OpenSSL
+F0136,A,lrh-srv-12,CVE-2021-34527,Windows Print Spooler remote code execution,8.8,2026-07-14,Windows cumulative update
+F0008,A,lrh-web-01,CVE-2023-38408,OpenSSH ssh-agent remote code execution,9.8,2026-08-07,Update OpenSSH
+F0303,A,lrh-pc-060,CVE-2023-23397,Outlook elevation of privilege,9.8,2026-11-11,Office update
+F0027,B,LRH-WEB-02.LINDENHEALTH.EXAMPLE,CVE-2023-0286,OpenSSL type confusion,7.4,2026-03-09,Update OpenSSL
+F0116,A,lrh-srv-09,CVE-2022-37434,zlib buffer overflow,9.8,2026-10-23,Update zlib
+F0164,B,LRH-SRV-16.LINDENHEALTH.EXAMPLE,CVE-2023-36884,Windows Search remote code execution,7.5,2026-06-23,Windows cumulative update
+F0294,B,LRH-PC-057.LINDENHEALTH.EXAMPLE,CVE-2021-40444,MSHTML remote code execution,8.8,2026-10-19,Windows cumulative update
+F0149,A,lrh-srv-13,CVE-2023-38408,OpenSSH ssh-agent remote code execution,9.8,2026-03-19,Update OpenSSH
+F0283,B,LRH-PC-049.LINDENHEALTH.EXAMPLE,CVE-2024-38112,MSHTML platform spoofing,7.5,2026-05-26,Windows cumulative update
+F0274,A,lrh-pc-045,CVE-2023-23397,Outlook elevation of privilege,9.8,2026-02-12,Office update
+F0139,A,lrh-srv-13,CVE-2023-28531,OpenSSH ssh-add constraint omission,9.8,2026-11-08,Update OpenSSH
+F0134,A,lrh-srv-11,CVE-2022-2068,OpenSSL c_rehash command injection,7.3,2026-11-15,Update OpenSSL
+F0058,A,lrh-log-01,CVE-2021-3711,OpenSSL SM2 buffer overflow,9.8,2026-08-15,Update OpenSSL
+F0093,A,lrh-srv-06,CVE-2016-2183,TLS: 64-bit block ciphers (SWEET32),7.5,2026-03-16,Disable weak TLS ciphers
+F0261,A,lrh-pc-035,CVE-2023-38831,WinRAR code execution,7.8,2026-07-25,Update WinRAR
+F0086,A,lrh-srv-03,CVE-2016-2183,TLS: 64-bit block ciphers (SWEET32),7.5,2026-10-18,Disable weak TLS ciphers
+F0226,A,lrh-pc-019,CVE-2022-30190,MSDT remote code execution,7.8,2026-11-19,Windows cumulative update
+F0183,A,lrh-med-03,CVE-2017-0144,SMBv1 remote code execution (EternalBlue),8.8,2026-03-20,Vendor patch or isolation
+F0242,B,LRH-PC-024.LINDENHEALTH.EXAMPLE,CVE-2024-30078,Wi-Fi driver remote code execution,8.8,2026-03-13,Windows cumulative update
+F0088,A,lrh-srv-04,CVE-2020-0796,SMBv3 remote code execution,10.0,2026-08-29,Windows cumulative update
+F0300,A,lrh-pc-059,CVE-2021-40444,MSHTML remote code execution,8.8,2026-12-10,Windows cumulative update
+F0285,A,lrh-pc-049,CVE-2023-38831,WinRAR code execution,7.8,2026-09-15,Update WinRAR
+F0280,A,lrh-pc-047,CVE-2023-38831,WinRAR code execution,7.8,2026-03-23,Update WinRAR
+F0244,A,lrh-pc-027,CVE-2023-23397,Outlook elevation of privilege,9.8,2026-02-26,Office update
+F0177,A,lrh-med-01,CVE-2017-0144,SMBv1 remote code execution (EternalBlue),8.8,2026-04-22,Vendor patch or isolation
+F0215,B,LRH-PC-014.LINDENHEALTH.EXAMPLE,CVE-2024-38112,MSHTML platform spoofing,7.5,2026-09-03,Windows cumulative update
+F0173,A,lrh-srv-18,CVE-2021-34527,Windows Print Spooler remote code execution,8.8,2026-03-03,Windows cumulative update
+F0295,A,lrh-pc-058,CVE-2024-21412,Internet Shortcut Files bypass,8.1,2026-09-29,Windows cumulative update
+F0221,A,lrh-pc-016,CVE-2024-21412,Internet Shortcut Files bypass,8.1,2026-03-20,Windows cumulative update
+F0120,A,lrh-srv-09,CVE-2024-6387,OpenSSH server race condition (regreSSHion),8.1,2026-10-29,Update OpenSSH
+F0240,B,LRH-PC-024.LINDENHEALTH.EXAMPLE,CVE-2022-30190,MSDT remote code execution,7.8,2026-11-24,Windows cumulative update
+F0181,B,LRH-MED-02.LINDENHEALTH.EXAMPLE,CVE-2017-0144,SMBv1 remote code execution (EternalBlue),8.8,2026-09-29,Vendor patch or isolation
+F0189,A,lrh-pc-001,CVE-2022-30190,MSDT remote code execution,7.8,2026-06-23,Windows cumulative update
+F0043,B,LRH-WEB-03.LINDENHEALTH.EXAMPLE,CVE-2021-3711,OpenSSL SM2 buffer overflow,9.8,2026-02-21,Update OpenSSL
+F0092,B,LRH-SRV-05.LINDENHEALTH.EXAMPLE,CVE-2020-0796,SMBv3 remote code execution,10.0,2026-03-14,Windows cumulative update
+F0155,A,lrh-srv-14,CVE-2016-2183,TLS: 64-bit block ciphers (SWEET32),7.5,2026-09-29,Disable weak TLS ciphers
+F0103,B,LRH-SRV-08.LINDENHEALTH.EXAMPLE,CVE-2023-28531,OpenSSH ssh-add constraint omission,9.8,2026-02-13,Update OpenSSH
+F0196,B,LRH-PC-003.LINDENHEALTH.EXAMPLE,CVE-2024-30078,Wi-Fi driver remote code execution,8.8,2026-04-26,Windows cumulative update
+F0169,A,lrh-srv-17,CVE-2021-34527,Windows Print Spooler remote code execution,8.8,2026-06-26,Windows cumulative update
+F0153,A,lrh-srv-13,CVE-2024-6387,OpenSSH server race condition (regreSSHion),8.1,2026-10-27,Update OpenSSH
+F0178,B,LRH-MED-01.LINDENHEALTH.EXAMPLE,CVE-2017-0144,SMBv1 remote code execution (EternalBlue),8.8,2026-08-24,Vendor patch or isolation
+F0206,A,lrh-pc-010,CVE-2024-30078,Wi-Fi driver remote code execution,8.8,2026-10-02,Windows cumulative update
+F0060,A,lrh-log-01,CVE-2023-0286,OpenSSL type confusion,7.4,2026-05-03,Update OpenSSL
+F0031,A,lrh-web-02,CVE-2023-25690,Apache mod_proxy request smuggling,9.8,2026-10-10,Update Apache HTTP Server
+F0161,B,LRH-SRV-15.LINDENHEALTH.EXAMPLE,CVE-2021-34527,Windows Print Spooler remote code execution,8.8,2026-12-09,Windows cumulative update
+F0279,A,lrh-pc-047,CVE-2024-38112,MSHTML platform spoofing,7.5,2026-03-26,Windows cumulative update
+F0302,A,lrh-pc-060,CVE-2022-30190,MSDT remote code execution,7.8,2026-06-25,Windows cumulative update
+F0195,A,lrh-pc-003,CVE-2024-30078,Wi-Fi driver remote code execution,8.8,2026-04-30,Windows cumulative update
+F0064,B,LRH-LOG-01.LINDENHEALTH.EXAMPLE,CVE-2023-28531,OpenSSH ssh-add constraint omission,9.8,2026-12-02,Update OpenSSH
+F0247,A,lrh-pc-028,CVE-2024-38112,MSHTML platform spoofing,7.5,2026-07-25,Windows cumulative update
+F0191,A,lrh-pc-002,CVE-2024-38112,MSHTML platform spoofing,7.5,2026-05-26,Windows cumulative update
+F0046,A,lrh-web-03,CVE-2019-11358,jQuery prototype pollution,6.1,2026-10-10,Update jQuery
+F0022,A,lrh-web-02,CVE-2021-3711,OpenSSL SM2 buffer overflow,9.8,2026-06-29,Update OpenSSL
+F0025,B,LRH-WEB-02.LINDENHEALTH.EXAMPLE,CVE-2023-2650,OpenSSL slow ASN.1,6.5,2026-05-09,Update OpenSSL
+F0032,B,LRH-WEB-02.LINDENHEALTH.EXAMPLE,CVE-2023-25690,Apache mod_proxy request smuggling,9.8,2026-05-28,Update Apache HTTP Server
+F0278,A,lrh-pc-047,CVE-2021-40444,MSHTML remote code execution,8.8,2026-06-09,Windows cumulative update
+F0264,B,LRH-PC-036.LINDENHEALTH.EXAMPLE,CVE-2024-21412,Internet Shortcut Files bypass,8.1,2026-09-14,Windows cumulative update
+F0003,A,lrh-web-01,CVE-2023-2650,OpenSSL slow ASN.1,6.5,2026-05-29,Update OpenSSL
+F0018,A,lrh-web-02,CVE-2022-0778,OpenSSL denial of service,7.5,2026-12-07,Update OpenSSL
+F0207,A,lrh-pc-010,CVE-2023-38831,WinRAR code execution,7.8,2026-03-24,Update WinRAR
+F0085,A,lrh-srv-03,CVE-2024-38063,Windows TCP/IP remote code execution,9.8,2026-06-13,Windows cumulative update

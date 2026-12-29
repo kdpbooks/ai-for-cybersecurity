@@ -1,0 +1,13 @@
+ALDOUS & PIKE - PUBLIC DNS RECORDS (FICTITIOUS)
+aldouspike.example            MX   10 mx1.mailhost.example
+aldouspike.example            TXT  "v=spf1 include:_spf.mailhost.example include:_spf.newsletter.example ip4:198.51.100.25 ~all"
+s1._domainkey.aldouspike.example  TXT  "v=DKIM1; k=rsa; p=MIIBIjANBg..."
+_dmarc.aldouspike.example     TXT  "v=DMARC1; p=none; rua=mailto:sam@aldouspike.example"
+
+aldous-pike.example           MX   (none)
+aldous-pike.example           TXT  (none)
+_dmarc.aldous-pike.example    TXT  (none)
+
+aptax-portal.example          MX   10 mx1.mailhost.example
+aptax-portal.example          TXT  "v=spf1 +all"
+_dmarc.aptax-portal.example   TXT  "v=DMARC1; p=quarantine; pct=100"

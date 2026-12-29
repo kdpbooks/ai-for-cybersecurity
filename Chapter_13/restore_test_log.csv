@@ -1,0 +1,10 @@
+step,planned_minutes,actual_minutes,note
+Decide and open the test,15,40,Nobody knew who could authorize it
+Find the backup to restore,10,55,Catalog on the server that was supposed to be lost
+Obtain the decryption key,5,130,"Key held by one person, on vacation"
+Prepare a server,30,35,
+Copy data from BackupBay,120,410,1.9 TB; line shared with the hospital
+Restore the database,60,95,
+Check integrity,20,25,Last 9 hours of data missing; expected maximum: 4 hours
+Restart the application,15,70,License tied to the old server
+Validation by the pharmacy team,30,30,"Two prescriptions missing, entered again by hand"

@@ -1,0 +1,44 @@
+L01 QUILLSTACK - ACCESS CONTROL POLICY
+L02 Version 3.2 - Approved March 4, 2026 - Owner: Head of Security
+L03
+L04 1. PURPOSE
+L05 1.1 This policy defines how access to Quillstack systems is granted, reviewed and removed.
+L06 1.2 It applies to employees, contractors and service accounts.
+L07
+L08 2. ACCOUNTS
+L09 2.1 Every person has an individual account. Shared accounts are prohibited.
+L10 2.2 Service accounts have a named owner recorded in the service account register.
+L11 2.3 Contractor accounts expire automatically after 90 days unless renewed by the sponsor.
+L12
+L13 3. AUTHENTICATION
+L14 3.1 Multi-factor authentication is required for all employees on all systems reachable from the internet.
+L15 3.2 Passwords have at least 14 characters.
+L16 3.3 An account is locked after 5 failed sign-in attempts.
+L17 3.4 Approved second factors are security keys and the company authenticator application. Text messages are not approved.
+L18
+L19 4. AUTHORIZATION
+L20 4.1 Access is granted according to role. The role catalog is maintained by the IT team.
+L21 4.2 Access outside the role requires written approval by the manager and the system owner.
+L22 4.3 Production access is limited to the Platform team and expires after 8 hours.
+L23
+L24 5. PRIVILEGED ACCESS
+L25 5.1 Administrators use a separate account for administration tasks.
+L26 5.2 Privileged sessions on production systems are recorded.
+L27 5.3 Emergency ("break glass") accounts are stored in the vault. Each use is reviewed the next working day.
+L28
+L29 6. REVIEWS
+L30 6.1 System owners review access to critical systems every quarter.
+L31 6.2 Access to other systems is reviewed regularly.
+L32 6.3 Evidence of each review is kept.
+L33
+L34 7. REMOVAL
+L35 7.1 HR informs IT of departures. Accounts are disabled on the last working day.
+L36 7.2 Access that is no longer needed after a change of role is removed.
+L37
+L38 8. EXCEPTIONS
+L39 8.1 Exceptions are approved by the Head of Security and recorded.
+L40
+L41 9. CUSTOMER SUPPORT SYSTEMS
+L42 9.1 Support tools follow this policy.
+L43 9.2 An account on support tools is locked after 10 failed sign-in attempts.
+L44 9.3 Support staff may view customer data only with an open ticket.

@@ -1,0 +1,27 @@
+risk_id,title,owner,likelihood_1_5,impact_1_5,score,last_review,controls
+R-01,Ransomware on file servers,IT,4,5,20,2026-03-10,Backups; endpoint protection
+R-02,Phishing leading to account takeover,Security,4,4,16,2026-02-02,MFA; awareness
+R-03,Core banking provider outage,Operations,2,5,10,2025-06-18,Contract; continuity plan
+R-04,Crypto-virus attack encrypting company data,,3,5,15,2024-11-05,Antivirus
+R-05,Employees leaving keep access,HR,3,3,12,2026-01-15,HR notice to IT
+R-06,Lack of firewall review,Security,3,3,9,2025-09-30,None
+R-07,GDPR,Compliance,3,4,12,2024-05-20,Privacy policy
+R-08,Stolen laptop with customer data,IT,3,3,9,2026-04-22,Disk encryption
+R-09,Fraudulent payment instruction (CEO fraud),Finance,3,4,12,2026-02-02,Double approval
+R-10,Hacked email account used for fraud,Security,4,4,16,2025-03-11,MFA
+R-11,Outdated branch terminals,Branches,4,3,12,2024-09-01,None
+R-12,Insider copies customer list,HR,2,4,8,2025-10-10,Access rights
+R-13,Cloud storage exposed by mistake,IT,3,4,12,2026-05-06,Configuration scan
+R-14,AI,,3,3,9,2026-06-30,
+R-15,Third party breach exposing our data,Procurement,3,4,12,2025-04-14,Questionnaires
+R-16,No MFA on supplier portal,IT,4,3,12,2025-12-01,None
+R-17,Denial of service on online banking,IT,3,4,12,2026-03-10,Provider protection
+R-18,Data center fire,Facilities,1,5,5,2025-06-18,Second site
+R-19,Backup failure during recovery,IT,2,5,15,2026-03-10,Monthly test
+R-20,Penetration test overdue,Security,3,3,9,2025-07-07,
+R-21,Malicious code in supplier software update,,2,5,10,2025-04-14,None
+R-22,Former staff accounts remain active,IT,3,4,12,2025-08-19,Quarterly review
+R-23,Unpatched internet-facing system exploited,IT,4,5,20,2026-05-06,Monthly patching
+R-24,Payment card data theft,Compliance,2,4,8,2025-11-11,Segmentation
+R-25,Loss of key security staff,HR,3,3,9,2026-01-15,
+R-26,Fake invoice paid to fraudster,Finance,3,4,7,2025-03-11,Supplier call-back

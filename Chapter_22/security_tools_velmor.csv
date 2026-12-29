@@ -1,0 +1,10 @@
+tool,function,yearly_cost_eur,renewal,used_by,coverage,comment
+ShieldPoint EDR,Endpoint protection,86000,2027-06-30,IT,93% of machines,
+OldGuard Antivirus,Endpoint protection,24000,2027-02-28,IT,Installed on 61 machines,Kept for the old servers
+LogVault SIEM,Log management,142000,2027-09-30,1 person,14 of 23 sources,
+CloudSuite E5 security,"Endpoint, mail, identity",0,included,Nobody,Not activated,Included in the office suite licence
+MailFence,Email filtering,31000,2027-03-31,IT,All mailboxes,Overlaps the office suite
+ScanWide,Vulnerability scan,28000,2027-05-15,IT,Servers only,
+ScanDeep,Vulnerability scan,19000,2027-04-30,Lyon plant,Lyon only,
+TrainMe,Awareness,12000,2027-01-31,HR,71% of staff,
+PanelWatch,Plant network detection,0,,Not bought,-,"Quote: 38,000 one-time and 31,000 per year"

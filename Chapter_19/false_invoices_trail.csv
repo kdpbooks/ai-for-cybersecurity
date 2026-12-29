@@ -1,0 +1,8 @@
+recipient,type,invoice_amount_usd,opened,called_by_bank,paid,paid_at,new_account_bank,recall_status
+Hartwell & Sons,customer,48250,yes,"customer called, 09:10",no,,,
+Millbrook Dental,customer,12900,yes,2026-12-21 11:40,yes,2026-12-21 08:35,Lakeshore Trust,requested 11:55
+Orchard Lane LLC,customer,31500,unknown,2026-12-21 11:45,no,,,
+Teller Freight,customer,67800,yes,2026-12-21 14:05,yes,2026-12-21 10:20,Lakeshore Trust,requested 14:20
+Pine Street Clinic,customer,9400,no,2026-12-21 11:50,no,,,
+J. Abara (broker),partner,22750,yes,not reached,unknown,,,
+3 bank employees,internal,0,yes,2026-12-21 08:40,no,,,

@@ -1,0 +1,8 @@
+rule,applies_to,clock_starts,deadline,recipient,source_to_check
+"US bank regulators, computer-security incident rule",Calder Valley Bank,Determination that a notification incident has occurred,36 hours,Primary federal regulator,"12 CFR (OCC, Federal Reserve, FDIC)"
+Cyber insurance policy,Calder Valley Bank,Knowledge of a possible claim,72 hours,Insurer hotline,"Policy, article 8"
+Contract with EU bank customer no. 1,Quillstack,Confirmation of the incident,24 hours,Customer security contact,"Contract, annex 4"
+Contracts with other customers,Quillstack,Confirmation of the incident,72 hours,Customer contact,"Standard contract, 9.3"
+"GDPR article 33 (as processor, inform the controller)",Quillstack,Becoming aware,Without undue delay,Controller (the customer),Regulation (EU) 2016/679
+HIPAA breach notification,Linden Regional Health,Discovery,60 days at most,"Individuals, HHS, media above 500",45 CFR 164.400-414
+"NIS2 article 23, early warning",Velmor Industries (EU entities),Becoming aware of the significant incident,24 hours,National CSIRT or authority,National law

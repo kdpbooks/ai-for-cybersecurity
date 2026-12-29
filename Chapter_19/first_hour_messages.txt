@@ -1,0 +1,13 @@
+CRISIS CHANNEL - CALDER VALLEY BANK - DECEMBER 21, 2026 (local time)
+18:20 Marcus: scheduled task InventoryUpdate found on SRV-07 and SRV-21. Same address as in the Paper Heron report.
+18:24 Priya (network): I see that address contacted from a third server too, SRV-33. Checking.
+18:26 Dan (servers): I can wipe 07 and 21 now and reinstall tonight.
+18:27 Dan: svc_inventory is admin on 38 servers btw
+18:31 Head of IT: is this ransomware? The CEO is asking. Can we say it's under control?
+18:33 Priya: SRV-33 confirmed, last contact this morning 3:00.
+18:35 Marcus: t.vasquez was added to Domain Admins on the 12th (9:47 pm local) and removed 34 min later. She has been on parental leave since October.
+18:38 Dan: backups ran fine last night. I think.
+18:40 Head of IT: should we cut the internet?
+18:41 Priya: that stops the branches tomorrow morning
+18:44 Marcus: nothing encrypted that I can see
+18:47 Maya (off duty): change nothing on 07 before the image. Who has the forensic firm's number?

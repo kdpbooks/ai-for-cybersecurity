@@ -1,0 +1,8 @@
+bucket,public_read,encryption,versioning,access_logging,tag_data
+qs-customer-documents,no,yes,yes,no,customer
+qs-backups,no,yes,no,no,customer
+qs-website-assets,yes,yes,no,no,public
+qs-analytics,no,yes,no,yes,internal
+qs-support-uploads,yes,yes,no,no,
+qs-terraform-state,no,no,yes,no,
+qs-logs,no,yes,yes,yes,internal

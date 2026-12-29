@@ -1,0 +1,17 @@
+data_type,example,contains_personal_data,damage_if_disclosed,typical_ai_use
+Public advisories,"Vendor bulletin, CVE record",no,none,"Summarize, compare with inventory"
+Security policies,Access control policy,no,low,"Review, compare with a standard"
+Asset inventory,Server list with versions,no,high,"Reconcile, find end-of-life systems"
+Vulnerability scan exports,Open vulnerabilities by host,no,high,"Prioritize, write tickets"
+Firewall rule base,Rules with addresses,no,high,Find risky rules
+Network diagrams,Site and data center drawings,no,high,Threat modeling
+Authentication logs,VPN and sign-in logs,yes,medium,"Investigate, build a timeline"
+Email content,Reported phishing message,yes,medium,Analyze headers and links
+Incident reports,Post-incident review,yes,high,"Summarize, draft communication"
+Penetration test reports,Findings with proof,no,high,Plan remediation
+"Passwords, keys, tokens",API key in a script,no,critical,None
+Source code,Internal application,no,medium,Review for flaws
+Vendor audit reports,SOC 2 report under NDA,no,medium,Extract exceptions
+Customer or patient records,Database extract,yes,critical,None
+Audit evidence,Access review with names,yes,medium,Test a control
+Board and risk reports,Quarterly risk report,no,high,"Rewrite, summarize"

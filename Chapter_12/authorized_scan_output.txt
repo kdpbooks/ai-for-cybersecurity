@@ -1,0 +1,10 @@
+AUTHORIZED SCAN - WORK ORDER WO-118 - TARGET 203.0.113.31 (ftp.velmor.example) - 2026-12-14
+PORT      STATE     SERVICE     VERSION
+21/tcp    open      ftp         vsftpd 3.0.3 (anonymous sign-in allowed)
+22/tcp    open      ssh         OpenSSH 8.2p1 Ubuntu 4ubuntu0.5
+80/tcp    open      http        Apache httpd 2.4.41 (title: "Velmor supplier files")
+443/tcp   filtered  https
+3306/tcp  closed    mysql
+8443/tcp  open      ssl/http    unknown service (certificate: supplier-files.velmor.example, expired 2026-12-13)
+Host: Linux; uptime guess: 412 days
+Listing of anonymous ftp root: /drawings_2019 /quotes /README.txt

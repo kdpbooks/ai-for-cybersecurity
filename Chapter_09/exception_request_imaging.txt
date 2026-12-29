@@ -1,0 +1,7 @@
+EXCEPTION REQUEST - IMAGING DEPARTMENT - DECEMBER 2026
+Equipment: 6 imaging consoles (lrh-med-01 to 06).
+Request: no patching, permanently.
+Reason: "The manufacturer forbids any modification. The consoles are not connected to the internet, so there is no risk."
+Measures in place: "The room is locked. An antivirus was installed in 2019."
+Information added by the network team: the consoles are on the medical network, which 41 other devices share. The manufacturer connects remotely for maintenance, about twice a month. Images are sent to the archive (RadiantPACS). Staff use USB drives to give images to patients.
+Requested duration: until replacement (no date).

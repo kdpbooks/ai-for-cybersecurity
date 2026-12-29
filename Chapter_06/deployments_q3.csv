@@ -1,0 +1,141 @@
+deployment_id,application,deployed_at,deployed_by,change_id
+DEP-9079,Payments,2026-07-01 13:00,r.kessler,CHG-2679
+DEP-9056,Payments,2026-07-02 12:00,l.svensson,CHG-2656
+DEP-9004,Loans,2026-07-02 23:00,l.svensson,CHG-2604
+DEP-9062,Branch portal,2026-07-03 00:00,b.quiroga,CHG-2662
+DEP-9073,Payments,2026-07-03 05:00,l.svensson,CHG-2673
+DEP-9045,Payments,2026-07-04 03:00,l.svensson,CHG-2645
+DEP-9122,Branch portal,2026-07-04 14:00,j.amato,CHG-2722
+DEP-9022,Online banking,2026-07-04 22:00,l.svensson,CHG-2622
+DEP-9013,Loans,2026-07-05 09:00,j.amato,CHG-2613
+DEP-9039,Payments,2026-07-06 08:00,n.fofana,CHG-2639
+DEP-9061,Online banking,2026-07-06 09:00,j.amato,CHG-2661
+DEP-9003,Reporting,2026-07-06 15:00,r.kessler,CHG-2603
+DEP-9132,Loans,2026-07-07 10:00,l.svensson,CHG-2732
+DEP-9052,Reporting,2026-07-07 15:00,b.quiroga,CHG-2652
+DEP-9095,Reporting,2026-07-07 23:00,n.fofana,CHG-2695
+DEP-9033,Online banking,2026-07-09 11:00,b.quiroga,CHG-2633
+DEP-9118,Reporting,2026-07-09 22:00,b.quiroga,CHG-2718
+DEP-9066,Branch portal,2026-07-11 04:00,r.kessler,CHG-2666
+DEP-9135,Online banking,2026-07-11 19:00,b.quiroga,CHG-2735
+DEP-9070,Payments,2026-07-12 00:00,b.quiroga,CHG-2670
+DEP-9120,Loans,2026-07-12 21:00,r.kessler,CHG-2720
+DEP-9099,Online banking,2026-07-13 02:00,j.amato,
+DEP-9002,Payments,2026-07-13 05:00,j.amato,CHG-2602
+DEP-9000,Payments,2026-07-13 11:00,l.svensson,CHG-2600
+DEP-9019,Online banking,2026-07-13 11:00,r.kessler,CHG-2619
+DEP-9032,Payments,2026-07-15 06:00,l.svensson,CHG-2632
+DEP-9093,Payments,2026-07-16 22:00,r.kessler,CHG-2693
+DEP-9001,Branch portal,2026-07-17 14:00,j.amato,CHG-2601
+DEP-9023,Loans,2026-07-17 14:00,j.amato,CHG-2623
+DEP-9014,Reporting,2026-07-18 10:00,r.kessler,CHG-2614
+DEP-9012,Payments,2026-07-19 05:00,r.kessler,CHG-2612
+DEP-9077,Online banking,2026-07-19 08:00,l.svensson,CHG-2677
+DEP-9021,Payments,2026-07-19 20:00,n.fofana,CHG-2621
+DEP-9137,Reporting,2026-07-19 20:00,j.amato,CHG-2737
+DEP-9085,Branch portal,2026-07-21 04:00,l.svensson,CHG-2685
+DEP-9082,Payments,2026-07-21 08:00,b.quiroga,
+DEP-9115,Loans,2026-07-24 04:00,l.svensson,CHG-2715
+DEP-9049,Branch portal,2026-07-24 11:00,r.kessler,CHG-2649
+DEP-9075,Payments,2026-07-25 01:00,b.quiroga,CHG-2675
+DEP-9113,Loans,2026-07-25 04:00,n.fofana,CHG-2713
+DEP-9108,Branch portal,2026-07-25 21:00,l.svensson,CHG-2708
+DEP-9054,Loans,2026-07-26 05:00,n.fofana,CHG-2654
+DEP-9112,Reporting,2026-07-26 07:00,r.kessler,CHG-2712
+DEP-9107,Payments,2026-07-27 15:00,b.quiroga,CHG-2707
+DEP-9020,Reporting,2026-07-29 04:00,n.fofana,CHG-2620
+DEP-9136,Loans,2026-07-29 14:00,b.quiroga,CHG-2736
+DEP-9059,Branch portal,2026-07-29 19:00,n.fofana,CHG-2659
+DEP-9027,Payments,2026-07-29 22:00,j.amato,CHG-2627
+DEP-9018,Branch portal,2026-07-30 01:00,j.amato,CHG-2618
+DEP-9043,Reporting,2026-07-30 07:00,j.amato,CHG-2643
+DEP-9123,Online banking,2026-07-31 03:00,n.fofana,CHG-2723
+DEP-9058,Reporting,2026-07-31 13:00,n.fofana,CHG-2658
+DEP-9139,Online banking,2026-08-02 09:00,r.kessler,CHG-2739
+DEP-9072,Reporting,2026-08-03 22:00,n.fofana,CHG-2672
+DEP-9111,Online banking,2026-08-04 12:00,j.amato,CHG-2711
+DEP-9117,Branch portal,2026-08-04 20:00,l.svensson,CHG-2717
+DEP-9106,Payments,2026-08-05 20:00,l.svensson,CHG-2706
+DEP-9017,Payments,2026-08-06 14:00,l.svensson,CHG-2617
+DEP-9089,Branch portal,2026-08-07 09:00,r.kessler,CHG-2689
+DEP-9086,Online banking,2026-08-07 18:00,r.kessler,CHG-2686
+DEP-9097,Online banking,2026-08-08 06:00,b.quiroga,CHG-2697
+DEP-9087,Reporting,2026-08-08 14:00,b.quiroga,CHG-2687
+DEP-9015,Online banking,2026-08-10 03:00,r.kessler,CHG-2615
+DEP-9138,Payments,2026-08-10 04:00,n.fofana,CHG-2738
+DEP-9127,Online banking,2026-08-10 08:00,l.svensson,CHG-2727
+DEP-9100,Payments,2026-08-10 16:00,l.svensson,CHG-2700
+DEP-9109,Online banking,2026-08-10 18:00,r.kessler,CHG-2709
+DEP-9081,Payments,2026-08-11 02:00,n.fofana,CHG-2681
+DEP-9071,Reporting,2026-08-11 23:00,j.amato,CHG-2671
+DEP-9038,Online banking,2026-08-12 02:00,n.fofana,CHG-2638
+DEP-9133,Payments,2026-08-12 22:00,r.kessler,
+DEP-9048,Online banking,2026-08-13 11:00,n.fofana,CHG-2648
+DEP-9063,Loans,2026-08-14 02:00,b.quiroga,
+DEP-9031,Loans,2026-08-14 04:00,l.svensson,CHG-2631
+DEP-9080,Branch portal,2026-08-15 05:00,n.fofana,CHG-2680
+DEP-9114,Branch portal,2026-08-15 23:00,j.amato,CHG-2714
+DEP-9068,Loans,2026-08-16 10:00,j.amato,CHG-2668
+DEP-9007,Online banking,2026-08-17 00:00,b.quiroga,CHG-2607
+DEP-9126,Reporting,2026-08-18 00:00,l.svensson,CHG-2726
+DEP-9119,Loans,2026-08-18 12:00,n.fofana,CHG-2719
+DEP-9060,Loans,2026-08-19 01:00,l.svensson,CHG-2660
+DEP-9096,Branch portal,2026-08-19 09:00,l.svensson,CHG-2696
+DEP-9026,Loans,2026-08-19 17:00,j.amato,CHG-2626
+DEP-9047,Online banking,2026-08-20 18:00,j.amato,CHG-2647
+DEP-9121,Reporting,2026-08-20 18:00,l.svensson,CHG-2721
+DEP-9084,Payments,2026-08-22 23:00,n.fofana,CHG-2684
+DEP-9010,Payments,2026-08-23 19:00,r.kessler,CHG-2610
+DEP-9131,Payments,2026-08-23 20:00,r.kessler,CHG-2731
+DEP-9050,Branch portal,2026-08-23 21:00,r.kessler,CHG-2650
+DEP-9055,Reporting,2026-08-24 09:00,b.quiroga,CHG-2655
+DEP-9078,Branch portal,2026-08-24 10:00,j.amato,CHG-2678
+DEP-9098,Branch portal,2026-08-24 22:00,n.fofana,CHG-2698
+DEP-9006,Payments,2026-08-25 01:00,l.svensson,CHG-2606
+DEP-9128,Online banking,2026-08-25 02:00,b.quiroga,CHG-2728
+DEP-9105,Branch portal,2026-08-25 17:00,r.kessler,CHG-2705
+DEP-9088,Payments,2026-08-27 03:00,l.svensson,CHG-2688
+DEP-9102,Loans,2026-08-28 13:00,b.quiroga,CHG-2702
+DEP-9101,Branch portal,2026-08-29 17:00,j.amato,CHG-2701
+DEP-9074,Reporting,2026-08-31 02:00,l.svensson,CHG-2674
+DEP-9103,Reporting,2026-08-31 06:00,l.svensson,CHG-2703
+DEP-9104,Branch portal,2026-08-31 22:00,n.fofana,CHG-2704
+DEP-9053,Online banking,2026-09-01 21:00,l.svensson,CHG-2653
+DEP-9028,Branch portal,2026-09-04 13:00,n.fofana,CHG-2628
+DEP-9069,Reporting,2026-09-04 23:00,r.kessler,CHG-2669
+DEP-9067,Reporting,2026-09-05 10:00,n.fofana,CHG-2667
+DEP-9124,Online banking,2026-09-05 11:00,b.quiroga,CHG-2724
+DEP-9036,Loans,2026-09-06 05:00,j.amato,CHG-2636
+DEP-9110,Payments,2026-09-07 00:00,b.quiroga,CHG-2710
+DEP-9125,Reporting,2026-09-07 01:00,b.quiroga,CHG-2725
+DEP-9065,Reporting,2026-09-07 07:00,j.amato,CHG-2665
+DEP-9092,Loans,2026-09-07 23:00,l.svensson,CHG-2692
+DEP-9064,Branch portal,2026-09-08 06:00,l.svensson,CHG-2664
+DEP-9046,Online banking,2026-09-08 12:00,n.fofana,CHG-2646
+DEP-9025,Loans,2026-09-08 16:00,r.kessler,CHG-2625
+DEP-9024,Reporting,2026-09-08 18:00,n.fofana,CHG-2624
+DEP-9037,Loans,2026-09-09 09:00,b.quiroga,CHG-2637
+DEP-9008,Online banking,2026-09-10 04:00,l.svensson,CHG-2608
+DEP-9029,Online banking,2026-09-10 18:00,b.quiroga,CHG-2629
+DEP-9090,Payments,2026-09-12 00:00,j.amato,CHG-2690
+DEP-9041,Online banking,2026-09-13 21:00,n.fofana,CHG-2641
+DEP-9042,Payments,2026-09-15 00:00,b.quiroga,CHG-2642
+DEP-9030,Reporting,2026-09-15 21:00,r.kessler,CHG-2630
+DEP-9076,Reporting,2026-09-16 17:00,r.kessler,CHG-2676
+DEP-9011,Payments,2026-09-17 14:00,r.kessler,CHG-2611
+DEP-9051,Online banking,2026-09-19 02:00,l.svensson,CHG-2651
+DEP-9116,Reporting,2026-09-19 05:00,j.amato,CHG-2716
+DEP-9091,Payments,2026-09-19 08:00,j.amato,CHG-2691
+DEP-9057,Loans,2026-09-19 20:00,n.fofana,CHG-2657
+DEP-9094,Online banking,2026-09-19 20:00,l.svensson,CHG-2694
+DEP-9009,Payments,2026-09-20 23:00,n.fofana,CHG-2609
+DEP-9016,Payments,2026-09-21 11:00,j.amato,CHG-2616
+DEP-9005,Payments,2026-09-21 19:00,j.amato,
+DEP-9044,Loans,2026-09-22 08:00,r.kessler,CHG-2644
+DEP-9040,Online banking,2026-09-23 00:00,b.quiroga,CHG-2640
+DEP-9134,Reporting,2026-09-23 13:00,j.amato,CHG-2734
+DEP-9034,Reporting,2026-09-23 23:00,j.amato,CHG-2634
+DEP-9083,Loans,2026-09-24 17:00,n.fofana,CHG-2683
+DEP-9129,Loans,2026-09-25 10:00,b.quiroga,CHG-2729
+DEP-9130,Online banking,2026-09-29 18:00,n.fofana,CHG-2730
+DEP-9035,Payments,2026-09-29 22:00,n.fofana,CHG-2635

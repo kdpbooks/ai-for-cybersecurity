@@ -1,0 +1,21 @@
+PAPER HERON: RANSOMWARE AGAINST MANUFACTURERS (FICTITIOUS REPORT, DECEMBER 2026)
+Published by Northlight Research. Confidence levels: H = high, M = moderate, L = low.
+
+1. SUMMARY. Paper Heron has targeted manufacturing companies with 500 to 5,000 employees in Europe and North America since March 2026. We attribute 23 victims to the group (H). The ransom demanded is between 0.4% and 1% of annual turnover (M).
+2. INITIAL ACCESS. In 14 of 23 cases, a remote access account without a second factor (H) [T1133, T1078]. In 5 cases, a flaw in an internet-facing file transfer server (H) [T1190]. In 4 cases, unknown.
+3. WAITING. Two to five days without visible activity (M).
+4. PRIVILEGES. A dormant account is added to Domain Admins between 1 a.m. and 4 a.m. local time (H) [T1098].
+5. DEFENSES. The endpoint agent is disabled with the administrator's own console when it is accessible (H) [T1562.001].
+6. MOVEMENT. Remote desktop to servers, then to the backup server (H) [T1021.001].
+7. THEFT. Archives of 20 to 300 GB are sent to a commercial cloud storage service (H) [T1567.002]. Engineering folders are chosen first (M).
+8. IMPACT. Backup catalogs and shadow copies are deleted (H) [T1490]; encryption starts on a Saturday, between 8 p.m. and midnight (H) [T1486]. Production networks were reached in 3 cases, when office and plant were not separated (H).
+9. SPECULATION. The group may be linked to former members of another gang (L).
+10. INDICATORS (observed between March and October 2026)
+   203.0.113.199   download server, active until September 30
+   198.51.100.18   exit address of a commercial VPN used by thousands of customers
+   update-inventory[.]example   control domain
+   www.windowsupdate[.]com   contacted by the tool to test the connection
+   10.20.4.17   address of the first machine at victim no. 9
+   77e2b1c09a...3c   malicious document
+   InventoryUpdate   name of a scheduled task [T1053.005]
+11. RECOMMENDATIONS. Second factor on all remote access; separate administration of backups; alert on additions to privileged groups; separation of office and plant networks.

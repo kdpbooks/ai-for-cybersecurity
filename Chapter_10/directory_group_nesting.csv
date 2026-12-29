@@ -1,0 +1,5 @@
+group,member_of
+IT-Admins,Server-Operators
+Server-Operators,Domain Admins
+Helpdesk,IT-Admins
+Staff,

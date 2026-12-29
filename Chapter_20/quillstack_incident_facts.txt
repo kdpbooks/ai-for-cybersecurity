@@ -1,0 +1,10 @@
+QUILLSTACK - FACTS KNOWN ON DECEMBER 21, 2026, 4:00 P.M. UTC
+F1 December 18, 1:12 a.m. UTC: first action from an unknown address with the deployment robot's key.
+F2 December 18, 1:52 to 2:29 a.m. UTC: 38 customer documents read.
+F3 December 21, 10:05 a.m. UTC: anomaly noticed by an engineer during a storage review.
+F4 December 21, 1:30 p.m. UTC: the security lead confirms unauthorized access.
+F5 The 38 documents belong to 6 customers, including EU bank customer no. 1 (4 documents).
+F6 21 of the 38 documents contain names and bank account numbers of the customers' clients.
+F7 Not known: how the key was obtained; whether the documents were copied or only opened.
+F8 The storage space was made private again at 1:50 p.m. UTC; keys revoked at 2:05 p.m. UTC; the machine created by the intruder was stopped at 2:10 p.m. UTC.
+F9 The outside response firm under contract can start tonight, once its budget is approved.

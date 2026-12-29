@@ -1,0 +1,7 @@
+EXTRACT - THREAT REPORT "PAPER HERON" (FICTITIOUS GROUP)
+[1] After signing in through remote access with a stolen account, the operators wait two to five days.
+[2] They add a dormant account to the group "Domain Admins", usually between 1 a.m. and 4 a.m. local time.
+[3] In three cases out of five, the account is removed from the group less than one hour later.
+[4] They then connect to the backup server by remote desktop.
+[5] They delete the backup catalogs and the volume shadow copies.
+[6] Encryption starts the following Saturday.

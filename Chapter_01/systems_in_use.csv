@@ -1,0 +1,13 @@
+system,vendor,version,role,internet_facing,count
+GateKeep VPN Appliance,Norvane,9.10.1,Remote access,yes,1
+GateKeep Firewall,Norvane,7.2.4,Office firewall,yes,2
+PaperTrail DMS,Oakfile,2025.3,Client documents (public share links enabled),yes,1
+LedgerOne,Finbury,12.1,Accounting,no,1
+MailShield Gateway,Corvid Security,6.0.8,Email filtering,yes,1
+BackRow Backup Server,Stonehold,11.2.0,Backups,no,1
+Windows laptops,Microsoft,Windows 11,Staff laptops,no,58
+PrintHub,Lexaro,4.4,Print server,no,1
+TimeSheetr,Hollin Apps,cloud,Time tracking (SaaS),yes,1
+SignRight,Paragraph Labs,cloud,E-signature (SaaS),yes,1
+RemoteAssist Agent,Tillerman,15.44,IT support on laptops,no,58
+PDF Forge,Quarto Tools,8.3.1,PDF editor,no,41

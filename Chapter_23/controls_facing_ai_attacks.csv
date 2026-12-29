@@ -1,0 +1,11 @@
+control,relies_on,used_for
+Staff recognize phishing by spelling and tone,Human perception,Email
+Recognizing the voice of the caller,Human perception,"Payments, helpdesk"
+Video call to confirm an identity,Human perception,Remote onboarding
+Call back to a number on file,Procedure,Supplier bank changes
+Push notification approval,Human attention,Sign-in
+Security key,Cryptography,Administrators' sign-in
+Monthly patching,Attackers being slow,Servers
+Questionnaire to suppliers every 2 years,Declarations,Third parties
+"Double approval above 10,000 dollars",Procedure,Payments
+Detection by known signatures,Known tools,Endpoints

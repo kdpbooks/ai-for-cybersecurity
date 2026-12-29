@@ -1,0 +1,11 @@
+id,question
+E1,Is multi-factor authentication required for contractors?
+E2,What is the minimum password length?
+E3,After how many failed attempts is an account locked?
+E4,How often is access to critical systems reviewed?
+E5,How often is access to non-critical systems reviewed?
+E6,How quickly are accounts disabled when an employee leaves?
+E7,For how long is evidence of access reviews kept?
+E8,Are privileged sessions recorded?
+E9,Is there a maximum duration for exceptions?
+E10,Are inactive accounts disabled automatically?

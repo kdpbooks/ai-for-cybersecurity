@@ -1,0 +1,16 @@
+domain,category,users,upload_mb
+m365.example,Office suite,805,91250
+sharebox.example,File sharing,64,18420
+freechat-ai.example,Generative AI,213,1310
+approved-assistant.example,Generative AI,171,2240
+talentparse.example,Generative AI,3,640
+sheetgenius.example,Generative AI,5,212
+codepilotx.example,Generative AI,9,388
+voxstudio.example,Generative AI,2,95
+pdfsqueeze.example,File conversion,41,2960
+translate-now.example,Translation,122,870
+notely.example,Notes,17,140
+remotehelp.example,Remote access,4,15
+videoshare.example,Video,388,60
+wetransport.example,Logistics,36,75
+bigdrive.example,File sharing,28,7310

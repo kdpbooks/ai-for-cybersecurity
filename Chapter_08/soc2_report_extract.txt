@@ -1,0 +1,12 @@
+CLINIVAULT INC. - SOC 2 TYPE II REPORT (FICTITIOUS EXTRACT)
+P1 Scope: hosted health record application. Trust services categories: Security, Availability. Confidentiality and Privacy are not in scope.
+P2 Period: January 1, 2025 to December 31, 2025.
+P3 Auditor's opinion: qualified. Except for the matter described in P7, controls operated effectively.
+P4 Subservice organization: data center provider Stratum Hosting, carve-out method. Its controls are not covered by this report.
+P5 Control CC6.1: multi-factor authentication for administrators. Test: 25 of 25 administrators. No exception.
+P6 Control CC6.2: access removed within 2 days of termination. Test: 25 terminations. Exception: 4 accounts removed after 9 to 31 days. Management response: process automated in November 2025.
+P7 Control CC7.2: security alerts reviewed daily. Test: 40 days. Exception: no evidence of review for 11 days between June and August 2025. Management response: vacancy in the team, filled in September 2025.
+P8 Control A1.2: backups restored successfully every quarter. Test: 4 quarters. Exception: test of the third quarter not performed. Management response: performed in October 2025.
+P9 Control CC8.1: changes approved before deployment. Test: 45 changes. No exception.
+P10 Complementary user entity controls: (a) the customer removes its own users; (b) the customer enables single sign-on or enforces MFA for its users; (c) the customer reviews its administrators every quarter; (d) the customer notifies Clinivault of a suspected compromise.
+P11 Penetration test: performed annually. Not part of the audited controls.

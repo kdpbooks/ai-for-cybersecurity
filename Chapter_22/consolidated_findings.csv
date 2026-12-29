@@ -1,0 +1,19 @@
+id,finding,source_case,risk_1_5,effort_days,cost_usd,depends_on
+A01,Second factor not required for all users,41,5,3,0,
+A02,Legacy email protocols allowed,41,5,2,0,A01
+A03,External forwarding allowed,41,4,1,0,
+A04,Seven global administrators,41,4,1,0,
+A05,DMARC policy at 'none',41,3,6,0,A06
+A06,Unused domain without protection,41,3,1,0,
+A07,Firewall management reachable from the internet,1,5,1,0,
+A08,Document system behind on updates,1,5,1,0,
+A09,Backup server with a known flaw,1,4,2,0,
+A10,No restore test,93,5,4,0,A09
+A11,No managed detection,59,5,8,15000,
+A12,No written incident sheet,61,4,2,0,A11
+A13,41 laptops with an outdated PDF editor,1,3,1,0,
+A14,No disk encryption report,93,3,2,0,
+A15,No security program required by the FTC rule,24,4,10,3500,
+A16,Guest accounts never reviewed,41,2,2,0,
+A17,Password manager for staff,93,3,4,2200,A01
+A18,Penetration test asked by a partner,46,2,3,6000,A07

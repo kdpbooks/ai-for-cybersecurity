@@ -1,0 +1,10 @@
+topic,our_minimum
+Security measures,Named framework or annex with measurable controls
+Incident notification,"48 hours after discovery, by phone and email"
+Audit,"Yearly independent report, and right to audit after an incident"
+Subcontractors,"List provided, 30 days notice, right to object"
+End of contract,"Export for 60 days, deletion certified, backups deleted within 90 days"
+Use of data,No use other than the service; no training of models without written agreement
+Liability,"Separate, higher limit for data breaches"
+Location,United States
+Vulnerabilities,Critical vulnerabilities corrected within 15 days

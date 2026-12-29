@@ -1,0 +1,6 @@
+organization,activity,countries,staff,annual_revenue_million,card_payments,health_data,defense_contracts,customers
+Calder Valley Bank,Retail and business banking,US,1200,310 USD,yes,no,no,"Individuals, companies"
+Linden Regional Health,"Hospitals, 3 sites",US,2600,420 USD,yes,yes,no,Patients
+Velmor Industries,"Manufacture of industrial machinery, 4 plants","France, Poland, US, Mexico",1450,290 EUR,no,no,"yes (one US customer, controlled drawings)",Manufacturers
+Quillstack,Cloud software for document workflows,US; customers in the EU,250,38 USD,through a provider,no,no,"Companies, including 3 EU banks"
+Aldous & Pike,Accounting services,US,60,9 USD,no,employee insurance files of clients,no,Small companies

@@ -1,0 +1,106 @@
+{
+ "policies": [
+  {
+   "name": "platform-admin",
+   "attached_to": [
+    "group:platform"
+   ],
+   "statements": [
+    {
+     "effect": "Allow",
+     "action": "*",
+     "resource": "*"
+    }
+   ]
+  },
+  {
+   "name": "ci-deploy",
+   "attached_to": [
+    "user:ci-runner"
+   ],
+   "statements": [
+    {
+     "effect": "Allow",
+     "action": [
+      "storage:*",
+      "iam:PassRole",
+      "compute:*"
+     ],
+     "resource": "*"
+    }
+   ]
+  },
+  {
+   "name": "backup-writer",
+   "attached_to": [
+    "role:backup"
+   ],
+   "statements": [
+    {
+     "effect": "Allow",
+     "action": [
+      "storage:PutObject"
+     ],
+     "resource": "bucket:qs-backups/*"
+    }
+   ]
+  },
+  {
+   "name": "analytics-read",
+   "attached_to": [
+    "group:marketing"
+   ],
+   "statements": [
+    {
+     "effect": "Allow",
+     "action": [
+      "storage:GetObject",
+      "storage:ListBucket"
+     ],
+     "resource": [
+      "bucket:qs-analytics/*",
+      "bucket:qs-customer-documents/*"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "support-tools",
+   "attached_to": [
+    "role:support"
+   ],
+   "statements": [
+    {
+     "effect": "Allow",
+     "action": [
+      "db:Query"
+     ],
+     "resource": "db:prod-main"
+    },
+    {
+     "effect": "Deny",
+     "action": [
+      "db:Export"
+     ],
+     "resource": "*"
+    }
+   ]
+  },
+  {
+   "name": "vendor-monitoring",
+   "attached_to": [
+    "external-account:monitoring-vendor"
+   ],
+   "statements": [
+    {
+     "effect": "Allow",
+     "action": [
+      "*:Describe*",
+      "*:Get*"
+     ],
+     "resource": "*"
+    }
+   ]
+  }
+ ]
+}

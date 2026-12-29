@@ -1,0 +1,17 @@
+id,requirement,reason
+B01,Direct root sign-in over SSH disabled,Named accounts
+B02,"SSH password sign-in disabled, keys only",Password guessing
+B03,Empty passwords refused,Obvious
+B04,At most 4 authentication attempts per connection,Password guessing
+B05,X11 forwarding disabled,Unneeded function
+B06,Idle SSH sessions closed within 15 minutes,Unattended sessions
+B07,SSH restricted to named groups,Limited access
+B08,Host firewall active,Defense in depth
+B09,Security updates installed automatically,Delay
+B10,Databases not listening on all interfaces,Exposure
+B11,No unencrypted file transfer service,Credentials in clear
+B12,Audit service installed and active,Investigation
+B13,Time synchronized,Logs
+B14,No unused account with a shell,Forgotten access
+B15,Disk encryption for portable equipment,Theft
+B16,Logs sent to a central server,Investigation

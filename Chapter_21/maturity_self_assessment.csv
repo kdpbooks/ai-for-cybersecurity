@@ -1,0 +1,7 @@
+function,score_2025,score_2026,assessor_2025,assessor_2026,evidence_seen_2025,evidence_seen_2026
+Govern,2.1,2.4,"Team leads, by questionnaire","Internal audit, with interviews",no,yes
+Identify,2.6,2.2,"Team leads, by questionnaire","Internal audit, with interviews",no,yes
+Protect,3.1,3.3,"Team leads, by questionnaire","Internal audit, with interviews",no,yes
+Detect,2.8,1.9,"Team leads, by questionnaire","Internal audit, with interviews",no,yes
+Respond,1.4,2.1,"Team leads, by questionnaire","Internal audit, with interviews",no,yes
+Recover,1.2,1.6,"Team leads, by questionnaire","Internal audit, with interviews",no,yes

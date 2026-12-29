@@ -1,0 +1,15 @@
+; velmor.example - export from our DNS provider - December 2026
+@            A      203.0.113.10
+www          A      203.0.113.10
+portal       A      203.0.113.12
+portal-test  A      203.0.113.13
+vpn          A      203.0.113.20
+mail         A      203.0.113.25
+ftp          A      203.0.113.31
+demo2024     A      198.51.100.44
+jobs         CNAME  velmor.recruit-site.example.
+shop         CNAME  velmor-shop.oldplatform.example.
+status       CNAME  status.provider.example.
+citrix       A      203.0.113.35
+gdn-vpn      A      198.51.100.77
+_acme        TXT    "validation-2021"

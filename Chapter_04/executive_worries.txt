@@ -1,0 +1,7 @@
+WHAT WORRIES THE EXECUTIVE COMMITTEE - NOTES, DECEMBER 8, 2026
+W1 (CEO) "Ransomware. I read about it every week."
+W2 (CFO) "Someone sends a false invoice with a cloned voice and we pay it."
+W3 (Operations) "Our core banking provider goes down on a Friday."
+W4 (Compliance) "Artificial intelligence."
+W5 (HR) "People leave and keep access. I am sure it happens."
+W6 (Branches) "The old machines in the branches."

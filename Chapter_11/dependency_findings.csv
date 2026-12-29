@@ -1,0 +1,13 @@
+package,version,severity,in_production,vulnerable_function_called,fixed_in
+pyjson-fast,4.1.0,critical,yes,no,4.1.2
+imgtools,9.0,critical,yes,yes,9.0.3
+requests-lite,2.2,high,yes,yes,2.4
+docparser,1.8,critical,yes,yes,
+testrunner,6.0,critical,no,no,6.1
+yamlread,5.3,high,yes,no,5.4
+chartdraw,3.3,medium,yes,no,3.4
+lintpack,2.0,high,no,no,2.2
+htmlclean,0.9,high,yes,yes,1.0 (breaking)
+cryptokit,38.0,medium,yes,yes,38.1
+mockserver,1.1,critical,no,no,1.3
+tarhandler,0.4,high,yes,no,0.5

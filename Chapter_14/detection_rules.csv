@@ -1,0 +1,21 @@
+rule_id,name,technique_id,source_needed,status,last_alert
+R01,"Many failed sign-ins, one account",T1110.001,Identity provider / Sign-ins,enabled,2026-12-19
+R02,Same password tried on many accounts,T1110.003,Identity provider / Sign-ins,enabled,2026-11-30
+R03,Encoded PowerShell,T1059.001,Workstations / Process creation,enabled,
+R04,Office starts a command shell,T1566.001,Workstations / Process creation,enabled,
+R05,Endpoint alert: credential dumping,T1003.001,Workstations / Endpoint agent alerts,enabled,2026-12-14
+R06,Scheduled task created,T1053.005,Directory servers / Security events,enabled,2026-12-20
+R07,New member of a privileged group,T1098,Directory servers / Security events,disabled,2025-02-11
+R08,VPN from an unusual country,T1133,VPN / Sessions,enabled,2026-10-02
+R09,Web server scanned,T1595.002,Web servers / Access logs,enabled,2026-12-20
+R10,Agent disabled,T1562.001,Workstations / Endpoint agent alerts,enabled,
+R11,Mailbox forwarding to outside,T1114.003,Mail / Mailbox rules and access,enabled,
+R12,Upload to file-sharing site above 1 GB,T1567.002,Web proxy / Requests,enabled,2026-12-07
+R13,Remote desktop between workstations,T1021.001,Firewall / Allowed connections,enabled,2026-12-18
+R14,Shadow copies deleted,T1490,Workstations / Process creation,enabled,
+R15,Mass file encryption,T1486,Workstations / Endpoint agent alerts,enabled,
+R16,Account created outside working hours,T1136,Directory servers / Security events,disabled,2024-09-19
+R17,Known malicious address contacted,T1041,Firewall / Allowed connections,enabled,2026-12-20
+R18,Port scan from the internet,T1046,Firewall / Blocked connections,enabled,2026-12-20
+R19,Sign-in without second factor,T1078,Identity provider / Sign-ins,enabled,2026-12-20
+R20,Printer offline,,Print servers / Print jobs,enabled,2026-12-20

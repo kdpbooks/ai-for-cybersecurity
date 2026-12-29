@@ -1,0 +1,92 @@
+host,role,exposure,criticality
+lrh-gw-01,remote access gateway,internet,high
+lrh-web-01,patient portal,internet,high
+lrh-web-02,recruitment site,internet,low
+lrh-web-03,old events site,internet,low
+lrh-dc-01,domain controller,internal,high
+lrh-dc-02,domain controller,internal,high
+lrh-log-01,log server,internal,medium
+lrh-srv-01,reporting,internal,medium
+lrh-srv-02,test server,internal,high
+lrh-srv-03,file server,internal,low
+lrh-srv-04,scheduling application,internal,low
+lrh-srv-05,laboratory interface,internal,medium
+lrh-srv-06,scheduling application,internal,low
+lrh-srv-07,test server,internal,low
+lrh-srv-08,file server,internal,low
+lrh-srv-09,reporting,internal,medium
+lrh-srv-10,pharmacy application,internal,high
+lrh-srv-11,reporting,internal,high
+lrh-srv-12,file server,internal,low
+lrh-srv-13,print server,internal,low
+lrh-srv-14,file server,internal,low
+lrh-srv-15,reporting,internal,high
+lrh-srv-16,reporting,internal,high
+lrh-srv-17,file server,internal,medium
+lrh-srv-18,test server,internal,medium
+lrh-med-01,CT console,medical network,high
+lrh-med-02,MRI console,medical network,high
+lrh-med-03,MRI console,medical network,high
+lrh-med-04,ultrasound station,medical network,high
+lrh-med-05,ultrasound station,medical network,high
+lrh-med-06,ultrasound station,medical network,high
+lrh-pc-001,workstation,internal,low
+lrh-pc-002,workstation,internal,low
+lrh-pc-003,workstation,internal,low
+lrh-pc-004,workstation,internal,low
+lrh-pc-005,workstation,internal,low
+lrh-pc-006,workstation,internal,low
+lrh-pc-007,workstation,internal,low
+lrh-pc-008,workstation,internal,low
+lrh-pc-009,workstation,internal,low
+lrh-pc-010,workstation,internal,low
+lrh-pc-011,workstation,internal,low
+lrh-pc-012,workstation,internal,low
+lrh-pc-013,workstation,internal,low
+lrh-pc-014,workstation,internal,low
+lrh-pc-015,workstation,internal,low
+lrh-pc-016,workstation,internal,low
+lrh-pc-017,workstation,internal,low
+lrh-pc-018,workstation,internal,low
+lrh-pc-019,workstation,internal,low
+lrh-pc-020,workstation,internal,low
+lrh-pc-021,workstation,internal,low
+lrh-pc-022,workstation,internal,low
+lrh-pc-023,workstation,internal,low
+lrh-pc-024,workstation,internal,low
+lrh-pc-025,workstation,internal,low
+lrh-pc-026,workstation,internal,low
+lrh-pc-027,workstation,internal,low
+lrh-pc-028,workstation,internal,low
+lrh-pc-029,workstation,internal,low
+lrh-pc-030,workstation,internal,low
+lrh-pc-031,workstation,internal,low
+lrh-pc-032,workstation,internal,low
+lrh-pc-033,workstation,internal,low
+lrh-pc-034,workstation,internal,low
+lrh-pc-035,workstation,internal,low
+lrh-pc-036,workstation,internal,low
+lrh-pc-037,workstation,internal,low
+lrh-pc-038,workstation,internal,low
+lrh-pc-039,workstation,internal,low
+lrh-pc-040,workstation,internal,low
+lrh-pc-041,workstation,internal,low
+lrh-pc-042,workstation,internal,low
+lrh-pc-043,workstation,internal,low
+lrh-pc-044,workstation,internal,low
+lrh-pc-045,workstation,internal,low
+lrh-pc-046,workstation,internal,low
+lrh-pc-047,workstation,internal,low
+lrh-pc-048,workstation,internal,low
+lrh-pc-049,workstation,internal,low
+lrh-pc-050,workstation,internal,low
+lrh-pc-051,workstation,internal,low
+lrh-pc-052,workstation,internal,low
+lrh-pc-053,workstation,internal,low
+lrh-pc-054,workstation,internal,low
+lrh-pc-055,workstation,internal,low
+lrh-pc-056,workstation,internal,low
+lrh-pc-057,workstation,internal,low
+lrh-pc-058,workstation,internal,low
+lrh-pc-059,workstation,internal,low
+lrh-pc-060,workstation,internal,low

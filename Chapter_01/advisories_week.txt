@@ -1,0 +1,73 @@
+SECURITY ADVISORIES - WEEK OF DECEMBER 14, 2026 (fictitious products)
+
+[ADV-01] Norvane GateKeep VPN Appliance: authentication bypass
+Severity: Critical
+Affected: Versions 9.0 to 9.4.1. Fixed in 9.4.2.
+Exploitation: Exploited in attacks since Friday.
+Action: Upgrade to 9.4.2 or later.
+
+[ADV-02] Norvane GateKeep Firewall: remote code execution in the management interface
+Severity: Critical
+Affected: Versions 7.0.0 to 7.2.6. Fixed in 7.2.7.
+Exploitation: Proof of concept published. No confirmed attacks.
+Action: Upgrade to 7.2.7. If you cannot, restrict the management interface to an internal network.
+
+[ADV-03] Oakfile PaperTrail DMS: unauthenticated file download
+Severity: High
+Affected: Version 2025.1 to 2025.4 when public share links are enabled. Fixed in 2025.5.
+Exploitation: Exploited in attacks against law and accounting firms.
+Action: Upgrade to 2025.5 or disable public share links.
+
+[ADV-04] Oakfile PaperScan: stored cross-site scripting
+Severity: Medium
+Affected: All versions before 3.2.
+Exploitation: No known exploitation.
+Action: Upgrade to 3.2.
+
+[ADV-05] Tillerman RemoteAssist Agent: local privilege escalation
+Severity: High
+Affected: Agent versions before 15.40. Fixed in 15.40.
+Exploitation: Proof of concept published.
+Action: Update the agent.
+
+[ADV-06] Stonehold BackRow Backup Server: hard-coded service account
+Severity: Critical
+Affected: Versions 11.0 to 11.2.1. Fixed in 11.2.2.
+Exploitation: No known exploitation. Backup servers are a common ransomware target.
+Action: Upgrade to 11.2.2 and rotate the service account password.
+
+[ADV-07] Quarto PDF Forge: code execution when opening a crafted document
+Severity: High
+Affected: Versions 8.0 to 8.3.1. Fixed in 8.3.2.
+Exploitation: Used in targeted phishing.
+Action: Upgrade to 8.3.2.
+
+[ADV-08] Hollin Apps TimeSheetr: cross-tenant data exposure
+Severity: High
+Affected: Cloud service, corrected by the vendor on December 11.
+Exploitation: The vendor states that affected customers were contacted.
+Action: No customer action. Review the vendor's notice.
+
+[ADV-09] Brightloom CRM: SQL injection
+Severity: Critical
+Affected: All versions before 5.9.
+Exploitation: Exploited in attacks.
+Action: Upgrade to 5.9.
+
+[ADV-10] Lexaro PrintHub: denial of service
+Severity: Low
+Affected: Versions before 4.5.
+Exploitation: No known exploitation.
+Action: Upgrade to 4.5 at the next maintenance window.
+
+[ADV-11] Corvid MailShield Gateway: filter bypass with nested archives
+Severity: Medium
+Affected: Versions 5.x only. Version 6 is not affected.
+Exploitation: Used in phishing campaigns.
+Action: Upgrade to version 6.
+
+[ADV-12] Finbury LedgerOne: weak encryption of exported files
+Severity: Medium
+Affected: Versions 11.0 to 12.0. Fixed in 12.1.
+Exploitation: No known exploitation.
+Action: Upgrade to 12.1 and re-export stored files.

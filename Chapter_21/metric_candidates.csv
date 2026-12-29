@@ -1,0 +1,17 @@
+id,metric,value_today,source,who_can_act
+M01,Attacks blocked by the firewall,"4,100,000 per month",Firewall,Nobody
+M02,Emails blocked,"212,000 per month",Mail gateway,Nobody
+M03,Median time to fix urgent flaws (P1),10 days (target 7),Vulnerability tracking,Head of IT
+M04,Share of machines seen by the endpoint agent in the last 7 days,93%,Inventory and console,Head of IT
+M05,Average security score given by our vendor,71 out of 100,Vendor portal,Vendor
+M06,Leavers whose access was removed on time,58%,HR and directory,"HR, IT"
+M07,Phishing: share of people who reported,28%,Simulation,All managers
+M08,Number of alerts handled,"1,900 per month",SIEM,SOC
+M09,Median time between first malicious action and detection,13 days (one incident),Incident log,SOC
+M10,Critical applications with a restore test under 12 months old,3 of 11,IT,Head of IT
+M11,Detection rules whose data source works,31 of 38,SIEM,SOC
+M12,Security training completed,96%,HR,HR
+M13,Tier 1 vendors reviewed this year,6 of 11,Procurement,Procurement
+M14,Number of security policies,34,Intranet,Nobody
+M15,Overdue audit actions,6 of 21,Audit,Owners
+M16,Share of accounts with a phishing-resistant second factor,22%,Identity,Head of IT

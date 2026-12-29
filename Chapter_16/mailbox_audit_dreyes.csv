@@ -1,0 +1,6 @@
+time_local_new_york,operation,detail,client_ip
+2026-12-20 23:58:12,MailItemsAccessed,412 messages opened,192.0.2.144
+2026-12-21 00:09:31,New-InboxRule,"Name: '.'; if subject or body contains 'invoice' or 'payment', move to 'RSS Feeds'",192.0.2.144
+2026-12-21 05:14:02,Send,Subject: Updated invoice 2211; to 9 recipients (6 external),192.0.2.144
+2026-12-21 05:15:40,HardDelete,9 items from Sent Items,192.0.2.144
+2026-12-21 08:20:11,MailItemsAccessed,3 messages opened,203.0.113.90

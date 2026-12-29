@@ -1,0 +1,12 @@
+time_utc,event,type
+2026-12-08 14:20,"Document received by a branch employee (WS-0655), macro executed",attacker
+2026-12-13 02:47,t.vasquez added to Domain Admins,attacker
+2026-12-13 03:02,Encoded command on SRV-07,attacker
+2026-12-13 03:06,Alert raised by the endpoint tool,alert
+2026-12-13 14:10,Alert closed as false positive,miss
+2026-12-18 10:22,"Document opened on WS-0412, alert raised",attacker
+2026-12-18 10:40,Alert closed as false positive,miss
+2026-12-21 23:20,Task found on two servers during review of closed alerts,detected
+2026-12-22 01:15,"svc_inventory restricted, three servers isolated",contained
+2026-12-23 20:00,"Accounts reset, persistence removed",eradicated
+2026-12-28 09:00,Servers rebuilt and returned to service,recovered

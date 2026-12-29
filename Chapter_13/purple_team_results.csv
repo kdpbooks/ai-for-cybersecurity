@@ -1,0 +1,11 @@
+test,attack_technique,technique_id,executed,logged,alert_raised,minutes_to_alert,analyst_reaction
+P1,Password spraying on the VPN,T1110.003,yes,yes,yes,6,"Ticket opened, correct"
+P2,Execution of an encoded PowerShell command,T1059.001,yes,yes,yes,2,Closed as false positive
+P3,Credential dumping from memory (LSASS),T1003.001,yes,yes,yes,1,Machine isolated
+P4,New domain administrator,T1098,yes,yes,no,,
+P5,Remote desktop between workstations,T1021.001,yes,no,no,,
+P6,Mailbox forwarding rule,T1114.003,yes,yes,no,,
+P7,Scheduled task for persistence,T1053.005,yes,yes,yes,48,Not seen until the next day
+P8,Archive and upload to a file-sharing site,T1567.002,yes,yes,no,,
+P9,Deletion of shadow copies,T1490,blocked,yes,yes,1,"Escalated, correct"
+P10,Disabling the endpoint agent,T1562.001,yes,no,no,,

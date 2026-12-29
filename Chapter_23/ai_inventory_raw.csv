@@ -1,0 +1,8 @@
+system,owner,use,data,decides_or_acts,provider_contract
+Approved AI Assistant,IT,General assistance,Internal,No,Enterprise
+Smart Intake,Product,Extraction from documents of customers' clients,"Bank details, names","Yes: approves under 1,000 dollars",API
+support-agent-ai,Support,"Sorts tickets, answers customers",Customer data,Yes: sends emails,API
+Code assistant,Engineering,Writes code,Source code,No,Enterprise
+CV screening trial,HR,Ranks applicants,Personal data,Influences a decision,"Trial, personal account"
+Meeting notes,Sales,Transcribes calls,Customer conversations,No,None known
+Churn model,Marketing,Predicts departures,Customer usage,No,Internal

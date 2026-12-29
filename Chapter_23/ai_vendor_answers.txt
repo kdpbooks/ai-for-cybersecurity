@@ -1,0 +1,11 @@
+VENDOR: CLARITYDESK AI (customer support assistant) - ANSWERS RECEIVED, DECEMBER 2026 (FICTITIOUS)
+1. Model: we use "leading foundation models". The model may change without notice to give you the best quality.
+2. Your data is not used to train our models. Feedback given with the thumbs is used to improve the service.
+3. Conversations are kept 90 days for abuse monitoring by our model supplier.
+4. Hosting: United States and Ireland. Support from three countries.
+5. Accuracy: 97% on our internal benchmark.
+6. Prompt injection: "Our system is protected against prompt injection."
+7. The assistant can connect to your mail, files and ticketing tool. Rights are chosen at installation; the default is full access.
+8. Logs of the assistant's actions are available on request, within 10 days.
+9. SOC 2 Type II report available. Scope: hosting platform.
+10. In case of an incident, we notify within 72 hours.

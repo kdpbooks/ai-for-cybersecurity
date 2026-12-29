@@ -1,0 +1,8 @@
+LINDEN REGIONAL HEALTH - FACTS FOR THE EXERCISE
+- 3 hospitals. Electronic health record hosted by Clinivault. Imaging archive hosted by RadiantPACS.
+- Backups: daily, copied to BackupBay. Backup administration uses the same directory as everything else.
+- Paper forms for downtime exist in the emergency department only, version 2022.
+- IT on call: 1 person at night. Outside support: Helpdesk Heroes, evenings and weekends.
+- Crisis unit: director, medical director, IT, communication, legal. Contact list on the shared drive.
+- Cyber insurance: 24/7 hotline number in the contract, held by the finance department.
+- Last exercise: 2022, fire.

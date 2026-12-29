@@ -1,0 +1,5 @@
+07:55 (local) Ticket HD-5521, D. Reyes: colleagues received strange invoices from my address, nothing in Sent Items.
+08:21 (local) Call from M. Lowe (SOC) to D. Reyes: she says she approved a request on her phone "last night around midnight, thinking it was the usual thing".
+08:25 (local) Sessions revoked by M. Lowe.
+08:31 (local) Rule deleted by M. Lowe.
+09:10 (local) Customer Hartwell & Sons calls the finance department: "Is your new bank account correct?"

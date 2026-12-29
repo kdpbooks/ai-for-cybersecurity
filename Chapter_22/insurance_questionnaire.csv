@@ -1,0 +1,9 @@
+id,question,sam_first_answer,facts_known
+I1,Is multi-factor authentication enforced for all remote access and email?,Yes,"Encouraged for users, required for administrators only"
+I2,Are backups isolated from the network and tested?,Yes,Daily backup on a server of the same network; never restored
+I3,Is endpoint detection deployed on all devices and monitored 24/7?,Yes,"Planned for March 1, 2027"
+I4,Are critical patches applied within 30 days?,Yes,Generally; the document system was 2 versions behind
+I5,Do you verify bank detail changes by a second channel?,Yes,"Yes, written procedure, since 2023"
+I6,Do you have an incident response plan tested in the last 12 months?,No,No plan
+I7,How many records of individuals do you hold?,"About 5,000","Tax files: 11,400 individuals in the document system"
+I8,Any incident in the last three years?,No,"A mailbox compromised in May 2025, no loss"

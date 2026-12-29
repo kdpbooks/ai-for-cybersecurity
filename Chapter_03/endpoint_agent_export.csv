@@ -1,0 +1,215 @@
+hostname,os,last_seen,agent_version
+TOL-PC-008,Windows 11,2026-12-15,9.4.1
+TOL-SRV-06,Windows Server 2022,2026-12-16,8.9.0
+lyo-pc-027,Windows 11,2026-12-20,8.9.0
+tol-pc-023,Windows 10,2026-10-08,9.4.1
+LYO-PC-010,Windows 11,2026-12-21,9.4.1
+TOL-PC-040,Windows 11,2026-12-18,9.4.1
+lyo-pc-017,Windows 10,2026-12-15,9.4.1
+vlm-web-01,Ubuntu 22.04,2026-12-15,9.4.1
+tol-pc-017,Windows 11,2026-12-21,9.4.1
+LYO-PC-016,Windows 11,2026-12-21,9.4.1
+mty-pc-017,Windows 11,2026-12-20,9.4.1
+TOL-PC-002,Windows 11,2026-12-20,9.4.1
+mty-pc-021,Windows 11,2026-12-20,9.4.1
+mty-pc-003,Windows 11,2026-12-15,9.4.1
+mty-pc-029,Windows 11,2026-12-20,9.4.1
+MTY-PC-016,Windows 11,2026-12-15,9.4.1
+LYO-PC-028,Windows 10,2026-07-31,9.4.1
+mty-pc-043,Windows 11,2026-12-18,9.4.1
+MTY-PC-020,Windows 11,2026-12-20,9.4.1
+lyo-pc-003,Windows 11,2026-12-16,9.4.1
+lyo-pc-011,Windows 11,2026-12-17,8.9.0
+LYO-PC-040,Windows 11,2026-12-19,9.4.1
+VLM-JUMP-01,Windows Server 2022,2026-12-17,9.4.1
+tol-pc-019,Windows 10,2026-12-16,9.4.1
+TOL-PC-026,Windows 11,2026-12-19,9.4.1
+LYO-PC-008,Windows 11,2026-12-19,9.4.1
+LYO-PC-024,Windows 11,2026-12-18,9.4.1
+gdn-pc-001,Windows 10,2026-12-19,9.4.1
+tol-srv-05,Windows Server 2019,2026-12-15,9.4.1
+TOL-SRV-02,CentOS 7,2026-12-16,9.4.1
+vlm-bi-01,Windows Server 2019,2026-12-15,9.4.1
+GDN-PC-038,Windows 11,2026-12-17,9.4.1
+tol-pc-021,Windows 11,2026-12-18,9.4.1
+TOL-PC-018,Windows 11,2026-12-19,8.9.0
+lyo-pc-001,Windows 11,2026-12-18,9.4.1
+mty-pc-039,Windows 11,2026-12-19,8.9.0
+mty-srv-07,Windows Server 2016,2026-12-19,9.4.1
+lyo-pc-007,Windows 11,2026-12-19,9.4.1
+tol-pc-027,Windows 11,2026-12-18,9.4.1
+MTY-SRV-06,Windows Server 2012 R2,2026-12-19,9.4.1
+tol-pc-039,Windows 11,2026-12-19,8.9.0
+lyo-pc-005,Windows 11,2026-12-15,9.4.1
+mty-pc-011,Windows 11,2026-12-18,9.4.1
+MTY-PC-018,Windows 10,2026-12-16,9.4.1
+GDN-PC-002,Windows 11,2026-08-14,8.9.0
+mty-pc-031,Windows 11,2026-09-06,9.4.1
+gdn-srv-11,Windows Server 2019,2026-12-16,8.9.0
+TOL-PC-016,Windows 11,2026-12-18,8.9.0
+lyo-srv-11,Windows Server 2022,2026-12-21,9.4.1
+MTY-PC-010,Windows 11,2026-12-19,8.9.0
+tol-pc-033,Windows 11,2026-12-18,8.9.0
+GDN-PC-020,Windows 11,2026-12-15,8.9.0
+gdn-pc-039,Windows 11,2026-12-17,9.4.1
+GDN-PC-006,Windows 11,2026-12-15,9.4.1
+GDN-PC-014,Windows 11,2026-12-21,9.4.1
+lyo-pc-029,Windows 11,2026-12-18,9.4.1
+mty-pc-033,Windows 11,2026-12-17,9.4.1
+TOL-PC-022,Windows 10,2026-12-19,9.4.1
+gdn-pc-041,Windows 11,2026-12-21,9.4.1
+lyo-pc-021,Windows 11,2026-08-19,9.4.1
+gdn-pc-005,Windows 10,2026-12-16,9.4.1
+gdn-pc-029,Windows 10,2026-12-17,9.4.1
+lyo-srv-01,Windows Server 2022,2026-12-17,8.9.0
+GDN-PC-008,Windows 10,2026-12-18,8.9.0
+tol-pc-013,Windows 11,2026-12-20,9.4.1
+LYO-SRV-08,Windows Server 2022,2026-12-15,9.4.1
+gdn-pc-033,Windows 11,2026-12-18,9.4.1
+tol-pc-007,Windows 10,2026-12-19,9.4.1
+MTY-PC-038,Windows 11,2026-12-21,9.4.1
+TOL-PC-024,Windows 11,2026-12-21,9.4.1
+GDN-PC-030,Windows 11,2026-12-17,9.4.1
+MTY-PC-006,Windows 11,2026-12-19,9.4.1
+tol-pc-041,Windows 10,2026-12-15,9.4.1
+GDN-PC-016,Windows 10,2026-12-21,9.4.1
+tol-pc-035,Windows 11,2026-12-16,9.4.1
+MTY-PC-032,Windows 10,2026-12-17,9.4.1
+gdn-srv-01,Windows Server 2019,2026-12-17,9.4.1
+MTY-PC-014,Windows 11,2026-12-18,8.9.0
+GDN-PC-036,Windows 11,2026-12-17,8.9.0
+mty-srv-09,Windows Server 2019,2026-12-15,9.4.1
+tol-srv-11,Windows Server 2019,2026-12-15,9.4.1
+MTY-PC-022,Windows 11,2026-12-20,9.4.1
+gdn-pc-021,Windows 11,2026-12-20,9.4.1
+TOL-SRV-10,Windows Server 2022,2026-12-20,9.4.1
+MTY-PC-008,Windows 11,2026-07-24,9.4.1
+gdn-pc-019,Windows 11,2026-12-15,9.4.1
+tol-srv-01,Ubuntu 20.04,2026-12-20,9.4.1
+mty-pc-007,Windows 11,2026-12-20,9.4.1
+MTY-SRV-04,Windows Server 2016,2026-12-18,9.4.1
+tol-srv-03,Windows Server 2019,2026-12-17,9.4.1
+gdn-pc-043,Windows 11,2026-12-17,9.4.1
+mty-pc-035,Windows 11,2026-12-17,9.4.1
+TOL-PC-028,Windows 11,2026-12-16,9.4.1
+TOL-PC-014,Windows 11,2026-12-21,9.4.1
+MTY-PC-024,Windows 11,2026-12-21,9.4.1
+MTY-PC-004,Windows 11,2026-12-16,9.4.1
+lyo-srv-07,Ubuntu 22.04,2026-12-16,9.4.1
+gdn-srv-05,Windows Server 2022,2026-12-19,9.4.1
+LYO-PC-036,Windows 11,2026-12-19,8.9.0
+TOL-PC-012,Windows 10,2026-12-16,8.9.0
+LYO-PC-038,Windows 11,2026-12-16,9.4.1
+tol-pc-025,Windows 11,2026-12-16,9.4.1
+GDN-PC-042,Windows 11,2026-12-15,8.9.0
+TOL-SRV-08,Windows Server 2022,2026-12-15,9.4.1
+GDN-PC-022,Windows 11,2026-12-18,9.4.1
+gdn-pc-025,Windows 11,2026-12-17,9.4.1
+TOL-SRV-12,Ubuntu 20.04,2026-12-15,9.4.1
+lyo-pc-037,Windows 11,2026-12-18,9.4.1
+TOL-SRV-04,CentOS 7,2026-12-16,9.4.1
+MTY-PC-036,Windows 11,2026-12-16,9.4.1
+mty-pc-019,Windows 11,2026-12-19,8.9.0
+LYO-PC-030,Windows 11,2026-12-19,8.9.0
+tol-pc-001,Windows 11,2026-12-16,9.4.1
+mty-pc-023,Windows 11,2026-12-20,9.4.1
+gdn-pc-027,Windows 10,2026-12-15,9.4.1
+tol-pc-009,Windows 11,2026-12-20,9.4.1
+lyo-pc-015,Windows 10,2026-12-15,9.4.1
+GDN-SRV-04,Windows Server 2019,2026-12-18,9.4.1
+LYO-PC-026,Windows 11,2026-12-17,9.4.1
+LYO-PC-034,Windows 11,2026-12-16,8.9.0
+lyo-pc-033,Windows 11,2026-12-21,9.4.1
+TOL-PC-020,Windows 11,2026-12-15,8.9.0
+tol-pc-037,Windows 10,2026-12-16,9.4.1
+mty-pc-005,Windows 11,2026-12-17,9.4.1
+lyo-pc-041,Windows 11,2026-12-16,9.4.1
+vlm-api-01,Ubuntu 22.04,2026-12-17,9.4.1
+GDN-PC-024,Windows 11,2026-12-21,9.4.1
+gdn-pc-023,Windows 10,2026-12-19,9.4.1
+LYO-PC-018,Windows 11,2026-12-19,9.4.1
+tol-srv-07,Windows Server 2016,2026-12-15,9.4.1
+MTY-SRV-12,Windows Server 2022,2026-12-19,9.4.1
+GDN-SRV-12,Windows Server 2022,2026-12-20,8.9.0
+lyo-pc-031,Windows 11,2026-12-16,9.4.1
+GDN-PC-028,Windows 10,2026-12-15,9.4.1
+gdn-pc-013,Windows 11,2026-12-16,9.4.1
+lyo-pc-019,Windows 11,2026-12-16,9.4.1
+mty-pc-025,Windows 11,2026-12-16,9.4.1
+MTY-PC-012,Windows 11,2026-12-17,9.4.1
+gdn-pc-009,Windows 11,2026-12-15,9.4.1
+MTY-SRV-10,Ubuntu 20.04,2026-12-20,9.4.1
+MTY-PC-034,Windows 11,2026-10-17,9.4.1
+LYO-PC-032,Windows 10,2026-12-17,9.4.1
+gdn-srv-09,Ubuntu 20.04,2026-12-20,9.4.1
+mty-pc-041,Windows 11,2026-12-20,9.4.1
+GDN-PC-034,Windows 11,2026-12-15,9.4.1
+lyo-pc-013,Windows 11,2026-12-18,9.4.1
+TOL-PC-006,Windows 11,2026-12-17,9.4.1
+LYO-SRV-10,Windows Server 2022,2026-12-16,9.4.1
+MTY-SRV-02,Windows Server 2016,2026-12-17,9.4.1
+gdn-pc-017,Windows 11,2026-12-19,9.4.1
+GDN-PC-018,Windows 11,2026-12-16,8.9.0
+gdn-pc-011,Windows 11,2026-12-20,9.4.1
+MTY-PC-026,Windows 11,2026-12-17,9.4.1
+GDN-PC-026,Windows 10,2026-12-18,9.4.1
+GDN-PC-032,Windows 11,2026-12-16,9.4.1
+tol-pc-003,Windows 11,2026-12-19,9.4.1
+GDN-SRV-10,Windows Server 2019,2026-12-19,9.4.1
+LYO-SRV-04,Windows Server 2019,2026-12-19,9.4.1
+TOL-PC-042,Windows 11,2026-12-15,9.4.1
+tol-pc-029,Windows 11,2026-12-15,8.9.0
+LYO-PC-022,Windows 11,2026-12-16,8.9.0
+mty-srv-11,Windows Server 2022,2026-12-20,9.4.1
+LYO-PC-006,Windows 11,2026-12-16,9.4.1
+MTY-PC-028,Windows 11,2026-12-19,9.4.1
+GDN-PC-040,Windows 11,2026-12-17,9.4.1
+VLM-WEB-02,Ubuntu 22.04,2026-12-21,8.9.0
+mty-pc-015,Windows 11,2026-12-18,9.4.1
+gdn-pc-007,Windows 11,2026-12-16,9.4.1
+MTY-PC-040,Windows 10,2026-12-19,9.4.1
+LYO-PC-020,Windows 11,2026-12-19,9.4.1
+TOL-PC-010,Windows 11,2026-12-21,9.4.1
+LYO-PC-002,Windows 11,2026-12-19,9.4.1
+gdn-srv-07,Ubuntu 20.04,2026-12-18,9.4.1
+mty-pc-013,Windows 11,2026-12-18,8.9.0
+TOL-PC-032,Windows 11,2026-12-18,9.4.1
+tol-pc-011,Windows 11,2026-12-21,9.4.1
+gdn-pc-037,Windows 11,2026-12-17,9.4.1
+tol-srv-09,Windows Server 2012 R2,2026-12-19,9.4.1
+TOL-PC-036,Windows 11,2026-12-17,9.4.1
+vlm-vpn-gw,Ubuntu 22.04,2026-12-18,9.4.1
+tol-pc-043,Windows 11,2026-08-27,9.4.1
+gdn-srv-03,Ubuntu 20.04,2026-12-15,9.4.1
+mty-pc-001,Windows 11,2026-12-15,9.4.1
+lyo-pc-009,Windows 11,2026-12-16,9.4.1
+GDN-SRV-06,Windows Server 2019,2026-12-20,8.9.0
+tol-pc-005,Windows 10,2026-12-19,9.4.1
+lyo-pc-023,Windows 11,2026-12-17,8.9.0
+tol-pc-031,Windows 11,2026-12-19,8.9.0
+GDN-SRV-02,Windows Server 2022,2026-12-20,9.4.1
+gdn-pc-003,Windows 11,2026-12-20,8.9.0
+lyo-pc-039,Windows 11,2026-12-21,9.4.1
+vlm-test-ocr,Ubuntu 20.04,2026-12-16,8.9.0
+LYO-PC-042,Windows 11,2026-12-16,9.4.1
+LYO-PC-012,Windows 11,2026-12-18,9.4.1
+lyo-srv-03,CentOS 7,2026-12-18,9.4.1
+lyo-pc-025,Windows 10,2026-12-16,9.4.1
+tol-pc-015,Windows 11,2026-12-18,9.4.1
+MTY-PC-030,Windows 11,2026-12-15,9.4.1
+lyo-pc-035,Windows 11,2026-12-18,9.4.1
+MTY-PC-042,Windows 11,2026-12-15,9.4.1
+GDN-PC-004,Windows 11,2026-12-16,9.4.1
+gdn-pc-035,Windows 11,2026-12-19,8.9.0
+GDN-PC-012,Windows 10,2026-12-19,9.4.1
+LYO-PC-004,Windows 11,2026-12-20,9.4.1
+mty-pc-009,Windows 11,2026-12-21,9.4.1
+TOL-PC-034,Windows 10,2026-12-20,9.4.1
+mty-srv-03,Windows Server 2022,2026-12-16,9.4.1
+mty-srv-05,Windows Server 2019,2026-12-20,9.4.1
+TOL-PC-030,Windows 11,2026-12-20,8.9.0
+mty-srv-01,CentOS 7,2026-12-21,9.4.1
+mty-pc-037,Windows 11,2026-12-16,9.4.1
+LYO-SRV-02,Windows Server 2019,2026-12-21,8.9.0
+lyo-pc-043,Windows 11,2026-12-21,9.4.1
+TOL-PC-038,Windows 11,2026-12-18,9.4.1

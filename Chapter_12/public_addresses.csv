@@ -1,0 +1,7 @@
+address,declared_use,owner,in_vulnerability_scan
+203.0.113.10,Website,Marketing,yes
+203.0.113.12,Customer portal,IT,yes
+203.0.113.20,VPN,IT,yes
+203.0.113.25,Mail gateway,IT,yes
+203.0.113.35,Remote applications (retired 2024),IT,no
+203.0.113.40,Reserved,IT,no

@@ -1,0 +1,30 @@
+# /etc/ssh/sshd_config (extract) - server GDN-SRV-08X, Ubuntu 22.04
+Port 22
+PermitRootLogin yes
+PasswordAuthentication yes
+#PermitEmptyPasswords no
+MaxAuthTries 6
+X11Forwarding yes
+ClientAliveInterval 0
+LogLevel INFO
+AllowGroups admins backup
+
+# firewall status
+Status: inactive
+
+# automatic updates
+APT::Periodic::Update-Package-Lists "1";
+APT::Periodic::Unattended-Upgrade "0";
+
+# listening services
+tcp 0.0.0.0:22    sshd
+tcp 0.0.0.0:3306  mysqld
+tcp 127.0.0.1:631 cupsd
+tcp 0.0.0.0:21    vsftpd
+
+# audit
+auditd: not installed
+time synchronization: active (chrony)
+
+# accounts with a shell
+root, m.novak, backup, olduser

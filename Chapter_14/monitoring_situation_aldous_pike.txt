@@ -1,0 +1,7 @@
+ALDOUS & PIKE - SITUATION
+- 60 employees, 1 IT manager (Sam), working days 8 a.m. to 6 p.m.
+- Office suite in the cloud, 58 laptops, 2 firewalls, 1 document system, 1 backup server.
+- Budget for monitoring: 18,000 dollars a year, everything included.
+- Busy season: January 15 to April 15; nobody has a minute.
+- Cyber insurer requires endpoint detection "monitored 24/7" from March 1, 2027.
+- A provider offered a SIEM: 11,000 dollars a year for the licence. Staff not included.

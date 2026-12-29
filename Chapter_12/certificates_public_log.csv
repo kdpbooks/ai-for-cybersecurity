@@ -1,0 +1,8 @@
+name,issued,expires,issuer
+www.velmor.example,2026-11-02,2027-01-31,AutoCert
+portal.velmor.example,2026-10-20,2027-01-18,AutoCert
+portal-test.velmor.example,2026-10-20,2027-01-18,AutoCert
+vpn.velmor.example,2026-03-15,2027-03-15,TrustPlus
+gdn-vpn.velmor.example,2025-01-10,2026-01-10,TrustPlus
+supplier-files.velmor.example,2026-09-14,2026-12-13,AutoCert
+demo2024.velmor.example,2024-05-06,2024-08-04,AutoCert

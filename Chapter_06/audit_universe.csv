@@ -1,0 +1,19 @@
+domain,inherent_risk_1_5,last_audit,major_change_12m,estimated_hours
+Privileged access,5,2024-10,yes,120
+User access and leavers,4,2025-02,yes,90
+Change management,4,2025-05,no,90
+Backup and recovery,5,2025-11,no,80
+Vulnerability management,5,2025-03,yes,110
+Third-party risk,4,2023-09,yes,100
+Online banking application,5,2025-10,yes,140
+Network and firewalls,4,2024-04,no,80
+Security monitoring,4,never,yes,100
+Incident response,4,2024-06,no,60
+Physical security of data rooms,2,2025-06,no,40
+Awareness and training,2,2025-09,no,30
+Cloud configuration,4,never,yes,90
+Mobile devices,2,2024-01,no,40
+Data retention and deletion,3,2023-05,no,60
+Use of AI tools,3,never,yes,50
+Payment systems,5,2026-04,no,120
+Business continuity,4,2026-02,no,70

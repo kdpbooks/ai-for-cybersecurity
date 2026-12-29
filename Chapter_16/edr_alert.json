@@ -1,0 +1,29 @@
+{
+ "alert_id": "EDR-88213",
+ "time_utc": "2026-12-21T11:12:07Z",
+ "host": "CVB-WS-0412",
+ "user": "m.okafor",
+ "severity": "medium",
+ "rule": "Office application started a command shell",
+ "action": "process blocked",
+ "process_tree": [
+  "outlook.exe",
+  "winword.exe \"C:\\Users\\m.okafor\\Downloads\\Loan_file_2211.docm\"",
+  "cmd.exe /c powershell -w hidden -enc [removed]"
+ ],
+ "file": {
+  "name": "Loan_file_2211.docm",
+  "sha256": "77e2b1...3c (shortened)",
+  "first_seen_in_company": "2026-12-08T14:19:52Z",
+  "seen_on_hosts": 3
+ },
+ "previous_alerts_same_file": [
+  {
+   "host": "CVB-WS-0412",
+   "time_utc": "2026-12-18T10:22:05Z",
+   "status": "closed: false positive"
+  }
+ ],
+ "network": "no outbound connection recorded after the block",
+ "user_role": "Loan officer, Branch 14"
+}

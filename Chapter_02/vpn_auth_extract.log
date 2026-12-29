@@ -1,0 +1,120 @@
+2026-12-18T06:00:00Z LRH-VPN-02 login user=c.dubois@lindenhealth.example src=198.51.100.140 result=SUCCESS mfa=push client="Claires-iPhone"
+2026-12-18T06:17:29Z LRH-VPN-01 login user=p.brandt@lindenhealth.example src=198.51.100.140 result=FAILURE reason=bad_password
+2026-12-18T06:34:58Z LRH-VPN-02 login user=t.hartley@lindenhealth.example src=203.0.113.24 result=FAILURE reason=bad_password
+2026-12-18T07:51:27Z LRH-VPN-01 login user=y.tanabe@lindenhealth.example src=203.0.113.77 result=SUCCESS mfa=push client="Yukis-iPhone"
+2026-12-18T07:08:56Z LRH-VPN-02 login user=a.stroud@lindenhealth.example src=192.0.2.200 result=SUCCESS mfa=push client="Amelias-iPhone"
+2026-12-18T07:25:25Z LRH-VPN-02 login user=p.brandt@lindenhealth.example src=198.51.100.9 result=SUCCESS mfa=push client="Paulines-iPhone"
+2026-12-18T08:42:54Z LRH-VPN-01 login user=r.menon@lindenhealth.example src=198.51.100.9 result=FAILURE reason=bad_password
+2026-12-18T08:59:23Z LRH-VPN-01 login user=c.dubois@lindenhealth.example src=203.0.113.24 result=FAILURE reason=bad_password
+2026-12-18T08:16:52Z LRH-VPN-02 login user=a.stroud@lindenhealth.example src=192.0.2.61 result=SUCCESS mfa=push client="Amelias-iPhone"
+2026-12-18T09:33:21Z LRH-VPN-01 login user=y.tanabe@lindenhealth.example src=203.0.113.77 result=SUCCESS mfa=push client="Yukis-iPhone"
+2026-12-18T09:50:50Z LRH-VPN-01 session user=p.brandt@lindenhealth.example src=203.0.113.77 assigned=10.20.5.63 duration=349min
+2026-12-18T09:07:19Z LRH-VPN-02 login user=r.menon@lindenhealth.example src=198.51.100.140 result=SUCCESS mfa=push client="Ravis-iPhone"
+2026-12-18T10:24:48Z LRH-VPN-02 login user=t.hartley@lindenhealth.example src=203.0.113.77 result=SUCCESS mfa=push client="Toms-iPhone"
+2026-12-18T10:41:17Z LRH-VPN-02 login user=i.calvo@lindenhealth.example src=198.51.100.140 result=SUCCESS mfa=push client="Iness-iPhone"
+2026-12-18T10:58:46Z LRH-VPN-02 session user=g.whitlock@lindenhealth.example src=198.51.100.140 assigned=10.20.4.223 duration=52min
+2026-12-18T11:15:15Z LRH-VPN-01 login user=c.dubois@lindenhealth.example src=198.51.100.140 result=FAILURE reason=bad_password
+2026-12-18T11:32:44Z LRH-VPN-01 login user=p.brandt@lindenhealth.example src=192.0.2.61 result=SUCCESS mfa=push client="Paulines-iPhone"
+2026-12-18T11:49:13Z LRH-VPN-01 login user=g.whitlock@lindenhealth.example src=192.0.2.61 result=SUCCESS mfa=push client="Georges-iPhone"
+2026-12-18T12:06:42Z LRH-VPN-02 login user=c.dubois@lindenhealth.example src=192.0.2.200 result=FAILURE reason=bad_password
+2026-12-18T12:23:11Z LRH-VPN-02 login user=g.whitlock@lindenhealth.example src=192.0.2.61 result=SUCCESS mfa=push client="Georges-iPhone"
+2026-12-18T12:40:40Z LRH-VPN-01 login user=t.hartley@lindenhealth.example src=203.0.113.24 result=SUCCESS mfa=push client="Toms-iPhone"
+2026-12-18T13:57:09Z LRH-VPN-01 login user=y.tanabe@lindenhealth.example src=192.0.2.200 result=SUCCESS mfa=push client="Yukis-iPhone"
+2026-12-18T13:14:38Z LRH-VPN-01 login user=t.hartley@lindenhealth.example src=203.0.113.77 result=SUCCESS mfa=push client="Toms-iPhone"
+2026-12-18T13:31:07Z LRH-VPN-01 login user=g.whitlock@lindenhealth.example src=198.51.100.140 result=SUCCESS mfa=push client="Georges-iPhone"
+2026-12-18T14:48:36Z LRH-VPN-02 login user=t.hartley@lindenhealth.example src=203.0.113.24 result=SUCCESS mfa=push client="Toms-iPhone"
+2026-12-18T14:05:05Z LRH-VPN-01 login user=y.tanabe@lindenhealth.example src=198.51.100.140 result=FAILURE reason=bad_password
+2026-12-18T14:22:34Z LRH-VPN-02 login user=i.calvo@lindenhealth.example src=198.51.100.9 result=SUCCESS mfa=push client="Iness-iPhone"
+2026-12-18T15:39:03Z LRH-VPN-02 login user=a.stroud@lindenhealth.example src=203.0.113.77 result=SUCCESS mfa=push client="Amelias-iPhone"
+2026-12-18T15:56:32Z LRH-VPN-01 session user=r.menon@lindenhealth.example src=192.0.2.200 assigned=10.20.5.200 duration=377min
+2026-12-18T15:13:01Z LRH-VPN-02 login user=p.brandt@lindenhealth.example src=203.0.113.77 result=SUCCESS mfa=push client="Paulines-iPhone"
+2026-12-18T16:30:30Z LRH-VPN-01 session user=a.stroud@lindenhealth.example src=198.51.100.9 assigned=10.20.6.163 duration=400min
+2026-12-18T16:47:59Z LRH-VPN-02 login user=y.tanabe@lindenhealth.example src=198.51.100.140 result=SUCCESS mfa=push client="Yukis-iPhone"
+2026-12-18T16:04:28Z LRH-VPN-01 login user=c.dubois@lindenhealth.example src=198.51.100.9 result=SUCCESS mfa=push client="Claires-iPhone"
+2026-12-18T17:21:57Z LRH-VPN-01 login user=a.stroud@lindenhealth.example src=203.0.113.77 result=SUCCESS mfa=push client="Amelias-iPhone"
+2026-12-18T17:38:26Z LRH-VPN-01 login user=i.calvo@lindenhealth.example src=192.0.2.200 result=SUCCESS mfa=push client="Iness-iPhone"
+2026-12-18T17:55:55Z LRH-VPN-01 login user=y.tanabe@lindenhealth.example src=198.51.100.140 result=SUCCESS mfa=push client="Yukis-iPhone"
+2026-12-18T18:12:24Z LRH-VPN-01 login user=c.dubois@lindenhealth.example src=198.51.100.140 result=SUCCESS mfa=push client="Claires-iPhone"
+2026-12-18T18:44:12Z LRH-VPN-01 debug url=https://portal.lindenhealth.example/reset?user=t.hartley@lindenhealth.example&token=9f8a7c6b5d4e3f2a1b0c src=198.51.100.9
+2026-12-18T18:46:22Z LRH-VPN-02 session user=r.menon@lindenhealth.example src=192.0.2.200 assigned=10.20.5.87 duration=280min
+2026-12-18T19:03:51Z LRH-VPN-01 login user=g.whitlock@lindenhealth.example src=203.0.113.77 result=SUCCESS mfa=push client="Georges-iPhone"
+2026-12-18T19:20:20Z LRH-VPN-01 login user=c.dubois@lindenhealth.example src=198.51.100.140 result=SUCCESS mfa=push client="Claires-iPhone"
+2026-12-18T19:37:49Z LRH-VPN-01 login user=a.stroud@lindenhealth.example src=192.0.2.61 result=SUCCESS mfa=push client="Amelias-iPhone"
+2026-12-18T20:54:18Z LRH-VPN-02 login user=a.stroud@lindenhealth.example src=203.0.113.24 result=SUCCESS mfa=push client="Amelias-iPhone"
+2026-12-18T20:11:47Z LRH-VPN-02 session user=c.dubois@lindenhealth.example src=203.0.113.77 assigned=10.20.9.164 duration=165min
+2026-12-18T20:28:16Z LRH-VPN-02 login user=a.stroud@lindenhealth.example src=203.0.113.77 result=SUCCESS mfa=push client="Amelias-iPhone"
+2026-12-19T06:45:45Z LRH-VPN-02 login user=i.calvo@lindenhealth.example src=192.0.2.61 result=FAILURE reason=bad_password
+2026-12-19T06:02:14Z LRH-VPN-02 login user=r.menon@lindenhealth.example src=203.0.113.24 result=SUCCESS mfa=push client="Ravis-iPhone"
+2026-12-19T06:19:43Z LRH-VPN-01 login user=i.calvo@lindenhealth.example src=192.0.2.61 result=SUCCESS mfa=push client="Iness-iPhone"
+2026-12-19T07:36:12Z LRH-VPN-01 login user=r.menon@lindenhealth.example src=198.51.100.9 result=SUCCESS mfa=push client="Ravis-iPhone"
+2026-12-19T07:53:41Z LRH-VPN-02 login user=g.whitlock@lindenhealth.example src=192.0.2.200 result=SUCCESS mfa=push client="Georges-iPhone"
+2026-12-19T07:10:10Z LRH-VPN-01 session user=r.menon@lindenhealth.example src=192.0.2.200 assigned=10.20.9.218 duration=418min
+2026-12-19T08:27:39Z LRH-VPN-02 login user=p.brandt@lindenhealth.example src=203.0.113.24 result=SUCCESS mfa=push client="Paulines-iPhone"
+2026-12-19T08:44:08Z LRH-VPN-02 login user=p.brandt@lindenhealth.example src=198.51.100.140 result=SUCCESS mfa=push client="Paulines-iPhone"
+2026-12-19T08:01:37Z LRH-VPN-02 login user=r.menon@lindenhealth.example src=203.0.113.24 result=SUCCESS mfa=push client="Ravis-iPhone"
+2026-12-19T09:18:06Z LRH-VPN-02 login user=a.stroud@lindenhealth.example src=192.0.2.200 result=SUCCESS mfa=push client="Amelias-iPhone"
+2026-12-19T09:35:35Z LRH-VPN-02 login user=y.tanabe@lindenhealth.example src=203.0.113.77 result=SUCCESS mfa=push client="Yukis-iPhone"
+2026-12-19T09:52:04Z LRH-VPN-01 login user=y.tanabe@lindenhealth.example src=203.0.113.77 result=SUCCESS mfa=push client="Yukis-iPhone"
+2026-12-19T10:09:33Z LRH-VPN-02 login user=a.stroud@lindenhealth.example src=198.51.100.140 result=SUCCESS mfa=push client="Amelias-iPhone"
+2026-12-19T10:26:02Z LRH-VPN-02 login user=t.hartley@lindenhealth.example src=192.0.2.200 result=FAILURE reason=bad_password
+2026-12-19T10:43:31Z LRH-VPN-02 login user=t.hartley@lindenhealth.example src=198.51.100.140 result=SUCCESS mfa=push client="Toms-iPhone"
+2026-12-19T11:00:00Z LRH-VPN-01 login user=i.calvo@lindenhealth.example src=192.0.2.61 result=SUCCESS mfa=push client="Iness-iPhone"
+2026-12-19T11:17:29Z LRH-VPN-02 login user=c.dubois@lindenhealth.example src=198.51.100.9 result=SUCCESS mfa=push client="Claires-iPhone"
+2026-12-19T11:34:58Z LRH-VPN-01 login user=c.dubois@lindenhealth.example src=203.0.113.77 result=SUCCESS mfa=push client="Claires-iPhone"
+2026-12-19T12:51:27Z LRH-VPN-02 login user=i.calvo@lindenhealth.example src=198.51.100.140 result=SUCCESS mfa=push client="Iness-iPhone"
+2026-12-19T12:08:56Z LRH-VPN-02 session user=r.menon@lindenhealth.example src=203.0.113.77 assigned=10.20.5.183 duration=176min
+2026-12-19T12:25:25Z LRH-VPN-01 login user=g.whitlock@lindenhealth.example src=192.0.2.200 result=FAILURE reason=bad_password
+2026-12-19T13:42:54Z LRH-VPN-02 login user=i.calvo@lindenhealth.example src=203.0.113.24 result=SUCCESS mfa=push client="Iness-iPhone"
+2026-12-19T13:59:23Z LRH-VPN-01 session user=i.calvo@lindenhealth.example src=203.0.113.77 assigned=10.20.5.163 duration=357min
+2026-12-19T13:16:52Z LRH-VPN-02 login user=i.calvo@lindenhealth.example src=203.0.113.77 result=FAILURE reason=bad_password
+2026-12-19T14:33:21Z LRH-VPN-02 login user=p.brandt@lindenhealth.example src=198.51.100.140 result=SUCCESS mfa=push client="Paulines-iPhone"
+2026-12-19T14:50:50Z LRH-VPN-02 login user=c.dubois@lindenhealth.example src=192.0.2.61 result=FAILURE reason=bad_password
+2026-12-19T14:07:19Z LRH-VPN-01 login user=r.menon@lindenhealth.example src=203.0.113.77 result=SUCCESS mfa=push client="Ravis-iPhone"
+2026-12-19T15:24:48Z LRH-VPN-02 login user=g.whitlock@lindenhealth.example src=192.0.2.200 result=FAILURE reason=bad_password
+2026-12-19T15:41:17Z LRH-VPN-01 login user=a.stroud@lindenhealth.example src=192.0.2.61 result=SUCCESS mfa=push client="Amelias-iPhone"
+2026-12-19T15:58:46Z LRH-VPN-02 login user=y.tanabe@lindenhealth.example src=192.0.2.200 result=SUCCESS mfa=push client="Yukis-iPhone"
+2026-12-19T16:15:15Z LRH-VPN-01 session user=t.hartley@lindenhealth.example src=192.0.2.61 assigned=10.20.4.89 duration=102min
+2026-12-19T16:32:44Z LRH-VPN-02 login user=p.brandt@lindenhealth.example src=203.0.113.24 result=SUCCESS mfa=push client="Paulines-iPhone"
+2026-12-19T16:49:13Z LRH-VPN-01 login user=c.dubois@lindenhealth.example src=198.51.100.140 result=SUCCESS mfa=push client="Claires-iPhone"
+2026-12-19T17:06:42Z LRH-VPN-01 login user=i.calvo@lindenhealth.example src=198.51.100.140 result=SUCCESS mfa=push client="Iness-iPhone"
+2026-12-19T17:23:11Z LRH-VPN-02 login user=t.hartley@lindenhealth.example src=192.0.2.61 result=SUCCESS mfa=push client="Toms-iPhone"
+2026-12-19T17:40:40Z LRH-VPN-01 login user=a.stroud@lindenhealth.example src=203.0.113.24 result=FAILURE reason=bad_password
+2026-12-19T18:57:09Z LRH-VPN-01 session user=y.tanabe@lindenhealth.example src=192.0.2.200 assigned=10.20.5.25 duration=259min
+2026-12-19T18:14:38Z LRH-VPN-02 login user=p.brandt@lindenhealth.example src=192.0.2.200 result=SUCCESS mfa=push client="Paulines-iPhone"
+2026-12-19T18:31:07Z LRH-VPN-02 login user=c.dubois@lindenhealth.example src=198.51.100.9 result=SUCCESS mfa=push client="Claires-iPhone"
+2026-12-19T19:48:36Z LRH-VPN-01 login user=i.calvo@lindenhealth.example src=203.0.113.24 result=FAILURE reason=bad_password
+2026-12-19T19:05:05Z LRH-VPN-01 login user=r.menon@lindenhealth.example src=203.0.113.24 result=SUCCESS mfa=push client="Ravis-iPhone"
+2026-12-19T19:22:34Z LRH-VPN-01 login user=g.whitlock@lindenhealth.example src=203.0.113.24 result=SUCCESS mfa=push client="Georges-iPhone"
+2026-12-19T20:39:03Z LRH-VPN-02 login user=a.stroud@lindenhealth.example src=198.51.100.9 result=SUCCESS mfa=push client="Amelias-iPhone"
+2026-12-19T20:31:05Z LRH-VPN-02 debug ldap_bind dn=svc_vpn password=Winter-Harbor-88 result=OK
+2026-12-19T20:13:01Z LRH-VPN-01 login user=i.calvo@lindenhealth.example src=192.0.2.200 result=SUCCESS mfa=push client="Iness-iPhone"
+2026-12-20T06:30:30Z LRH-VPN-01 login user=y.tanabe@lindenhealth.example src=203.0.113.77 result=SUCCESS mfa=push client="Yukis-iPhone"
+2026-12-20T06:47:59Z LRH-VPN-01 login user=a.stroud@lindenhealth.example src=192.0.2.61 result=FAILURE reason=bad_password
+2026-12-20T06:04:28Z LRH-VPN-02 login user=a.stroud@lindenhealth.example src=198.51.100.140 result=FAILURE reason=bad_password
+2026-12-20T07:21:57Z LRH-VPN-01 session user=c.dubois@lindenhealth.example src=198.51.100.140 assigned=10.20.6.183 duration=33min
+2026-12-20T07:38:26Z LRH-VPN-01 login user=t.hartley@lindenhealth.example src=192.0.2.200 result=FAILURE reason=bad_password
+2026-12-20T07:55:55Z LRH-VPN-02 login user=i.calvo@lindenhealth.example src=198.51.100.140 result=SUCCESS mfa=push client="Iness-iPhone"
+2026-12-20T08:12:24Z LRH-VPN-02 session user=a.stroud@lindenhealth.example src=203.0.113.77 assigned=10.20.8.16 duration=391min
+2026-12-20T08:29:53Z LRH-VPN-01 login user=y.tanabe@lindenhealth.example src=203.0.113.77 result=FAILURE reason=bad_password
+2026-12-20T08:46:22Z LRH-VPN-02 login user=y.tanabe@lindenhealth.example src=192.0.2.61 result=SUCCESS mfa=push client="Yukis-iPhone"
+2026-12-20T09:03:51Z LRH-VPN-01 login user=p.brandt@lindenhealth.example src=198.51.100.9 result=FAILURE reason=bad_password
+2026-12-20T09:20:20Z LRH-VPN-02 login user=t.hartley@lindenhealth.example src=203.0.113.77 result=SUCCESS mfa=push client="Toms-iPhone"
+2026-12-20T09:12:40Z LRH-VPN-01 note="called Dr Whitlock on +1 555 0142 about lost phone"
+2026-12-20T10:54:18Z LRH-VPN-01 session user=a.stroud@lindenhealth.example src=192.0.2.200 assigned=10.20.9.37 duration=113min
+2026-12-20T10:11:47Z LRH-VPN-02 session user=g.whitlock@lindenhealth.example src=192.0.2.61 assigned=10.20.4.51 duration=127min
+2026-12-20T10:28:16Z LRH-VPN-02 login user=y.tanabe@lindenhealth.example src=198.51.100.140 result=SUCCESS mfa=push client="Yukis-iPhone"
+2026-12-20T11:45:45Z LRH-VPN-01 login user=t.hartley@lindenhealth.example src=198.51.100.9 result=FAILURE reason=bad_password
+2026-12-20T11:02:14Z LRH-VPN-02 login user=y.tanabe@lindenhealth.example src=203.0.113.77 result=FAILURE reason=bad_password
+2026-12-20T11:19:43Z LRH-VPN-02 login user=p.brandt@lindenhealth.example src=192.0.2.61 result=SUCCESS mfa=push client="Paulines-iPhone"
+2026-12-20T12:36:12Z LRH-VPN-02 login user=t.hartley@lindenhealth.example src=198.51.100.9 result=SUCCESS mfa=push client="Toms-iPhone"
+2026-12-20T12:53:41Z LRH-VPN-01 login user=i.calvo@lindenhealth.example src=192.0.2.200 result=FAILURE reason=bad_password
+2026-12-20T12:10:10Z LRH-VPN-01 login user=c.dubois@lindenhealth.example src=198.51.100.140 result=SUCCESS mfa=push client="Claires-iPhone"
+2026-12-20T13:27:39Z LRH-VPN-02 login user=a.stroud@lindenhealth.example src=192.0.2.61 result=FAILURE reason=bad_password
+2026-12-20T13:44:08Z LRH-VPN-02 login user=p.brandt@lindenhealth.example src=203.0.113.77 result=SUCCESS mfa=push client="Paulines-iPhone"
+2026-12-20T13:01:37Z LRH-VPN-02 login user=a.stroud@lindenhealth.example src=203.0.113.77 result=SUCCESS mfa=push client="Amelias-iPhone"
+2026-12-20T14:18:06Z LRH-VPN-02 login user=g.whitlock@lindenhealth.example src=198.51.100.140 result=SUCCESS mfa=push client="Georges-iPhone"
+2026-12-20T14:35:35Z LRH-VPN-02 session user=r.menon@lindenhealth.example src=203.0.113.24 assigned=10.20.9.74 duration=380min
+2026-12-20T14:52:04Z LRH-VPN-02 login user=p.brandt@lindenhealth.example src=203.0.113.77 result=FAILURE reason=bad_password
+2026-12-20T15:09:33Z LRH-VPN-01 login user=r.menon@lindenhealth.example src=203.0.113.77 result=FAILURE reason=bad_password
+2026-12-20T15:26:02Z LRH-VPN-01 login user=c.dubois@lindenhealth.example src=198.51.100.9 result=FAILURE reason=bad_password
+2026-12-20T15:43:31Z LRH-VPN-01 login user=i.calvo@lindenhealth.example src=192.0.2.61 result=FAILURE reason=bad_password

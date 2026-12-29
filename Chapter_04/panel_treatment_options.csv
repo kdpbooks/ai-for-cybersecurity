@@ -1,0 +1,6 @@
+option,description,one_time_cost_eur,yearly_cost_eur,likelihood_after_1_5,impact_after_1_5,delay_months
+0. Accept as is,No change,0,0,4,4,0
+1. Isolate,"Separate network segment, controlled remote maintenance",46000,9000,2,4,4
+2. Replace,New control systems on 12 panels,540000,12000,1,4,20
+3. Monitor only,Network detection sensor on each plant,38000,31000,3,3,3
+4. Isolate and monitor,Options 1 and 3,78000,38000,2,3,5

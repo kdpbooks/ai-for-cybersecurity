@@ -1,0 +1,25 @@
+csf_id,outcome_short,current_practice
+GV.OC-03,Legal and contractual requirements are understood and managed,Contracts are in a shared folder. The legal counsel knows them.
+GV.RM-02,Risk appetite and tolerance statements are established and communicated,Not discussed at management level so far.
+GV.RR-02,"Roles and responsibilities are established, communicated and enforced",Responsibilities are in the security policy. Each job description refers to it.
+GV.PO-01,"A cybersecurity policy is established, communicated and enforced","Policy version 3.2 approved in March 2026, read and signed by staff."
+GV.SC-04,Suppliers are known and prioritized by criticality,"List of suppliers kept by finance, sorted by spend."
+ID.AM-01,Hardware inventories are maintained,"Laptops are managed in the device console, updated automatically."
+ID.AM-02,"Inventories of software, services and systems are maintained",Production services are in the service catalog. Internal tools are not.
+ID.RA-01,"Vulnerabilities in assets are identified, validated and recorded","Weekly scan of images and hosts, tickets created automatically."
+ID.IM-02,Improvements are identified from security tests and exercises,Annual penetration test. Findings are followed in tickets. No exercise.
+PR.AA-01,Identities and credentials are managed,Single sign-on for 90% of applications. Joiners and leavers automated from HR.
+PR.AA-03,"Users, services and hardware are authenticated",MFA for employees everywhere. Contractors on some tools use a password only.
+PR.AA-05,"Access permissions are managed, enforced and reviewed, with least privilege","Quarterly review on critical systems, with evidence. Other systems when time allows."
+PR.AT-01,Personnel receive awareness and training,Training at onboarding. Annual refresher completed by 94%.
+PR.DS-01,Data at rest is protected,Encrypted by default on all databases and storage.
+PR.DS-02,Data in transit is protected,"TLS 1.2 or higher on all public endpoints, checked monthly."
+PR.DS-11,"Backups are created, protected, maintained and tested",Daily backups in another region. Last restore test: May 2025.
+PR.PS-02,"Software is maintained, replaced and removed commensurate with risk",Production patched within 14 days. We follow best practices for internal tools.
+PR.PS-04,Log records are generated and made available for monitoring,"Cloud and application logs centralized, 12 months."
+DE.CM-01,Networks and network services are monitored,Alerts from the cloud provider sent to a channel.
+DE.CM-09,"Computing hardware, software and their data are monitored","Endpoint detection on laptops and servers, alerts reviewed on working days."
+DE.AE-02,Potentially adverse events are analyzed,The on-call engineer looks at alerts if they seem serious.
+RS.MA-01,The incident response plan is executed with third parties once an incident is declared,Plan written in 2024. Never tested.
+RS.CO-02,Internal and external stakeholders are notified of incidents,"Customer notification clause is known. No template, no list of contacts."
+RC.RP-03,Integrity of backups is verified before restoration,Not covered.

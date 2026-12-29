@@ -1,0 +1,141 @@
+change_id,application,developer,approver,approved_at,type,test_evidence
+CHG-2600,Payments,l.svensson,h.donovan,2026-07-10 23:00,normal,yes
+CHG-2601,Branch portal,j.amato,s.petrov,2026-07-14 17:00,normal,yes
+CHG-2602,Payments,j.amato,s.petrov,2026-07-10 16:00,normal,yes
+CHG-2603,Reporting,r.kessler,s.petrov,2026-07-05 19:00,normal,yes
+CHG-2604,Loans,l.svensson,h.donovan,2026-06-29 07:00,normal,yes
+CHG-2605,Payments,j.amato,s.petrov,2026-09-21 08:00,normal,yes
+CHG-2606,Payments,l.svensson,h.donovan,2026-08-23 07:00,normal,yes
+CHG-2607,Online banking,b.quiroga,h.donovan,2026-08-15 01:00,normal,yes
+CHG-2608,Online banking,l.svensson,h.donovan,2026-09-06 20:00,normal,yes
+CHG-2609,Payments,n.fofana,h.donovan,2026-09-19 21:00,emergency,yes
+CHG-2610,Payments,r.kessler,s.petrov,2026-08-21 04:00,normal,yes
+CHG-2611,Payments,r.kessler,h.donovan,2026-09-15 23:00,normal,yes
+CHG-2612,Payments,r.kessler,r.kessler,2026-07-18 12:00,emergency,yes
+CHG-2613,Loans,j.amato,h.donovan,2026-07-04 18:00,normal,yes
+CHG-2614,Reporting,r.kessler,s.petrov,2026-07-16 06:00,normal,yes
+CHG-2615,Online banking,r.kessler,s.petrov,2026-08-06 11:00,normal,yes
+CHG-2616,Payments,j.amato,h.donovan,2026-09-19 23:00,normal,yes
+CHG-2617,Payments,l.svensson,h.donovan,2026-08-04 15:00,normal,yes
+CHG-2618,Branch portal,j.amato,h.donovan,2026-07-29 04:00,normal,yes
+CHG-2619,Online banking,r.kessler,s.petrov,2026-07-12 17:00,normal,yes
+CHG-2620,Reporting,n.fofana,s.petrov,2026-07-26 20:00,normal,yes
+CHG-2621,Payments,n.fofana,s.petrov,2026-07-18 03:00,normal,yes
+CHG-2622,Online banking,l.svensson,s.petrov,2026-07-02 01:00,normal,yes
+CHG-2623,Loans,j.amato,h.donovan,2026-07-13 22:00,normal,yes
+CHG-2624,Reporting,n.fofana,s.petrov,2026-09-05 10:00,normal,yes
+CHG-2625,Loans,r.kessler,s.petrov,2026-09-07 22:00,normal,yes
+CHG-2626,Loans,j.amato,h.donovan,2026-08-16 18:00,normal,yes
+CHG-2627,Payments,j.amato,s.petrov,2026-07-28 05:00,emergency,yes
+CHG-2628,Branch portal,n.fofana,s.petrov,2026-08-31 20:00,normal,yes
+CHG-2629,Online banking,b.quiroga,h.donovan,2026-09-09 11:00,normal,yes
+CHG-2630,Reporting,r.kessler,h.donovan,2026-09-16 16:00,normal,yes
+CHG-2631,Loans,l.svensson,s.petrov,2026-08-13 15:00,normal,yes
+CHG-2632,Payments,l.svensson,s.petrov,2026-07-13 14:00,normal,yes
+CHG-2633,Online banking,b.quiroga,h.donovan,2026-07-06 02:00,normal,yes
+CHG-2634,Reporting,j.amato,h.donovan,2026-09-22 06:00,emergency,yes
+CHG-2635,Payments,n.fofana,h.donovan,2026-09-28 00:00,normal,yes
+CHG-2636,Loans,j.amato,s.petrov,2026-09-04 07:00,normal,yes
+CHG-2637,Loans,b.quiroga,h.donovan,2026-09-05 22:00,normal,yes
+CHG-2638,Online banking,n.fofana,h.donovan,2026-08-08 21:00,normal,yes
+CHG-2639,Payments,n.fofana,h.donovan,2026-07-04 23:00,normal,yes
+CHG-2640,Online banking,b.quiroga,s.petrov,2026-09-19 18:00,normal,yes
+CHG-2641,Online banking,n.fofana,h.donovan,2026-09-12 03:00,normal,yes
+CHG-2642,Payments,b.quiroga,h.donovan,2026-09-14 21:00,normal,yes
+CHG-2643,Reporting,j.amato,s.petrov,2026-07-29 09:00,normal,yes
+CHG-2644,Loans,r.kessler,s.petrov,2026-09-21 08:00,normal,
+CHG-2645,Payments,l.svensson,h.donovan,2026-07-03 12:00,normal,yes
+CHG-2646,Online banking,n.fofana,h.donovan,2026-09-05 14:00,normal,yes
+CHG-2647,Online banking,j.amato,h.donovan,2026-08-19 16:00,normal,yes
+CHG-2648,Online banking,n.fofana,s.petrov,2026-08-12 17:00,normal,yes
+CHG-2649,Branch portal,r.kessler,s.petrov,2026-07-21 18:00,normal,yes
+CHG-2650,Branch portal,r.kessler,h.donovan,2026-08-23 11:00,normal,yes
+CHG-2651,Online banking,l.svensson,s.petrov,2026-09-15 23:00,normal,yes
+CHG-2652,Reporting,b.quiroga,s.petrov,2026-07-04 12:00,normal,yes
+CHG-2653,Online banking,l.svensson,s.petrov,2026-08-29 20:00,normal,yes
+CHG-2654,Loans,n.fofana,h.donovan,2026-07-24 13:00,normal,yes
+CHG-2655,Reporting,b.quiroga,s.petrov,2026-08-23 13:00,normal,yes
+CHG-2656,Payments,l.svensson,s.petrov,2026-06-29 01:00,normal,yes
+CHG-2657,Loans,n.fofana,n.fofana,2026-09-18 14:00,normal,yes
+CHG-2658,Reporting,n.fofana,h.donovan,2026-07-30 12:00,normal,yes
+CHG-2659,Branch portal,n.fofana,h.donovan,2026-07-27 15:00,normal,yes
+CHG-2660,Loans,l.svensson,s.petrov,2026-08-17 04:00,normal,yes
+CHG-2661,Online banking,j.amato,s.petrov,2026-07-03 02:00,normal,yes
+CHG-2662,Branch portal,b.quiroga,s.petrov,2026-07-01 03:00,normal,yes
+CHG-2663,Loans,b.quiroga,h.donovan,2026-08-13 11:00,normal,yes
+CHG-2664,Branch portal,l.svensson,h.donovan,2026-09-06 01:00,normal,yes
+CHG-2665,Reporting,j.amato,h.donovan,2026-09-06 17:00,normal,yes
+CHG-2666,Branch portal,r.kessler,h.donovan,2026-07-09 12:00,emergency,yes
+CHG-2667,Reporting,n.fofana,h.donovan,2026-09-01 16:00,normal,yes
+CHG-2668,Loans,j.amato,h.donovan,2026-08-13 16:00,normal,yes
+CHG-2669,Reporting,r.kessler,s.petrov,2026-09-02 05:00,emergency,yes
+CHG-2670,Payments,b.quiroga,s.petrov,2026-07-08 09:00,normal,yes
+CHG-2671,Reporting,j.amato,h.donovan,2026-08-11 03:00,normal,
+CHG-2672,Reporting,n.fofana,h.donovan,2026-08-02 02:00,normal,yes
+CHG-2673,Payments,l.svensson,h.donovan,2026-06-29 20:00,normal,yes
+CHG-2674,Reporting,l.svensson,s.petrov,2026-08-28 19:00,normal,yes
+CHG-2675,Payments,b.quiroga,s.petrov,2026-07-24 16:00,normal,yes
+CHG-2676,Reporting,r.kessler,h.donovan,2026-09-13 05:00,normal,yes
+CHG-2677,Online banking,l.svensson,s.petrov,2026-07-20 09:00,normal,yes
+CHG-2678,Branch portal,j.amato,s.petrov,2026-08-23 11:00,normal,yes
+CHG-2679,Payments,r.kessler,h.donovan,2026-06-29 13:00,normal,yes
+CHG-2680,Branch portal,n.fofana,s.petrov,2026-08-13 12:00,normal,yes
+CHG-2681,Payments,n.fofana,s.petrov,2026-08-10 00:00,emergency,yes
+CHG-2682,Payments,b.quiroga,s.petrov,2026-07-17 20:00,emergency,yes
+CHG-2683,Loans,n.fofana,s.petrov,2026-09-22 15:00,normal,yes
+CHG-2684,Payments,n.fofana,s.petrov,2026-08-21 21:00,normal,yes
+CHG-2685,Branch portal,l.svensson,h.donovan,2026-07-19 09:00,normal,yes
+CHG-2686,Online banking,r.kessler,h.donovan,2026-08-06 02:00,normal,yes
+CHG-2687,Reporting,b.quiroga,s.petrov,2026-08-07 07:00,normal,yes
+CHG-2688,Payments,l.svensson,s.petrov,2026-08-25 12:00,normal,yes
+CHG-2689,Branch portal,r.kessler,h.donovan,2026-08-06 02:00,normal,yes
+CHG-2690,Payments,j.amato,h.donovan,2026-09-12 15:00,normal,yes
+CHG-2691,Payments,j.amato,h.donovan,2026-09-16 06:00,normal,yes
+CHG-2692,Loans,l.svensson,s.petrov,2026-09-07 07:00,normal,yes
+CHG-2693,Payments,r.kessler,s.petrov,2026-07-14 00:00,normal,yes
+CHG-2694,Online banking,l.svensson,s.petrov,2026-09-16 04:00,normal,yes
+CHG-2695,Reporting,n.fofana,s.petrov,2026-07-05 08:00,normal,yes
+CHG-2696,Branch portal,l.svensson,s.petrov,2026-08-17 18:00,normal,yes
+CHG-2697,Online banking,b.quiroga,h.donovan,2026-08-05 21:00,normal,yes
+CHG-2698,Branch portal,n.fofana,s.petrov,2026-08-21 21:00,normal,yes
+CHG-2699,Online banking,j.amato,s.petrov,2026-07-11 08:00,normal,yes
+CHG-2700,Payments,l.svensson,s.petrov,2026-08-10 01:00,normal,yes
+CHG-2701,Branch portal,j.amato,j.amato,2026-08-27 20:00,normal,yes
+CHG-2702,Loans,b.quiroga,s.petrov,2026-08-25 11:00,emergency,yes
+CHG-2703,Reporting,l.svensson,s.petrov,2026-08-27 12:00,normal,yes
+CHG-2704,Branch portal,n.fofana,s.petrov,2026-08-31 12:00,normal,yes
+CHG-2705,Branch portal,r.kessler,h.donovan,2026-08-24 03:00,normal,yes
+CHG-2706,Payments,l.svensson,h.donovan,2026-08-04 19:00,normal,yes
+CHG-2707,Payments,b.quiroga,s.petrov,2026-07-26 14:00,normal,yes
+CHG-2708,Branch portal,l.svensson,h.donovan,2026-07-23 17:00,normal,yes
+CHG-2709,Online banking,r.kessler,s.petrov,2026-08-10 07:00,normal,yes
+CHG-2710,Payments,b.quiroga,s.petrov,2026-09-04 19:00,normal,yes
+CHG-2711,Online banking,j.amato,s.petrov,2026-08-03 03:00,normal,yes
+CHG-2712,Reporting,r.kessler,s.petrov,2026-07-25 03:00,emergency,yes
+CHG-2713,Loans,n.fofana,h.donovan,2026-07-22 21:00,normal,yes
+CHG-2714,Branch portal,j.amato,h.donovan,2026-08-14 05:00,normal,yes
+CHG-2715,Loans,l.svensson,s.petrov,2026-07-22 14:00,emergency,yes
+CHG-2716,Reporting,j.amato,s.petrov,2026-09-18 12:00,normal,yes
+CHG-2717,Branch portal,l.svensson,h.donovan,2026-08-02 13:00,normal,yes
+CHG-2718,Reporting,b.quiroga,s.petrov,2026-07-11 09:00,normal,yes
+CHG-2719,Loans,n.fofana,h.donovan,2026-08-15 20:00,normal,yes
+CHG-2720,Loans,r.kessler,h.donovan,2026-07-09 19:00,normal,yes
+CHG-2721,Reporting,l.svensson,s.petrov,2026-08-19 17:00,normal,yes
+CHG-2722,Branch portal,j.amato,h.donovan,2026-07-01 03:00,normal,yes
+CHG-2723,Online banking,n.fofana,s.petrov,2026-07-27 13:00,emergency,yes
+CHG-2724,Online banking,b.quiroga,h.donovan,2026-09-04 19:00,normal,yes
+CHG-2725,Reporting,b.quiroga,h.donovan,2026-09-04 10:00,normal,yes
+CHG-2726,Reporting,l.svensson,s.petrov,2026-08-16 21:00,normal,yes
+CHG-2727,Online banking,l.svensson,s.petrov,2026-08-07 17:00,normal,yes
+CHG-2728,Online banking,b.quiroga,h.donovan,2026-08-21 19:00,normal,yes
+CHG-2729,Loans,b.quiroga,h.donovan,2026-09-24 14:00,normal,yes
+CHG-2730,Online banking,n.fofana,s.petrov,2026-09-26 12:00,normal,yes
+CHG-2731,Payments,r.kessler,s.petrov,2026-08-21 06:00,emergency,yes
+CHG-2732,Loans,l.svensson,s.petrov,2026-07-03 19:00,normal,yes
+CHG-2733,Payments,r.kessler,h.donovan,2026-08-09 23:00,normal,yes
+CHG-2734,Reporting,j.amato,h.donovan,2026-09-20 07:00,normal,yes
+CHG-2735,Online banking,b.quiroga,s.petrov,2026-07-08 12:00,normal,yes
+CHG-2736,Loans,b.quiroga,s.petrov,2026-07-26 04:00,normal,yes
+CHG-2737,Reporting,j.amato,s.petrov,2026-07-18 16:00,normal,yes
+CHG-2738,Payments,n.fofana,h.donovan,2026-08-09 10:00,normal,yes
+CHG-2739,Online banking,r.kessler,s.petrov,2026-07-30 08:00,normal,yes

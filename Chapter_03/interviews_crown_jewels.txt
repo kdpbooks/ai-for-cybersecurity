@@ -1,0 +1,22 @@
+INTERVIEW NOTES - VELMOR INDUSTRIES - DECEMBER 2026
+
+[A] Production manager, Lyon plant
+A1 The line stops within 20 minutes if the MES is down. We can run on paper for about four hours, not more.
+A2 Recipes and machine settings are in the MES. The operator panels read them at each batch change.
+A3 The maintenance contractor connects from home to the panels. I think it is a VPN, or a tool on the machine. Ask IT.
+A4 We send the daily production file to the ERP at 2 a.m. If it is missing, shipping cannot invoice.
+
+[B] Finance director
+B1 The ERP is everything: orders, invoices, payroll interface, supplier bank details.
+B2 Month-end is critical. Three days without the ERP at that moment and we miss payroll.
+B3 Two people can change supplier bank details. I receive an email each time, normally.
+B4 The consolidation files are on the finance shared drive. Quarterly results sit there two weeks before publication.
+
+[C] Head of engineering
+C1 Drawings are what our competitors would want. They are on the file server in Lyon, 14 years of work.
+C2 We share drawings with suppliers through a file-sharing site. Marketing set it up, I don't know who manages it.
+C3 A customer in the defense sector requires that its drawings stay on a separate server. They do, except when we are in a hurry.
+
+[D] Customer service manager
+D1 Customers follow their orders on the portal. It was down two days in March and nobody died.
+D2 The portal has contact names and delivery addresses for about 2,300 customers.

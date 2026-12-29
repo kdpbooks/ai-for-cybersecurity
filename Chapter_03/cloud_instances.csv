@@ -1,0 +1,11 @@
+instance_id,name,os,public_ip,launched,owner_tag
+i-75cab429,vlm-web-01,Ubuntu 22.04,yes,2026-08-01,it-ops@velmor.example
+i-667cf078,vlm-web-02,Ubuntu 22.04,yes,2025-05-24,it-ops@velmor.example
+i-3902a0f9,vlm-api-01,Ubuntu 22.04,yes,2026-06-28,it-ops@velmor.example
+i-20ac392d,vlm-db-01,Ubuntu 20.04,no,2025-12-06,it-ops@velmor.example
+i-b8c17945,vlm-test-ocr,Ubuntu 20.04,no,2025-11-07,
+i-30612c59,vlm-demo-2024,CentOS 7,yes,2025-04-26,
+i-b9223f1f,vlm-vpn-gw,Ubuntu 22.04,yes,2024-10-17,it-ops@velmor.example
+i-70a14595,vlm-jump-01,Windows Server 2022,no,2025-03-10,it-ops@velmor.example
+i-0cab25fb,vlm-bi-01,Windows Server 2019,no,2025-01-26,it-ops@velmor.example
+i-52aae6c4,vlm-mktg-site,Ubuntu 20.04,yes,2025-01-28,

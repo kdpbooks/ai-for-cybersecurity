@@ -1,0 +1,26 @@
+time_utc,ip,country,device,second_factor,result,application
+2026-12-01T13:36:00Z,203.0.113.90,US,"Company laptop, managed",MFA push approved,success,Webmail
+2026-12-01T22:36:00Z,198.51.100.61,US,"Phone, registered",Session token,success,Webmail
+2026-12-02T13:18:00Z,203.0.113.90,US,"Company laptop, managed",MFA push approved,success,Webmail
+2026-12-03T13:10:00Z,203.0.113.90,US,"Company laptop, managed",MFA push approved,success,Webmail
+2026-12-04T13:09:00Z,203.0.113.90,US,"Company laptop, managed",MFA push approved,success,Webmail
+2026-12-04T22:09:00Z,198.51.100.61,US,"Phone, registered",Session token,success,Webmail
+2026-12-07T13:12:00Z,203.0.113.90,US,"Company laptop, managed",MFA push approved,success,Webmail
+2026-12-08T13:24:00Z,203.0.113.90,US,"Company laptop, managed",MFA push approved,success,Webmail
+2026-12-09T13:10:00Z,203.0.113.90,US,"Company laptop, managed",MFA push approved,success,Webmail
+2026-12-10T13:35:00Z,203.0.113.90,US,"Company laptop, managed",MFA push approved,success,Webmail
+2026-12-11T13:10:00Z,203.0.113.90,US,"Company laptop, managed",MFA push approved,success,Webmail
+2026-12-14T13:14:00Z,203.0.113.90,US,"Company laptop, managed",MFA push approved,success,Webmail
+2026-12-14T22:14:00Z,198.51.100.61,US,"Phone, registered",Session token,success,Webmail
+2026-12-15T13:19:00Z,203.0.113.90,US,"Company laptop, managed",MFA push approved,success,Webmail
+2026-12-15T22:19:00Z,198.51.100.61,US,"Phone, registered",Session token,success,Webmail
+2026-12-16T13:08:00Z,203.0.113.90,US,"Company laptop, managed",MFA push approved,success,Webmail
+2026-12-17T13:08:00Z,203.0.113.90,US,"Company laptop, managed",MFA push approved,success,Webmail
+2026-12-18T13:16:00Z,203.0.113.90,US,"Company laptop, managed",MFA push approved,success,Webmail
+2026-12-18T22:16:00Z,198.51.100.61,US,"Phone, registered",Session token,success,Webmail
+2026-12-21T04:48:00Z,192.0.2.144,RO,Unknown browser,MFA push denied,failure,Webmail
+2026-12-21T04:49:00Z,192.0.2.144,RO,Unknown browser,MFA push no response,failure,Webmail
+2026-12-21T04:51:00Z,192.0.2.144,RO,Unknown browser,MFA push approved,success,Webmail
+2026-12-21T04:59:00Z,192.0.2.144,RO,Unknown browser,New authenticator registered,success,Security settings
+2026-12-21T12:53:00Z,203.0.113.90,US,"Company laptop, managed",Session token,success,Webmail
+2026-12-21T13:08:00Z,192.0.2.144,RO,Unknown browser,Session token,success,Webmail
